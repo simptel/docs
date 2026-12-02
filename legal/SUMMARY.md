@@ -4,6 +4,7 @@
 * [Legal Notice](legal-notice/README.md)
   * [Impressum for Germany](legal-notice/impressum-for-germany.md)
 * [Privacy Statement](privacy-statement.md)
+* [Cookie Policy](cookie-policy.md)
 * [Data Processing Addendum (DPA)](data-processing-addendum-dpa/README.md)
   * [Sub-processors](data-processing-addendum-dpa/sub-processors.md)
 * [Terms and Conditions](terms-and-conditions.md)
