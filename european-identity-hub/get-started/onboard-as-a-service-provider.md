@@ -99,7 +99,7 @@ We confirm in your ticket that the named person may sign.
 
 ### Step 5: Sign the service agreement
 
-You receive our service agreement. It includes the terms of use for service providers set by the trust framework. The person confirmed in step 4 signs it. You receive a countersigned copy.
+You receive our service agreement. It consists of the [Terms and Conditions](https://docs.simptel.com/legal/terms-and-conditions), the [Service-Specific Terms](https://docs.simptel.com/legal/service-specific-terms), the [Service Level Agreement for the European Identity Hub](https://docs.simptel.com/legal/service-level-agreement-european-identity-hub), the [Data Processing Addendum](https://docs.simptel.com/legal/data-processing-addendum-dpa) and the Agreements and Procedures File. It includes the terms of use for service providers set by the trust framework. The person confirmed in step 4 signs it. You receive a countersigned copy.
 
 ### Step 6: Sign and send the self-declaration
 

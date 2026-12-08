@@ -13,4 +13,5 @@
 * [Governing Law and Disputes](governing-law-and-disputes.md)
 * [Professional services Addendum](professional-services-addendum.md)
 * [Service Specific Terms](service-specific-terms.md)
+  * [Service Level Agreement: European Identity Hub](service-level-agreement-european-identity-hub.md)
 * [Compliance Statement](compliance-statement.md)

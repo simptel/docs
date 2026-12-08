@@ -10,7 +10,7 @@ description: >-
 **Who is this for?** Contract owners and service managers who need to know what to expect from the European Identity Hub.
 {% endhint %}
 
-The service levels below follow the [Electronic Access Services Trust Framework (eTD)](https://afsprakenstelsel.etoegang.nl/), in its most recent version. They apply to the production environment. Your signed Service Level Agreement is leading.
+The service levels below follow the [Electronic Access Services Trust Framework (eTD)](https://afsprakenstelsel.etoegang.nl/), in its most recent version. They apply to the production environment. They are set out in the [Service Level Agreement for the European Identity Hub](https://docs.simptel.com/legal/service-level-agreement-european-identity-hub) and the [Service-Specific Terms](https://docs.simptel.com/legal/service-specific-terms). A signed contract with different service levels is leading.
 
 ## Availability
 
