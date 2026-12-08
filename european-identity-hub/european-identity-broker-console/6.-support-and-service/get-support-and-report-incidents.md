@@ -16,7 +16,7 @@ description: >-
 | --- | --- | --- |
 | Questions, change requests and disruptions | Support portal: **eid-support@simptel.com** | Working days, 09:00 to 17:00 (Amsterdam time) |
 | A calamity or crisis: logins fail for a long time, or a security incident | The 24/7 emergency route in your _Dossier Afspraken en Procedures_ | 24 hours a day, 7 days a week |
-| Current status, planned maintenance and disruptions | Our public availability page | Always |
+| Current status, planned maintenance and disruptions | Our public availability page: [simptel.statuspage.io](https://simptel.statuspage.io) | Always |
 
 Every request gets a ticket number. Use it in all follow-up messages.
 
@@ -38,7 +38,7 @@ These times follow the service levels of the Electronic Access Services Trust Fr
 
 If your users can't log in through the eID Hub:
 
-1. Check our **availability page** (the link is in your _Dossier Afspraken en Procedures_). If the disruption is already listed, you don't need to report it again. Follow the updates there.
+1. Check our **availability page** at [simptel.statuspage.io](https://simptel.statuspage.io). If the disruption is already listed, you don't need to report it again. Follow the updates there.
 2. If it isn't listed, open a ticket and include:
    * the ServiceID of the affected service
    * the environment: pre-production or production
