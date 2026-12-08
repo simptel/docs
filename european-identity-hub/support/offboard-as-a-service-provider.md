@@ -161,3 +161,7 @@ What you do:
 ## Records to keep
 
 Keep your signed notice, the offboarding plan, your user communication, your test result at the new broker, the export, the final report, the written confirmation and the signed closure checklist.
+
+## Next steps
+
+* [Get support and report incidents](get-support-and-report-incidents.md)

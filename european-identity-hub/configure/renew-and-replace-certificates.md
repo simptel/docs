@@ -186,3 +186,7 @@ If you don't update the metadata, your application can't check our messages and 
 ## Records to keep
 
 Keep your certificate list with its history, the tickets for each step, the results of your checks, and, after an emergency, the revocation confirmation from your provider.
+
+## Next steps
+
+* [Monitor your logins, services and certificates](../console/monitor-your-logins-services-and-certificates.md)

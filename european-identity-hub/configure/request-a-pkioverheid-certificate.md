@@ -249,3 +249,8 @@ Until we have registered your certificate, you can throw away a key and CSR and 
 ## Records to keep
 
 Keep the OpenSSL version output, `csr.cnf`, the CSR, the output of the checks in step 6, your provider's order confirmation and your ticket number. Never keep the private key or passphrase in the same place as these records.
+
+## Next steps
+
+* [Enable eHerkenning](enable-eherkenning.md)
+* [Renew and replace certificates](renew-and-replace-certificates.md)

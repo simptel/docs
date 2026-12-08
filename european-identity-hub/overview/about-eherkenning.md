@@ -30,11 +30,11 @@ When a user logs in:
 
 ## Authorizations
 
-A user can only log in to your service if they have an **authorization** (_machtiging_) for it. An administrator at their organization registers this authorization at an authorization register.
+A user can only log in to your service if they have an **authorization** for it. An administrator at their organization registers this authorization at an authorization register.
 
 * Each service needs its own authorization.
 * An authorization can be limited to one branch of an organization.
-* An intermediary, such as an accountant, can act for another organization with a chain authorization (_ketenmachtiging_).
+* An intermediary, such as an accountant, can act for another organization with a chain authorization.
 
 This is why your service name and description matter: administrators use them to decide whether to grant an authorization.
 
@@ -61,3 +61,8 @@ You can't change the level of assurance of a published service. A different leve
 * <a href="../implementation/connect-your-own-saml-application.md" target="_blank">Connect your application</a>
 
 For general information, see [eherkenning.nl](https://www.eherkenning.nl/en).
+
+## Next steps
+
+* [Enable eHerkenning](../configure/enable-eherkenning.md)
+* [Onboard as a service provider](../get-started/onboard-as-a-service-provider.md)

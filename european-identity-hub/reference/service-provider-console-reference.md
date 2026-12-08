@@ -12,7 +12,7 @@ This page describes every page of the Service Provider Console. For tasks, see t
 | Item | Description |
 | --- | --- |
 | **Start page** | Shows **Welcome to the Service Provider Console**, a short description of **Service Catalog** and **Client Management**, and the **Login** button. |
-| **Sign-in** | Through the Microsoft sign-in page. |
+| **Sign-in** | Through your organization's own OpenID provider, connected separately for pre-production and production. |
 | **Header** | **Theme** setting, **Notifications** and the profile menu. |
 | **Side menu** | **Dashboard**, **Service Catalog**, **Clients**, **Certificates**, **Support** and **Change organization**. |
 
@@ -23,7 +23,7 @@ Lists every organization your account has access to.
 | Field | Description |
 | --- | --- |
 | Organization name | Legal name of the service provider |
-| OIN | Organization identification number (_Organisatie-identificatienummer_) |
+| OIN | Organization identification number |
 | **Self-Declaration** | Status of the check of your self-declaration |
 | **KYB** | Status of our know-your-business check of your organization |
 | **View details** | Opens the dashboard, or **Verification status** while a check is not approved |
@@ -99,3 +99,8 @@ Lists the certificates of your organization. You can search the list. The page l
 | **View quick links** | Quick links |
 | **Request to update details** | Sends us a request to change your organization details |
 | **Request to remove organization** | Sends us a request to remove your organization and end your services |
+
+## Next steps
+
+* [Connect your OpenID provider](../console/connect-your-openid-provider.md)
+* [Sign in to the Service Provider Console](../console/sign-in-to-the-service-provider-console.md)

@@ -36,3 +36,8 @@ We send you an offboarding plan within 5 working days. See [Offboard as a servic
 The **Support** page also offers **Read documentation**, which opens these guides, and **View quick links**. For questions, use the support portal at **eid-support@simptel.com**. While your organization is being verified, the **Verification status** page has a **Contact support** button.
 
 For a calamity or a security incident, don't use the console. Use the 24/7 emergency route in your Agreements and Procedures File. See [Get support and report incidents](../support/get-support-and-report-incidents.md).
+
+## Next steps
+
+* [Monitor your logins, services and certificates](monitor-your-logins-services-and-certificates.md)
+* [Check your verification status](../get-started/check-your-verification-status.md)

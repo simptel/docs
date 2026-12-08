@@ -13,6 +13,7 @@
 * [Onboard as a service provider](get-started/onboard-as-a-service-provider.md)
 * [Your obligations as a service provider](get-started/your-obligations-as-a-service-provider.md)
 * [Check your verification status](get-started/check-your-verification-status.md)
+* [Migrate from another broker or run alongside it](get-started/migrate-from-another-broker.md)
 
 ## Implementation guides
 
@@ -24,6 +25,7 @@
 
 ## Configure your services
 
+* [Enable eHerkenning](configure/enable-eherkenning.md)
 * [Publish and manage services](configure/publish-and-manage-services.md)
 * [Request additional attributes](configure/request-additional-attributes.md)
 * [Enable European login](configure/enable-european-login.md)
@@ -33,6 +35,7 @@
 ## Service Provider Console
 
 * [About the Service Provider Console](console/README.md)
+* [Connect your OpenID provider](console/connect-your-openid-provider.md)
 * [Sign in to the Service Provider Console](console/sign-in-to-the-service-provider-console.md)
 * [Monitor your logins, services and certificates](console/monitor-your-logins-services-and-certificates.md)
 * [Request changes from the console](console/request-changes-from-the-console.md)

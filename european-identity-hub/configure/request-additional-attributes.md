@@ -38,7 +38,7 @@ Use the exact names from the [attribute catalog](https://afsprakenstelsel.etoega
 
 For example, the attribute _18 or older_ is `urn:etoegang:1.9:attribute:18OrOlder`, and the company name is `urn:etoegang:1.11:attribute-represented:CompanyName`.
 
-Don't request the company name of an intermediary organization. It is delivered automatically when a user logs in with a chain authorization (_ketenmachtiging_).
+Don't request the company name of an intermediary organization. It is delivered automatically when a user logs in with a chain authorization.
 
 ### European login
 
@@ -71,7 +71,7 @@ Make sure that:
 
 * Your service is published. For European login, it must also be enabled for European login and must not be a portal service. See <a href="../implementation/connect-your-own-saml-application.md" target="_blank">Connect your application</a>.
 * We have registered a PKIoverheid **encryption certificate** for your service. Attributes are encrypted for this certificate.
-* Your **privacy officer** has approved the purpose, legal basis and retention period of each attribute. For European login, remember that the data concerns residents of other countries. Under the GDPR (_AVG_), you are responsible for purpose limitation, data minimization and informing users.
+* Your **privacy officer** has approved the purpose, legal basis and retention period of each attribute. For European login, remember that the data concerns residents of other countries. Under the GDPR, you are responsible for purpose limitation, data minimization and informing users.
 * Your **privacy statement** is published at your service's privacy policy URL and names each attribute and its purpose.
 * The person who opens the ticket is an authorized contact from onboarding.
 
@@ -172,3 +172,8 @@ When a new version of the attribute catalog is published, we tell you if it affe
 ## Records to keep
 
 Keep the attribute table, your privacy officer's approval, the version of your privacy statement, your test results and our confirmations.
+
+## Next steps
+
+* [Test your connection and go live](../implementation/test-and-go-live.md)
+* [Enable European login](enable-european-login.md)

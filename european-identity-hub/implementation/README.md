@@ -30,3 +30,9 @@ We work together with the developers and software suppliers who build applicatio
 ## Steps on the side of your software supplier
 
 Our guides describe what the eID Hub requires and which values you need. For the screens and commands of your own software, such as Keycloak, follow the documentation of that software. Our guides link to it where it helps.
+
+## Next steps
+
+* [Onboard as a service provider](../get-started/onboard-as-a-service-provider.md)
+* [Enable eHerkenning](../configure/enable-eherkenning.md)
+* [Test your connection and go live](test-and-go-live.md)
