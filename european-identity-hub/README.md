@@ -5,13 +5,14 @@ These guides explain how your organization can use the **Simptel eID Hub** so th
 In the eHerkenning trust framework, Simptel Services B.V. acts as your **broker** (_herkenningsmakelaar_). You are the **service provider** (_dienstverlener_).
 
 {% hint style="info" %}
-**Every change is a manual request.** You don't make changes in the eID Hub or the Service Provider Console yourself. You request each change through a ticket, and Simptel Services makes it for you: in pre-production first, then in production after you approve.
+**Every change is a manual request.** You don't make changes in the eID Hub or the Service Provider Console yourself. The console shows your configuration and performance. You request each change through a ticket, and Simptel Services makes it for you: in pre-production first, then in production after you approve.
 {% endhint %}
 
 ## Your journey at a glance
 
 | What you do                                                                               | Guide                                                                                                                                                                      |
 | ----------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| See what the eID Hub can do for your organization | <a href="european-identity-broker-console/what-you-can-do-with-the-eid-hub.md" target="_blank">What you can do with the eID Hub</a> |
 | Become a customer: request onboarding, sign the agreement and the self-declaration        | <a href="european-identity-broker-console/1.-getting-started/onboard-as-a-service-provider.md" target="_blank">Onboard as a service provider</a>                           |
 | Know what the trust framework expects from you, and what you can expect from us            | <a href="european-identity-broker-console/1.-getting-started/your-obligations-as-a-service-provider.md" target="_blank">Your obligations as a service provider</a>          |
 | Optional: receive more data about the user, such as a name or VAT number                  | <a href="european-identity-broker-console/2.-logging-in/request-additional-attributes.md" target="_blank">Request additional attributes</a>                                |
@@ -19,6 +20,7 @@ In the eHerkenning trust framework, Simptel Services B.V. acts as your **broker*
 | Connect your application, test it, and go live                                            | <a href="european-identity-broker-console/3.-services/connect-your-application.md" target="_blank">Connect your application to eHerkenning and European login</a>          |
 | Renew certificates before they expire                                                     | <a href="european-identity-broker-console/4.-certificates/renew-and-replace-certificates.md#your-responsibilities" target="_blank">Renew and replace your certificates</a> |
 | Order your PKIoverheid certificates from a certificate provider                           | <a href="european-identity-broker-console/4.-certificates/request-a-pkioverheid-certificate.md" target="_blank">Request a PKIoverheid certificate</a>                      |
+| Follow your verification, logins, services and certificates in the Service Provider Console | <a href="european-identity-broker-console/7.-service-provider-console/README.md" target="_blank">Service Provider Console</a> |
 | Stop your services or move them to another broker                                         | <a href="european-identity-broker-console/5.-leaving/offboard-as-a-service-provider.md" target="_blank">Offboard as a service provider</a>                                 |
 
 Dutch terms used in contracts and trust framework documents are listed in the <a href="european-identity-broker-console/glossary.md" target="_blank">Glossary</a>.
