@@ -11,7 +11,7 @@
   * [Email-Based Authentication](authentication-service/internal-authenticators/email-based-authentication.md)
   * [Phone-based authentication](authentication-service/internal-authenticators/phone-based-authentication.md)
   * [Passkeys](authentication-service/internal-authenticators/passkeys.md)
-  * [Social Identity Providers](authentication-service/internal-authenticators/social-identity-providers.md)
+  * [Social Identity Providers](authentication-service/social-identity-providers.md)
 
 ## Integrations
 

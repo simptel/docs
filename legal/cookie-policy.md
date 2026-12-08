@@ -18,8 +18,8 @@ We use only the following types of cookies:
 
 | Type                     | Purpose                                                                                                              | Consent required? |
 | ------------------------ | -------------------------------------------------------------------------------------------------------------------- | ----------------- |
-| Functional – performance | Keep the website fast and stable, for example by balancing load and caching content                                  | No                |
-| Functional – theming     | Remember your display preferences, such as light or dark mode                                                        | No                |
+| Functional (performance) | Keep the website fast and stable, for example by balancing load and caching content                                  | No                |
+| Functional (theming)     | Remember your display preferences, such as light or dark mode                                                        | No                |
 | Authentication           | Keep you signed in to the Simptel console and protect your account                                                   | No                |
 | Session management       | Maintain your session and protect forms against abuse                                                                | No                |
 | Traffic analysis         | Count visits and measure page performance without cookies, without cross-site tracking and without building profiles | No                |

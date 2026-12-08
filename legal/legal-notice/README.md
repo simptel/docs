@@ -29,7 +29,7 @@ VAT Identification Number: NL865640774B01
 **Simptel India Private Limited**\
 C-305 Ganesh Glory 11, Near BSNL Office\
 Vill Jagatpur, Tal Daskroi\
-Ahmedabad, Gujarat – 382481\
+Ahmedabad, Gujarat, 382481\
 India\
 Corporate Identification Number (CIN): U72900GJ2021FTC126002
 

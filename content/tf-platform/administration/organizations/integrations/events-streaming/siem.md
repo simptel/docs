@@ -1,5 +1,7 @@
 ---
-description: Coming soon
+description: >-
+  Stream the security events of TF Platform to your SIEM, such as Microsoft
+  Sentinel, Datadog, Splunk, QRadar or LogRhythm.
 ---
 
 # SIEM Integration

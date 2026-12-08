@@ -30,9 +30,9 @@ When you create a tenant, you must select a geographic location for data residen
 \
 We currently support two data regions:
 
-* **European Economic Area (EEA) – Netherlands**
+* **European Economic Area (EEA), Netherlands**
   * Deployed on Microsoft Azure
-* **India – Mumbai**
+* **India, Mumbai**
   * Deployed on Google Cloud Platform (GCP)
 
 {% hint style="info" %}
@@ -43,8 +43,8 @@ We currently support two data regions:
 
 ### Failover Support
 
-* **Intra-Regional Failover** – supported within each data region to ensure reliability and resilience, while keeping data inside the selected region.
-* **Cross-Regional Failover** – not supported. Data always remains within the selected region.
+* **Intra-Regional Failover:** supported within each data region to ensure reliability and resilience, while keeping data inside the selected region.
+* **Cross-Regional Failover:** not supported. Data always remains within the selected region.
 
 ***
 

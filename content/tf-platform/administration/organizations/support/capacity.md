@@ -8,7 +8,7 @@ description: >-
 
 ## How Rate Limiting Works
 
-Each tenant is limited to **600 API requests per minute** on all **public-facing APIs**. This limit maintains fair usage and system stability. Rate limits apply **globally across all public APIs per tenant**. If the limit is exceeded, the API responds with **HTTP 429 – Too Many Requests**.
+Each tenant is limited to **600 API requests per minute** on all **public-facing APIs**. This limit maintains fair usage and system stability. Rate limits apply **globally across all public APIs per tenant**. If the limit is exceeded, the API responds with **HTTP 429, Too Many Requests**.
 
 ***
 
@@ -40,8 +40,8 @@ The event log shows the limit, remaining requests, and reset time.
 
 ### Best Practices
 
-* **Retry Logic** – If you receive an HTTP 429 response, use the reset time from the event log to determine when it is safe to retry requests.
-* **Monitor Usage** – Regularly review the event log to track request volumes and avoid recurring limit breaches.
+* **Retry Logic:** If you receive an HTTP 429 response, use the reset time from the event log to determine when it is safe to retry requests.
+* **Monitor Usage:** Regularly review the event log to track request volumes and avoid recurring limit breaches.
 
 ***
 

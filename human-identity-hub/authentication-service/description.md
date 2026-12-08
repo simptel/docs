@@ -34,10 +34,10 @@ Authenticators are configured at the tenant level. If permitted by tenant policy
 
 Accounts and authenticators can be established in four ways:
 
-* **Pre-Enrolment** – provisioned in advance, either administratively or through integration with external systems.
-* **Self-Registration** – subscribers create accounts directly in the Human Identity Hub and register authenticators during enrollment.
-* **Account Linking** – additional authenticators, including external IdPs, may be linked after enrollment.
-* **Just-in-Time Registration** – accounts may be created automatically at the first use of an external IdP.
+* **Pre-Enrolment:** provisioned in advance, either administratively or through integration with external systems.
+* **Self-Registration:** subscribers create accounts directly in the Human Identity Hub and register authenticators during enrollment.
+* **Account Linking:** additional authenticators, including external IdPs, may be linked after enrollment.
+* **Just-in-Time Registration:** accounts may be created automatically at the first use of an external IdP.
 
 {% hint style="info" %}
 **Authenticators can be renewed, revoked, or recovered as part of their lifecycle. Enrollment and recovery are configured at the tenant level. If permitted by tenant policy, organizations may allow or restrict pre-enrollment, account linking, and just-in-time registration.**
@@ -47,10 +47,9 @@ Accounts and authenticators can be established in four ways:
 
 ### Account Recovery
 
-The Service supports account recovery in two modes:
+The Service supports manual account recovery:
 
-* **Manual Recovery** – the credential service provider resets authenticators after validating the subscriber through a support ticket process.
-* **Automated Recovery** – will be introduced once it can be delivered securely and reliably.
+* **Manual Recovery:** the credential service provider resets authenticators after validating the subscriber through a support ticket process.
 
 {% hint style="info" %}
 **Account Recovery permissions are configured at the tenant level and may be further refined at the organizational level.**

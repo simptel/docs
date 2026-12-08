@@ -25,7 +25,7 @@ description: >-
 | ------------------------- | -------------------------- |
 | **Integrations Provider** | Selected email provider    |
 | **OTP Length**            | Typically 6 digits or 8    |
-| **Expiration time**       | Default: 1–5 minutes       |
+| **Expiration time**       | Default: 1-5 minutes       |
 | **Template**              | Subject + message body     |
 | **FROM**                  | noreply@authentication.com |
 
