@@ -52,7 +52,7 @@ Documents, prices and delivery times differ per provider. See [Requesting a PKIo
 
 Keep in mind:
 
-* **Using TF Platform?** You need the same certificates. Simptel support installs them in TF Platform for you; see [Use the European Identity Hub with TF Platform](../implementation/tf-platform.md).
+* **Using TF Platform?** You need the same certificates. You add them to your TF Platform tenant yourself, preferably with a key pair and CSR generated in TF Platform; see [Use the European Identity Hub with TF Platform](../implementation/tf-platform.md).
 * **Use separate signing and encryption certificates**, unless we confirm in writing that one certificate may be used for both.
 * **Pre-production also needs real PKIoverheid certificates.** PKIoverheid TEST certificates are not accepted in the test network.
 * **Use a separate key pair for each environment.** Never use a production private key in pre-production.
