@@ -92,5 +92,5 @@ Which countries and login means are available, the screens shown by the eIDAS co
 
 ## Related
 
-* [About European login (eIDAS)](../overview/about-european-login.md)
+* [About European login](../overview/about-european-login.md)
 * [Test your connection and go live](../implementation/test-and-go-live.md)

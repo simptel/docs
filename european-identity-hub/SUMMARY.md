@@ -6,7 +6,7 @@
 
 * [What you can do with the eID Hub](overview/what-you-can-do-with-the-eid-hub.md)
 * [About eHerkenning](overview/about-eherkenning.md)
-* [About European login (eIDAS)](overview/about-european-login.md)
+* [About European login](overview/about-european-login.md)
 
 ## Get started
 

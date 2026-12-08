@@ -1,6 +1,6 @@
-# About European login (eIDAS)
+# About European login
 
-European login lets users from other EU and EEA countries log in to your Dutch online service with a login means from **their own country**. It is based on the European eIDAS Regulation (EU) No 910/2014, which makes national login means recognized across borders.
+European login lets users from other EU and EEA countries log in to your Dutch online service with a login means from **their own country**. European login is also known as **eIDAS**: it is based on the European eIDAS Regulation (EU) No 910/2014, which makes national login means recognized across borders.
 
 {% hint style="warning" %}
 **European login is not "EU Login".** _EU Login_ is the European Commission's own account service for its applications. The eID Hub doesn't support EU Login. If someone asks you to "enable EU Login", check which one they mean.
