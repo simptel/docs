@@ -14,7 +14,7 @@ You request every attribute change manually through a ticket. We make the change
 | --------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------ | ---------------------------------------------------------------------------------- |
 | **Who supplies the data**               | Dutch authentication services (data about the person) and authorization registers (data about the organization)                      | Only the user's own country, through the Dutch eIDAS connection                    |
 | **Which attributes you can request**    | Attributes in the [attribute catalog](https://afsprakenstelsel.etoegang.nl/Startpagina/as/attribuutcatalogus) of the trust framework | Only attributes in the attribute catalog that list **eIDAS** as a permitted source |
-| **Is data from Dutch registers added?** | —                                                                                                                                    | Never                                                                              |
+| **Is data from Dutch registers added?** | Not applicable                                                                                                                        | Never                                                                              |
 
 An attribute you receive with eHerkenning is **not** automatically available with European login. Request each one separately, and mention in your ticket which login option it is for.
 
@@ -106,7 +106,7 @@ Never include real data of real people in your ticket.
    * Make sure your application can decrypt attributes with each active encryption certificate.
    * Make sure your application continues when an optional attribute is missing.
    * For European login, use a separate index for the European login button that lists only the European login attributes.
-4. **Open a ticket** with the subject _Additional attributes — \<ServiceID>_.
+4. **Open a ticket** with the subject _Additional attributes: \<ServiceID>_.
 5. **We review your request.** We check that each attribute exists in the current catalog (with eIDAS as a source, for European login), that it has a specific purpose statement, a legal basis and a data minimization statement, that your privacy policy URL works and mentions it, that a required setting is explained, and that an encryption certificate is registered. You receive _accepted_, questions, or a rejection with reasons.
 6. **We set up pre-production** and publish the change to the test network catalog.
 7. **Run the tests** below and attach your results.
@@ -155,7 +155,7 @@ An attribute that is missing for some users in production is normal for optional
 Ask us to remove an attribute as soon as you no longer need it. To avoid failed logins, do this in the following order:
 
 1. Change your application so that it no longer depends on the attribute.
-2. Open a ticket with the subject _Withdraw attribute — \<ServiceID>_ and name the attribute.
+2. Open a ticket with the subject _Withdraw attribute: \<ServiceID>_ and name the attribute.
 3. We remove it, in pre-production first and then in production.
 4. Update your privacy statement and delete stored values according to your retention rules.
 

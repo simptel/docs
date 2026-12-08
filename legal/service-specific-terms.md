@@ -13,6 +13,12 @@ These Service-Specific Terms apply exclusively to the **European Identity Broker
 **European Identity Broker Console**\
 A standalone software-as-a-service solution used exclusively for the configuration, management, and monitoring of federated digital identity providers, including use within the Electronic Access Services framework (eTD) for eHerkenning and cross-border electronic identification under eIDAS, where the Supplier acts as a recognition broker (herkenningsmakelaar).
 
+**Service Provider**\
+The Customer in its role as service provider (dienstverlener) within the eTD, whose services are made available to users through eHerkenning and European login (eIDAS).
+
+**Afsprakenstelsel**\
+The Afsprakenstelsel Elektronische Toegangsdiensten, the trust framework that governs eHerkenning, including its Operational Handbook and service levels, as published by Logius and amended from time to time.
+
 All other definitions are governed by the general Terms & Conditions.
 
 #### Scope and Role
@@ -34,7 +40,9 @@ In the event of inconsistency between contractual documents, the following order
 
 #### Commencement and Use
 
-Access to the European Identity Broker Console commences on the date specified in the Agreement or, if none is specified, upon receipt of the first payment. The Customer is solely responsible for all configuration, integration, and usage decisions made using the European Identity Broker Console.
+Access to the European Identity Broker Console commences on the date specified in the Agreement. A service is connected to the production environment only after the Supplier has received the Customer's signed self-declaration (zelfverklaring dienstverlener), has verified the Customer's organization, authorization to sign and PKIoverheid certificate, and has tested the Customer's connection against the specifications of the Afsprakenstelsel.
+
+The Customer is responsible for its own configuration, integration, and usage decisions.
 
 #### Termination
 
@@ -42,15 +50,33 @@ Upon termination of the Agreement, the Customer’s right to access and use the 
 
 #### Installation, Integration, and Support
 
-The Customer is solely responsible for installation, configuration, and integration of the European Identity Broker Console within its own IT environment.
+The Supplier configures the broker on behalf of the Customer, at the Customer's request, first in pre-production and then in production after the Customer's written approval. The Customer is responsible for the integration of its own applications with the broker.
 
-Support is provided only during the term of the Agreement. Response times and service levels apply only if explicitly agreed in a Service Level Agreement. Any support provided by the Supplier does not transfer responsibility for Customer-side implementations.
+The Supplier and the Customer conclude a Service Level Agreement, which forms part of the Agreement, as required by the Afsprakenstelsel. The service levels are at least those set by the Afsprakenstelsel. Support is provided during the term of the Agreement. Any support provided by the Supplier does not transfer responsibility for Customer-side implementations.
 
 #### Security
 
-The Supplier applies appropriate technical and organisational security measures in line with industry standards. The Supplier maintains an **ISO/IEC 27001–certified information security management system** and has completed a **SOC 2 Type II audit** covering security, availability, and confidentiality controls. The European Identity Broker Console is hosted within the **European Economic Area**.
+The Supplier applies appropriate technical and organisational security measures in line with industry standards. The Supplier maintains an **ISO/IEC 27001-certified information security management system** and has completed a **SOC 2 Type II audit** covering security, availability, and confidentiality controls. The European Identity Broker Console is hosted within the **European Economic Area**.
 
-The Customer shall promptly notify the Supplier of any security incidents related to the use of the European Identity Broker Console.
+The Customer shall notify the Supplier without undue delay of any security incident related to the use of the European Identity Broker Console, including the loss or suspected exposure of a private key. The Supplier reports incidents in the network to Logius as required by the Afsprakenstelsel.
+
+#### Obligations under the Afsprakenstelsel
+
+The Customer shall comply with the obligations of a service provider under the Afsprakenstelsel. In particular, the Customer shall:
+
+* keep its signed self-declaration accurate and inform the Supplier of any change;
+* choose the level of assurance of each service on the basis of a risk analysis;
+* request only the attributes that its service needs, with a specific purpose;
+* request the citizen service number (BSN) only if it is listed on the BSN authorization list;
+* keep its certificates valid and its private keys secure;
+* use the eHerkenning and eIDAS names and marks only in accordance with the communication guidelines of the Afsprakenstelsel;
+* cooperate with requests for information from Logius or the supervisor.
+
+Where the Supplier doubts or believes that the Customer no longer meets these obligations, the Supplier shall report this to the supervisor as required by the Afsprakenstelsel, and may suspend the affected services where there is an acute danger to the safe operation of the network.
+
+#### Cessation by the Supplier
+
+If the Supplier ceases to act as herkenningsmakelaar, the Supplier shall inform the Customer in writing without delay. Where no successor takes over the service, the Supplier shall give the Customer at least sixty (60) calendar days notice before the final service date and provide the configuration and migration information available for the Customer.
 
 #### Intellectual Property
 

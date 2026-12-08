@@ -131,7 +131,7 @@ serialNumber = 00000001123456789000
 | `O`                      | Your full legal name, exactly as in the Trade Register               | `Example B.V.`                     |
 | `CN`                     | Common name, as agreed with your provider. Maximum 64 characters.    | `Example B.V. eHerkenning signing` |
 | `serialNumber`           | Your OIN. Only include it if your provider asks for it in the CSR.   | `00000001123456789000`             |
-| `organizationIdentifier` | Required for G4 certificates. Use the value your provider gives you. | —                                  |
+| `organizationIdentifier` | Required for G4 certificates. Use the value your provider gives you. | Not applicable                      |
 
 Remove any line that your provider doesn't want in the CSR. Your provider issues the certificate with the organization details that it has verified itself, so always check the issued certificate (step 6).
 

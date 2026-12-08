@@ -49,7 +49,7 @@ Authorizations are registered at the authorization registers, not with us. We ca
 Do both:
 
 1. Send a **signed written notice** to the contract contact named in your agreement.
-2. Open a ticket in the support portal with the subject _Offboarding — \<organization>_ for the practical work.
+2. Open a ticket in the support portal with the subject _Offboarding: \<organization>_ for the practical work.
 
 {% hint style="warning" %}
 A ticket alone is not a notice of termination. Your notice period only starts when we receive the signed notice.
@@ -140,9 +140,14 @@ If the cause can't be resolved, or the supervisor decides so, the suspension bec
 
 ## If Simptel leaves the trust framework
 
-If Simptel stops being a broker in the trust framework, your agreement ends automatically, as set out in the terms of use. The trust framework requires us to:
+If Simptel stops being a broker in the trust framework, your agreement ends automatically, as set out in the terms of use. Our exit plan then applies, in one of two ways:
 
-* inform you immediately, by registered letter
+* **Transfer to a successor.** Another admitted broker takes over the service. We tell you which broker, what changes for you, and what you need to do.
+* **Stop without a successor.** You choose a new broker yourself. We give you **at least 60 calendar days** notice before the final service date, together with your configuration and migration information.
+
+In both cases we:
+
+* inform you in writing as soon as the decision is made
 * give you as much time as possible to move to another broker
 * cooperate so that your services can continue
 

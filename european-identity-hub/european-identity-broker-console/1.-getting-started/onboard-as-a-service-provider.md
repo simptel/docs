@@ -163,7 +163,7 @@ You receive a written message in your ticket at every decision. It states the de
 
 After onboarding, you can't edit your organization details yourself. Request each change manually and we make it for you.
 
-1. Open a ticket with the subject _Change organization details — \<organization>_.
+1. Open a ticket with the subject _Change organization details: \<organization>_.
 2. List each field you want to change, with the current value and the new value. For example: display name, organization URL, contact person or technical contact.
 3. We check the request and make the change in pre-production first, then in production.
 4. We confirm the change in your ticket.

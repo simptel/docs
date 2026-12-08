@@ -48,7 +48,7 @@ Keep one row per certificate and per environment.
 | Authorized person at the provider              | Certificate manager                                                                                                                     |
 | Published in                                   | Service catalog entry, your metadata                                                                                                    |
 | Start renewal on                               | July 1, 2027                                                                                                                            |
-| Last ticket number                             | —                                                                                                                                       |
+| Last ticket number                             | Not applicable                                                                                                                           |
 | Status                                         | Active / overlap / retired / revoked                                                                                                    |
 
 ### Check an expiry date
@@ -81,17 +81,17 @@ All dates are examples. The old certificates expire on September 30, 2027.
 | Date (2027)    | Action                                                                                                 | Who                     |
 | -------------- | ------------------------------------------------------------------------------------------------------ | ----------------------- |
 | July 1         | Review your certificate list, check your provider registration, and open a ticket to plan the rollover | You                     |
-| July 5–9       | Create new keys and CSRs, and order the certificates                                                   | You                     |
+| July 5 to 9       | Create new keys and CSRs, and order the certificates                                                   | You                     |
 | By July 23     | Receive and check the new certificates                                                                 | You                     |
 | July 26        | Pre-production: request step 1 (add the new certificates)                                              | You                     |
-| August 2–6     | Pre-production: rehearse all four steps                                                                | You and Simptel         |
+| August 2 to 6     | Pre-production: rehearse all four steps                                                                | You and Simptel         |
 | August 9       | Production: request step 1                                                                             | You                     |
 | By August 11   | New certificates published. Step 2: check the network catalog and wait 2 hours                         | Simptel, then you       |
 | August 16      | Step 3: switch to the new signing and TLS client certificates at the agreed time                       | You, Simptel confirms   |
-| August 16–31   | Overlap: both certificates active                                                                      | You                     |
+| August 16 to 31   | Overlap: both certificates active                                                                      | You                     |
 | September 1    | Step 4: request removal of the old certificates                                                        | You                     |
 | By September 3 | Old certificates removed                                                                               | Simptel, then you check |
-| September 30   | Old certificates expire, about four weeks after the rollover is complete                               | —                       |
+| September 30   | Old certificates expire, about four weeks after the rollover is complete                               | Not applicable           |
 
 ## Before you begin
 
