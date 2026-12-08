@@ -25,7 +25,7 @@ In both options your services **keep their ServiceUUID**. Your users' existing a
 * Check the notice period and the end date in the agreement with your current broker, if you plan to migrate.
 * Make a list of your services with their ServiceID and ServiceUUID, per environment. Your current broker or the public network catalog can give you these.
 * Tell your current broker about your plans. Its cooperation is needed for the catalog changes at the switch.
-* Want to compare brokers first? eHerkenning publishes the approved brokers at [Approved eHerkenning brokers](https://www.eherkenning.nl/nl/contact/erkende-eherkenning-makelaars).
+* Want to compare brokers first? The European Identity Hub is going through admission as a broker, and eHerkenning publishes the approved brokers at [Approved eHerkenning brokers](https://www.eherkenning.nl/nl/contact/erkende-eherkenning-makelaars).
 
 ## How it works
 
