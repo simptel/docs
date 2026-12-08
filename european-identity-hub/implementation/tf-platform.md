@@ -8,7 +8,7 @@ description: >-
 
 If your applications use the **Human Identity Hub** of TF Platform for login, you don't build a SAML connection yourself. eHerkenning and European login are available in the Human Identity Hub as **external authenticators** (government identity providers). Simptel connects them to the European Identity Hub for you.
 
-**TF Platform maps SAML to OpenID Connect.** The European Identity Hub speaks SAML, with responses through the HTTP-Artifact binding over mutual TLS (mTLS), as the trust framework requires. TF Platform handles that SAML connection and gives your applications a standard **OpenID Connect** login. Your developers use any OpenID Connect library, with no SAML, no artifact resolution and no PKIoverheid client certificates in your application.
+**TF Platform maps SAML to OpenID Connect.** The European Identity Hub speaks SAML, with responses through the HTTP-Artifact binding over mutual TLS (mTLS), as the trust framework requires. TF Platform handles that SAML connection and gives your applications a standard **OpenID Connect** login. Your developers use any OpenID Connect library, with no SAML, no artifact resolution and no PKIoverheid certificates in your application.
 
 {% hint style="info" %}
 **Who is this for?** Administrators of a TF Platform organization and tenant. For the screens of TF Platform, see the [TF Platform documentation](https://docs.simptel.com/console) and the [Human Identity Hub documentation](https://docs.simptel.com/human-identity-hub).
@@ -25,16 +25,18 @@ You are still the **service provider** in the eHerkenning trust framework. Your 
 | SAML connection, metadata, artifact resolution | You build and run it | Simptel runs it as part of TF Platform |
 | Protocol for your application | SAML 2.0: requests through HTTP-POST, HTTP-Redirect or SOAP, responses through HTTP-Artifact, mTLS | OpenID Connect |
 | Login result | Your application checks the SAML result | The Human Identity Hub checks the SAML result and passes the user to your application in OpenID Connect tokens |
+| PKIoverheid certificates | You install your certificates in your application | You request your own PKIoverheid certificates and Simptel support installs them in TF Platform for the connection between TF Platform and the European Identity Hub. Simptel uses its own PKIoverheid certificates for the connection between the European Identity Hub and the rest of the network |
 | Turning eHerkenning or European login on or off | In your application | As an external authenticator at tenant level, if your tenant policy allows it |
 
 ## Steps
 
 1. **Onboard as a service provider.** Follow [Onboard as a service provider](../get-started/onboard-as-a-service-provider.md). In your request, say that you use TF Platform and give the name of your TF Platform organization and tenant.
-2. **Publish your services.** Give us the details of each service as described in [Publish and manage services](../configure/publish-and-manage-services.md).
-3. **Enable the external authenticator.** In the tenant of your Human Identity Hub, enable eHerkenning and, if your service qualifies, European login. Authenticators are configured at tenant level; see the [Human Identity Hub documentation](https://docs.simptel.com/human-identity-hub) for your tenant policy.
-4. **Connect your applications with OpenID Connect.** Register each application as an OpenID Connect client in your tenant and use a standard OpenID Connect library. See the [Human Identity Hub documentation](https://docs.simptel.com/human-identity-hub) for the client settings and the claims you receive.
-5. **Decide what users may do.** A successful login proves who is acting and for which organization. Set the roles and permissions in your application or in TF Platform.
-6. **Test and go live.** Run the tests and the dry run in [Test your connection and go live](test-and-go-live.md) with your pre-production tenant. We support you in moving to production after all tests and the dry run have passed.
+2. **Get your PKIoverheid certificates to us.** Request the signing, encryption and TLS client certificates for your organization, with a separate key pair for pre-production and production, as described in [Request a PKIoverheid certificate](../configure/request-a-pkioverheid-certificate.md). Ask Simptel support for the secure channel to hand over the certificates and their private keys, and use only that channel. Never send a private key by email or in a ticket. Simptel support installs the certificates in TF Platform for your pre-production and production connection. For renewal, see [Renew and replace certificates](../configure/renew-and-replace-certificates.md).
+3. **Publish your services.** Give us the details of each service as described in [Publish and manage services](../configure/publish-and-manage-services.md).
+4. **Enable the external authenticator.** In the tenant of your Human Identity Hub, enable eHerkenning and, if your service qualifies, European login. Authenticators are configured at tenant level; see the [Human Identity Hub documentation](https://docs.simptel.com/human-identity-hub) for your tenant policy.
+5. **Connect your applications with OpenID Connect.** Register each application as an OpenID Connect client in your tenant and use a standard OpenID Connect library. See the [Human Identity Hub documentation](https://docs.simptel.com/human-identity-hub) for the client settings and the claims you receive.
+6. **Decide what users may do.** A successful login proves who is acting and for which organization. Set the roles and permissions in your application or in TF Platform.
+7. **Test and go live.** Run the tests and the dry run in [Test your connection and go live](test-and-go-live.md) with your pre-production tenant. We support you in moving to production after all tests and the dry run have passed.
 
 ## Related
 
