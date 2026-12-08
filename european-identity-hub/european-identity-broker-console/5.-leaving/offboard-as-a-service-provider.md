@@ -7,7 +7,7 @@ This guide explains how to end your use of Simptel as your eHerkenning broker in
 {% endhint %}
 
 {% hint style="info" %}
-**Removing just one service?** You don't need to offboard. Ask us to delete that service. See [Publish and manage your services](file:///vvDeKYmoEHaMFuuEOCbC/b67ac1d2-9e2f-4b20-94b6-25a9188277b3/services/publish-and-manage-services.md#add-change-or-remove-services).
+**Removing just one service?** You don't need to offboard. Ask us to delete that service. See [Publish and manage your services](../3.-services/publish-and-manage-services.md#add-change-or-remove-services).
 {% endhint %}
 
 The notice period, deadlines and retention periods that apply to you are set out in **your signed agreement**. Where this guide and your agreement differ, your agreement applies.

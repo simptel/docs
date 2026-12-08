@@ -19,7 +19,7 @@ When you connect your service to eHerkenning or European login, you join the Ele
 | **Sign the self-declaration** | You declare that you meet the obligations of the trust framework. We keep the signed declaration and show it to the supervisor on request. |
 | **Choose the right level of assurance** | You choose the level for each service based on a risk analysis. The [Regelhulp Betrouwbaarheidsniveaus](https://www.logius.nl/domeinen/toegang/regelhulp-betrouwbaarheidsniveaus) helps public organizations choose. |
 | **Request only the data you need** | You request an attribute only if your service needs it, with a clear purpose. |
-| **Use the BSN only if you may** | You request the citizen service number (BSN) only if your organization is on the BSN authorization list. |
+| **Use the BSN only if you may** | You request the citizen service number (BSN) only if your organization is on the BSN authorization list. Logius keeps this list; you get on it after the Rijksdienst voor Identiteitsgegevens (RvIG) has confirmed that you may use the BSN. |
 | **Describe your services correctly** | Your service names and descriptions are correct and understandable, because administrators use them to grant authorizations. |
 | **Keep your certificates valid** | You renew your certificates before they expire and keep your private keys safe. |
 | **Check every login result** | Your application checks the signature, audience and validity of every login result before it gives access. |

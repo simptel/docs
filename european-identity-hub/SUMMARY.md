@@ -1,6 +1,7 @@
 # Table of contents
 
 * [European Identity Broker Console](README.md)
+  * [What you can do with the eID Hub](european-identity-broker-console/what-you-can-do-with-the-eid-hub.md)
   * [Glossary](european-identity-broker-console/glossary.md)
   * [1. Getting Started](european-identity-broker-console/1.-getting-started/README.md)
     * [Onboard as a Service Provider](european-identity-broker-console/1.-getting-started/onboard-as-a-service-provider.md)
@@ -23,3 +24,9 @@
     * [Get support and report incidents](european-identity-broker-console/6.-support-and-service/get-support-and-report-incidents.md)
     * [Service levels](european-identity-broker-console/6.-support-and-service/service-levels.md)
     * [Security, privacy and compliance](european-identity-broker-console/6.-support-and-service/security-privacy-and-compliance.md)
+  * [7. Service Provider Console](european-identity-broker-console/7.-service-provider-console/README.md)
+    * [Sign in to the Service Provider Console](european-identity-broker-console/7.-service-provider-console/sign-in-to-the-service-provider-console.md)
+    * [Check your verification status](european-identity-broker-console/7.-service-provider-console/check-your-verification-status.md)
+    * [Monitor your logins, services and certificates](european-identity-broker-console/7.-service-provider-console/monitor-your-logins-services-and-certificates.md)
+    * [Request changes from the console](european-identity-broker-console/7.-service-provider-console/request-changes-from-the-console.md)
+    * [Service Provider Console reference](european-identity-broker-console/7.-service-provider-console/service-provider-console-reference.md)
