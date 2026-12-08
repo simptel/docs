@@ -67,7 +67,8 @@ A ticket alone is not a notice of termination. Your notice period only starts wh
 8. **We remove or hand over your service entries** at the agreed moment and publish the change. From then on, we refuse login requests for those services.
 9. **Check the result in the network.** After the publication stages, your ServiceIDs should no longer appear under Simptel (stop), or should appear under your new broker (move). See <a href="../../#how-changes-reach-the-eherkenning-network" target="_blank">How changes reach the network</a>.
 10. **Remove Simptel from your systems:** our broker metadata, our addresses, our certificates and any allow-list entries. If you are moving, replace them with those of your new broker.
-11. **Decide what to do with your certificates.** They belong to you, and we never held your private keys.
+11. **Decide what to do with your certificates.** They belong to you. Outside TF Platform, we never held your private keys.
+    * If you use TF Platform: your key pairs are stored in your TF Platform tenant. If you generated the key pair in TF Platform, the private key can't be exported, so order a new certificate for your new broker. Remove your key pairs from the tenant, or delete the tenant, when you no longer need them.
     * If you keep using the same certificate with your new broker: keep it, and **don't** revoke it.
     * If you stop using it: ask your certificate provider to revoke it, and destroy the private key according to your own policy.
 12. **We close everything down on the end date.** You don't need to do anything in the Service Provider Console. We remove your organization from the Service Provider Console, switch off your pre-production and production connections, remove your metadata and certificates from our active configuration, and close any accounts and test access of your staff.
