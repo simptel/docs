@@ -12,6 +12,9 @@ description: >-
 
 ## Before you start
 
+You sign in to the console **only** with your organization's own OpenID Connect provider, such as Microsoft Entra ID, Google or another OpenID Connect provider that we have configured for you.
+
+
 * Your organization's OpenID provider is connected to the console for the environment you want to work in. See [Connect your OpenID provider](connect-your-openid-provider.md).
 * Your identity provider administrator has given you access to the console application. Ask them if you don't have access.
 * You know the address of the console. The test environment has its own console address, so check that you open the console for the environment you want to work in.

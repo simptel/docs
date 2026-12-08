@@ -33,6 +33,7 @@ The **Service Provider Console** is the web portal of the eID Hub for your organ
 
 | Guide | Type |
 | --- | --- |
+| [Connect your OpenID provider](connect-your-openid-provider.md) | How-to guide |
 | [Sign in to the Service Provider Console](sign-in-to-the-service-provider-console.md) | How-to guide |
 | [Check your verification status](../get-started/check-your-verification-status.md) | How-to guide |
 | [Monitor your logins, services and certificates](monitor-your-logins-services-and-certificates.md) | How-to guide |
