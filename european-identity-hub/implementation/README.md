@@ -27,6 +27,8 @@ Whatever you choose, you need:
 
 We work together with the developers and software suppliers who build applications for service providers. If you develop or maintain software that connects to the eID Hub for one or more service providers, contact us at **eid-support@simptel.com** to join our developer program. We help you with the design of your connection, testing in pre-production and the go-live of the service providers you work for.
 
+
+If you also resell the eID Hub as a partner, the trust framework sets [requirements for external sales channels](https://afsprakenstelsel.etoegang.nl/Startpagina/as/eisen-communicatie-bij-samenwerking-met-externe-ve). In short: state in all your communication, and on the home page of your website, that you are a reseller of the recognized eHerkenning provider Simptel Services B.V.; show our logo next to the eHerkenning logo; don't use the eHerkenning marks in a domain name or business name; don't use the terms "recognized" or "provider" for yourself; don't present us as the only seller of eHerkenning; and be clear about all costs. We check this with you before you start.
 ## Steps on the side of your software supplier
 
 Our guides describe what the eID Hub requires and which values you need. For the screens and commands of your own software, such as Keycloak, follow the documentation of that software. Our guides link to it where it helps.

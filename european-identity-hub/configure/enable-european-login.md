@@ -34,7 +34,9 @@ European login lets users from other EU and EEA countries log in to your service
 * Show the button **separately** from your eHerkenning button.
 * Place the **EU flag next to** the button. The flag itself must not be the button.
 * The button starts a login in which the eIDAS connection is preselected. We send you the identifier to use for this in your ticket.
-* Use the logos, standard texts and key messages from the official **eIDAS communication toolkit** in all communication about European login.
+* Use the logos, standard texts and key messages from the official **eIDAS communication toolkit** in all communication about European login. We give you the toolkit.
+* Don't add your own statements about eIDAS during the login process.
+* Follow the [eIDAS communication guidelines of the trust framework](https://afsprakenstelsel.etoegang.nl/Startpagina/as/richtlijnen-communicatie-eidas).
 
 ## Level of assurance
 

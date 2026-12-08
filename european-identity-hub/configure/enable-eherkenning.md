@@ -46,7 +46,7 @@ Configure your application with our broker metadata, your ServiceID and your pre
 
 ### Step 5: Add the eHerkenning button
 
-Add an eHerkenning login button to your login page. Use the eHerkenning logo and the standard texts from the communication guidelines on [eherkenning.nl](https://www.eherkenning.nl). Tell your users at which level of assurance they log in, so that they can arrange the right login means.
+Add an eHerkenning login button to your login page. We give you the communication manual and the toolkit of eHerkenning, with the eHerkenning logo, the assurance level badges and the login buttons, and we advise you on the mandatory and optional brand guidelines. Use only these logos, buttons and standard texts, and follow the [communication rules of the trust framework](https://afsprakenstelsel.etoegang.nl/Startpagina/as/communicatie). Users choose their eHerkenning provider on the standard selection page that we show. Tell your users at which level of assurance they log in, so that they can arrange the right login means.
 
 ### Step 6: Test in pre-production
 

@@ -128,12 +128,12 @@ We set up production and publish your service. You log in once with a real user 
 
 ## How to sign the self-declaration
 
-* **Use our template without changes.** We send you the current template of the trust framework. It asks for your legal name, trade name, Chamber of Commerce number, a contact person, and the date, place, name and signature of the signatory.
+* **Use the current template without changes.** Download the most recent version of the [service provider self-declaration template](https://afsprakenstelsel.etoegang.nl/Startpagina/as/template-zelfverklaring-dienstverlener) from the [templates and forms](https://afsprakenstelsel.etoegang.nl/Startpagina/as/templates-en-formulieren) of the trust framework. We also send it to you. It asks for your legal name, trade name, Chamber of Commerce number, a contact person, and the date, place, name and signature of the signatory.
 * **Read the declarations before you sign.** The template contains six declarations, including responsibility for your metadata and service catalog data and for the security of the systems behind your service. By signing, you declare that you can show that you comply.
 * **Who signs:** your statutory director, or someone with a power of attorney. A power of attorney must be attached.
 * **How to sign:** you can sign the PDF digitally. If you sign on paper, initial every page and send a scan.
 * **How to send it:** through the secure document channel only. Don't upload it in the Service Provider Console. We add it to your file for you.
-* **When to sign again:** after a change to your legal entity, such as a merger, takeover or split. Tell us about such changes **before** they take effect.
+* **When to sign again:** every year in January, when we ask you for a new self-declaration, and after a change to your legal entity, such as a merger, takeover or split. Tell us about such changes **before** they take effect.
 
 {% hint style="info" %}
 The trust framework requires us to keep your self-declaration and show it to the supervisor, the Dutch Authority for Digital Infrastructure (RDI), on request. If we have doubts about your compliance, we must report this to the supervisor.
