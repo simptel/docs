@@ -38,8 +38,10 @@ Because the trust framework sets the rules for every participant, the eID Hub wo
 
 We set up every change twice:
 
-1. **Pre-production**: a test environment connected to the eHerkenning test network. You test here first.
-2. **Production**: the live environment. We only make a change here after you approve it in writing.
+1. **Pre-production**: a test environment connected to the eHerkenning test network. You always test here first.
+2. **Production**: the live environment. We only make a change here after it has passed the test in pre-production and you approve it in writing.
+
+There are no exceptions: a new connection, a new service, a new attribute and a certificate change all go through pre-production first, also when the change is small or urgent. We support you in moving each change to production. See [Test your connection and go live](../implementation/test-and-go-live.md).
 
 Use separate keys and certificates for each environment. Never use a production private key in pre-production.
 

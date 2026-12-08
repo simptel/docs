@@ -32,7 +32,7 @@ While a status is not **Approved**, the console shows **Verification in progress
 
 ## When we check again
 
-* **Every year**, we repeat the checks and ask you for a new self-declaration.
+* **Every year, in January**, we repeat the checks and ask you for a new self-declaration.
 * **When your organization changes**, such as its name, legal form, OIN, Chamber of Commerce number, signatory or certificate holder. Report the change with **Request to update details** on the **Support** page. See [Request changes from the console](../console/request-changes-from-the-console.md).
 
 ## Related

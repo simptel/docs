@@ -87,7 +87,7 @@ For a calamity or a crisis, we also keep a contact person available 24/7, and we
 
 ## Personal data breaches
 
-If an incident at our side is a personal data breach that affects your data, we inform you **within 72 hours** after we discover it, as agreed in the data processing agreement. You remain responsible for notifying the Dutch Data Protection Authority and your users, where required. We give you the information you need for that.
+If an incident at our side is a personal data breach that affects your data, we inform you **without undue delay** after we discover it, as agreed in the data processing agreement. You remain responsible for notifying the Dutch Data Protection Authority and your users, where required. We give you the information you need for that.
 
 ## Planned maintenance
 
