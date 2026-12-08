@@ -7,25 +7,20 @@ description: This article describes how to modify an organization in TF Platform
 #### Steps to Modify Your Organization:
 
 1. **Sign In**\
-   Log in to your TF Platform account.\
-
+   Log in to your TF Platform account.<br>
 2. **Access Organizations**\
-   Select **Organizations** from the menu.\
-
+   Select **Organizations** from the menu.<br>
 3. **Locate Your Organization**
    * Find the organization you want to modify.
-   * Click on the organization name to access its settings.\
-
+   * Click on the organization name to access its settings.<br>
 4. **Edit Organization Details**\
    Modify the necessary details such as:
    * **Organization Name**
    * **Registration Number**
-   * **Country & Address**\
-
+   * **Country & Address**<br>
 5. **eKYC Re-verification**\
    Note that changes may require a new eKYC process to verify the updated information.\
-   Complete the eKYC to ensure compliance and security.\
-
+   Complete the eKYC to ensure compliance and security.<br>
 6. **Save Changes**\
    After updating the details and completing eKYC, ensure you save the changes.
 

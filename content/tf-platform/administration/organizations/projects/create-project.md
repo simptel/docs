@@ -11,17 +11,13 @@ description: This article provides instructions for creating a project in the TF
 #### Steps to Create a Project:
 
 1. **Sign In**\
-   Log into the TF Platform Portal and choose your organization.\
-
+   Log into the TF Platform Portal and choose your organization.<br>
 2. **Access Projects**\
-   Navigate to **Projects** from the sidebar.\
-
+   Navigate to **Projects** from the sidebar.<br>
 3. **Create a New Project**\
-   Click on the "Create a Project" option.\
-
+   Click on the "Create a Project" option.<br>
 4. **Enter Project Details**\
-   Fill in the project display name and description.\
-
+   Fill in the project display name and description.<br>
 5. **Confirm Creation**\
    Click **+ Create project.**
 

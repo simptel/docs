@@ -9,8 +9,7 @@ description: >-
 By default, your tenant will be assigned a platform subdomain (`[subdomain].tfplatform.com`).
 
 However, we recommend setting up your own domain for an improved user experience. A custom domain can enhance your brand identity, build trust, and provide a more personalized experience for your end users.\
-\
-
+<br>
 
 ### Choose a subdomain
 

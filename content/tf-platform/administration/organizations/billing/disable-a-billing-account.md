@@ -25,4 +25,4 @@ description: This article provides an overview to disable a billing account.
 If you disable your active billing account, all services for linked projects will stop, and your data will be retained for **30 days**. After this period, the data cannot be recovered.
 {% endhint %}
 
-\
+<br>

@@ -20,21 +20,16 @@ Deleting a project from the TF Platform **permanently removes it**, including al
 #### Steps to Delete a Project:
 
 1. **Sign In**\
-   Log into the TF Platform Portal and choose your organization.\
-
+   Log into the TF Platform Portal and choose your organization.<br>
 2. **Access Projects** \
-   Navigate to Projects from the sidebar.\
-
+   Navigate to Projects from the sidebar.<br>
 3. **Locate Your Project**
    * Select **View Project** to access project settings and find the project ID.
-   * Expand the menu next to the project.\
-
+   * Expand the menu next to the project.<br>
 4. **Select Delete Option**\
-   Look for the **Delete** option within the project settings.\
-
+   Look for the **Delete** option within the project settings.<br>
 5. **Confirm Deletion**\
-   A confirmation prompt will appear. Review the warning and confirm that you want to delete the project.\
-
+   A confirmation prompt will appear. Review the warning and confirm that you want to delete the project.<br>
 6. **Final Confirmation**\
    Once confirmed, the project will be marked for deletion, and you will have 30 days to recover it if needed.
 
