@@ -56,7 +56,7 @@ You can't change the level of assurance of a published service. A different leve
 
 ## Choose a broker
 
-Service providers connect to eHerkenning through a broker. eHerkenning publishes the list of approved brokers on its website: see [Approved eHerkenning brokers](https://www.eherkenning.nl/nl/contact/erkende-eherkenning-makelaars). All approved brokers meet the same requirements of the trust framework, so the differences are in the service around the connection. Compare brokers on:
+Service providers connect to eHerkenning through a broker. eHerkenning publishes the list of approved brokers on its website: see [Approved eHerkenning brokers](https://www.eherkenning.nl/nl/contact/erkende-eherkenning-makelaars). The European Identity Hub is going through admission as a broker under the trust framework, so Simptel appears on this list once admission is complete. All approved brokers meet the same requirements of the trust framework, so the differences are in the service around the connection. Compare brokers on:
 
 | What to compare | How the European Identity Hub handles it |
 | --- | --- |
