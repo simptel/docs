@@ -71,7 +71,7 @@ Open a ticket with the information listed above. We confirm receipt and give you
 
 We ask you what your service does, who logs in (for example organizations, intermediaries, or users from other EU countries), which level of assurance you need and why, and which data you want to receive about the user.
 
-We check that your service fits the eHerkenning trust framework and what the eID Hub supports. You receive one of two answers: we can proceed, or we can't, with the reasons.
+We check that your service fits the eHerkenning trust framework and what the European Identity Hub supports. You receive one of two answers: we can proceed, or we can't, with the reasons.
 
 {% hint style="warning" %}
 Services that require the citizen service number (BSN) are currently not supported.
@@ -160,7 +160,7 @@ You receive a written message in your ticket at every decision. It states the de
 * The signatory is not a statutory director and no power of attorney is attached, or a required second signature is missing.
 * The text of the self-declaration was changed, or fields are empty.
 * The certificate is not a PKIoverheid certificate, has expired or been revoked, or names another organization.
-* The service doesn't fit the trust framework, or needs a feature that the eID Hub doesn't offer.
+* The service doesn't fit the trust framework, or needs a feature that the European Identity Hub doesn't offer.
 * A URL or name is a placeholder.
 
 ## If something goes wrong

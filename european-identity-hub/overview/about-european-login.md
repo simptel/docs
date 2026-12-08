@@ -3,7 +3,7 @@
 European login lets users from other EU and EEA countries log in to your Dutch online service with a login means from **their own country**. European login is also known as **eIDAS**: it is based on the European eIDAS Regulation (EU) No 910/2014, which makes national login means recognized across borders.
 
 {% hint style="warning" %}
-**European login is not "EU Login".** _EU Login_ is the European Commission's own account service for its applications. The eID Hub doesn't support EU Login. If someone asks you to "enable EU Login", check which one they mean.
+**European login is not "EU Login".** _EU Login_ is the European Commission's own account service for its applications. The European Identity Hub doesn't support EU Login. If someone asks you to "enable EU Login", check which one they mean.
 {% endhint %}
 
 ## Who uses it
@@ -12,7 +12,7 @@ European login lets users from other EU and EEA countries log in to your Dutch o
 * **Service providers:** Dutch organizations with a public task. These organizations are generally required to accept recognized European login means for services that need a substantial or high level of assurance.
 
 {% hint style="info" %}
-**Currently available for organizations.** Through the eID Hub, European login is currently available for users who log in on behalf of an organization. Contact us if you also need to serve individuals.
+**Currently available for organizations.** Through the European Identity Hub, European login is currently available for users who log in on behalf of an organization. Contact us if you also need to serve individuals.
 {% endhint %}
 
 ## How it works
@@ -20,9 +20,9 @@ European login lets users from other EU and EEA countries log in to your Dutch o
 European login uses the **same connection** as eHerkenning. You don't need a second integration.
 
 1. The user selects the **European login** button on your website.
-2. The eID Hub sends the user to the Dutch eIDAS connection.
+2. The European Identity Hub sends the user to the Dutch eIDAS connection.
 3. The user selects their country and logs in with a login means from that country.
-4. Their country sends the result back through the Dutch eIDAS connection and the eID Hub.
+4. Their country sends the result back through the Dutch eIDAS connection and the European Identity Hub.
 5. Your application receives the identifier of the organization and, if requested, extra data.
 
 The data comes **only from the user's own country**. Data from Dutch registers is never added.

@@ -6,10 +6,10 @@ description: >-
 
 # About the Service Provider Console
 
-The **Service Provider Console** is the web portal of the eID Hub for your organization. It shows how your connection is set up and how it performs: your logins, your services, your clients and your certificates. From the console you also send us requests, such as a change to your organization details.
+The **Service Provider Console** is the web portal of the European Identity Hub for your organization. It shows how your connection is set up and how it performs: your logins, your services, your clients and your certificates. From the console you also send us requests, such as a change to your organization details.
 
 {% hint style="info" %}
-**The console shows; we change.** You don't edit services, clients or certificates in the console. You request every change, and we make it for you in pre-production first and then in production. See [What you can do with the eID Hub](../overview/what-you-can-do-with-the-eid-hub.md).
+**The console shows; we change.** You don't edit services, clients or certificates in the console. You request every change, and we make it for you in pre-production first and then in production. See [What you can do with the European Identity Hub](../overview/what-you-can-do-with-the-eid-hub.md).
 {% endhint %}
 
 ## What you find in the console

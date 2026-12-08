@@ -1,6 +1,6 @@
 # European Identity Hub
 
-The **Simptel eID Hub** lets users log in to your online services with **eHerkenning** and, where your service qualifies, with **European login (eIDAS)**. In the eHerkenning trust framework, Simptel Services B.V. is your **broker** and you are the **service provider**.
+The **European Identity Hub** lets users log in to your online services with **eHerkenning** and, where your service qualifies, with **European login (eIDAS)**. In the eHerkenning trust framework, Simptel Services B.V. is your **broker** and you are the **service provider**.
 
 These guides are for the people in your organization who decide on, build and run your eHerkenning login.
 
@@ -8,7 +8,7 @@ These guides are for the people in your organization who decide on, build and ru
 
 | You are | Start with |
 | --- | --- |
-| Deciding whether the eID Hub fits your organization | [What you can do with the eID Hub](overview/what-you-can-do-with-the-eid-hub.md) |
+| Deciding whether the European Identity Hub fits your organization | [What you can do with the European Identity Hub](overview/what-you-can-do-with-the-eid-hub.md) |
 | Already connected through another broker | [Migrate from another broker or run alongside it](get-started/migrate-from-another-broker.md) |
 | Contract owner, starting the onboarding | [Onboard as a service provider](get-started/onboard-as-a-service-provider.md) |
 | Developer or administrator, building the connection | [Choose your implementation](implementation/README.md) |
@@ -19,7 +19,7 @@ These guides are for the people in your organization who decide on, build and ru
 
 ## Your journey
 
-1. **Understand** what the eID Hub offers: [What you can do with the eID Hub](overview/what-you-can-do-with-the-eid-hub.md), [About eHerkenning](overview/about-eherkenning.md) and [About European login](overview/about-european-login.md).
+1. **Understand** what the European Identity Hub offers: [What you can do with the European Identity Hub](overview/what-you-can-do-with-the-eid-hub.md), [About eHerkenning](overview/about-eherkenning.md) and [About European login](overview/about-european-login.md).
 2. **Get started**: [onboard](get-started/onboard-as-a-service-provider.md), read [your obligations](get-started/your-obligations-as-a-service-provider.md) and [check your verification status](get-started/check-your-verification-status.md).
 3. **Configure** [eHerkenning](configure/enable-eherkenning.md), your [services](configure/publish-and-manage-services.md), [attributes](configure/request-additional-attributes.md) and [certificates](configure/request-a-pkioverheid-certificate.md).
 4. **Implement** with [your own SAML application](implementation/connect-your-own-saml-application.md), [Keycloak](implementation/keycloak.md) or [TF Platform](implementation/tf-platform.md).
@@ -58,7 +58,7 @@ Never send us a private key, a passphrase, a `.p12` or `.pfx` file, or a copy of
 
 ## Next steps
 
-* [What you can do with the eID Hub](overview/what-you-can-do-with-the-eid-hub.md)
+* [What you can do with the European Identity Hub](overview/what-you-can-do-with-the-eid-hub.md)
 * [Onboard as a service provider](get-started/onboard-as-a-service-provider.md)
 * [Migrate from another broker or run alongside it](get-started/migrate-from-another-broker.md)
 * [Choose your implementation](implementation/README.md)

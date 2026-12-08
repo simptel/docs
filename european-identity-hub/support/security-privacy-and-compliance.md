@@ -1,6 +1,6 @@
 ---
 description: >-
-  This page explains how we protect the eID Hub, which data we process, and
+  This page explains how we protect the European Identity Hub, which data we process, and
   how we are supervised.
 ---
 
@@ -46,9 +46,9 @@ Request audit support through a ticket at **eid-support@simptel.com**. Mention t
 | **Signed and encrypted messages** | Messages between you, us and the other participants are signed with PKIoverheid certificates and sent over mutual TLS, following the NCSC guidelines for TLS. |
 | **Keys in a hardware security module** | Our private keys are kept in a cloud HSM and can't be exported. |
 | **Separate environments** | Pre-production and production use separate systems, keys and certificates. |
-| **Controlled changes** | Every change to the eID Hub is reviewed, tested in pre-production and approved before it goes live. |
+| **Controlled changes** | Every change to the European Identity Hub is reviewed, tested in pre-production and approved before it goes live. |
 | **Monitoring and threat information** | We monitor the service day and night and use the advisories of the Dutch National Cyber Security Centre (NCSC). |
-| **Hosting in the European Union** | The eID Hub runs in data centers in the European Union. |
+| **Hosting in the European Union** | The European Identity Hub runs in data centers in the European Union. |
 
 ## Which data we process
 

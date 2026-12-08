@@ -173,7 +173,7 @@ Your service passes through these stages:
 | Stage                 | What has happened                                     | What works                                            |
 | --------------------- | ----------------------------------------------------- | ----------------------------------------------------- |
 | Received              | Your ticket is complete                               | Nothing yet                                           |
-| Set up                | Your entry exists in the eID Hub for that environment | Nothing in the network yet                            |
+| Set up                | Your entry exists in the European Identity Hub for that environment | Nothing in the network yet                            |
 | Published             | We have added it to our signed catalog file           | Waiting for Logius                                    |
 | Collected             | Logius has merged it into the network catalog         | Visible in the network catalog                        |
 | Active in the network | All participants have loaded the new catalog          | Authorizations can be registered and users can log in |
