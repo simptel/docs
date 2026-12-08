@@ -1,6 +1,6 @@
 # Table of contents
 
-## Tf platform
+## TF Platform
 
 * [Overview](README.md)
 * [Data regions](tf-platform/data-regions.md)

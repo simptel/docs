@@ -18,7 +18,7 @@ PBKDF2 (Password-Based Key Derivation Function 2) is a key stretching algorithm 
 | ----------------- | ------------------------------------------------------------------------------------------------------------------------------ | ----------------------------------------------------------------------------------------------------------------------- |
 | **Hash Function** | `SHA-256` or `SHA-512`                                                                                                         | Selects the underlying HMAC hash function.                                                                              |
 | **Key Length**    | <p>Based on hash function:<br>• <code>SHA-256</code> → 32 bytes (256 bits)<br>• <code>SHA-512</code> → 64 bytes (512 bits)</p> | Length of the derived key.                                                                                              |
-| **Iterations**    | `300,000` – `600,000`                                                                                                          | Number of hashing rounds to slow down brute-force attacks. Higher values improve security but increase processing time. |
+| **Iterations**    | `300,000`, `600,000`                                                                                                          | Number of hashing rounds to slow down brute-force attacks. Higher values improve security but increase processing time. |
 
 ***
 

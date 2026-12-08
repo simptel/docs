@@ -1,4 +1,6 @@
-# Event Log Streaming - Coming soon
+# Event log streaming
+
+Stream the audit log of TF Platform to your own SIEM system, so that your security team can monitor, alert on and retain platform activity together with your other logs.
 
 #### Steps to configure audit log streaming <a href="#workflow" id="workflow"></a>
 

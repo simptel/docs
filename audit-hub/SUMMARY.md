@@ -2,4 +2,4 @@
 
 * [Overview](README.md)
   * [Events Log Monitor](overview/events-log-monitor.md)
-  * [Event Log Streaming - Coming soon](overview/event-log-streaming-coming-soon.md)
+  * [Event Log Streaming](overview/event-log-streaming-coming-soon.md)

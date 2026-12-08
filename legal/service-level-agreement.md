@@ -8,7 +8,7 @@ Where Simptel has agreed on a custom SLA in a signed contract with a Client, the
 ### 1. Definitions
 
 * **Incident**: Any event that causes unavailability or significant degradation of a Simptel Service, impacting the Client’s ability to use it.
-* **Business Hours**: Monday to Friday from 08:30 – 17:00 CET/CEST, excluding Dutch national holidays.
+* **Business Hours**: Monday to Friday from 08:30, 17:00 CET/CEST, excluding Dutch national holidays.
 * **Business Day**: Eight consecutive Business Hours.
 * **Network Operations Centre (NOC)**: A 24/7/365 staffed team responsible for monitoring Simptel services and responding to incidents.
 * **Beta / Early Access**: A feature or service still under development, which may not yet be fully operational or stable.
@@ -70,11 +70,11 @@ Simptel aims to respond to support requests within **one Business Day**.
 
 Incidents are prioritized according to impact and urgency:
 
-* **P1 – Critical**: Widespread service outage, business-critical impact
-* **P2 – High**: Major functionality impaired, limited workaround available
-* **P3 – Medium**: Partial degradation or reduced performance
-* **P4 – Low**: Minor impact, workaround available
-* **P5 – Informational**: Cosmetic issues or non-service-affecting reports
+* **P1, Critical**: Widespread service outage, business-critical impact
+* **P2, High**: Major functionality impaired, limited workaround available
+* **P3, Medium**: Partial degradation or reduced performance
+* **P4, Low**: Minor impact, workaround available
+* **P5, Informational**: Cosmetic issues or non-service-affecting reports
 
 Clients can monitor ongoing incidents via the **Status Page**:  [https://simptel.statuspage.io/](https://simptel.statuspage.io/)
 

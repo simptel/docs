@@ -54,6 +54,20 @@ EH3 is the most widely used level. A user with a higher-level login means can al
 You can't change the level of assurance of a published service. A different level needs a new service, and users need new authorizations for it.
 {% endhint %}
 
+## Choose a broker
+
+Service providers connect to eHerkenning through a broker. eHerkenning publishes the list of approved brokers on its website: see [Approved eHerkenning brokers](https://www.eherkenning.nl/nl/contact/erkende-eherkenning-makelaars). All approved brokers meet the same requirements of the trust framework, so the differences are in the service around the connection. Compare brokers on:
+
+| What to compare | How the European Identity Hub handles it |
+| --- | --- |
+| **Price**, one-time and recurring | Set out in your agreement with us. See [Service Specific Terms](https://docs.simptel.com/legal/service-specific-terms). |
+| **Custom work** | Our developer program supports the developers of your application. See [Choose your implementation](../implementation/README.md). |
+| **Level of support** | Defined support hours, response times and a 24/7 route for incidents. See [Get support](../support/get-support-and-report-incidents.md). |
+| **Service level agreement** | Availability, performance and support targets are fixed in our [Service Level Agreement](https://docs.simptel.com/legal/service-level-agreement-european-identity-hub). |
+| **Your software supplier** | We work directly with your software supplier or developers, and TF Platform gives them an OpenID Connect sign-in. |
+
+Already connected through another broker? See [Migrate from another broker or run alongside it](../get-started/migrate-from-another-broker.md).
+
 ## Get started
 
 * <a href="../get-started/onboard-as-a-service-provider.md" target="_blank">Onboard as a service provider</a>

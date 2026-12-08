@@ -20,9 +20,9 @@ If no version header is provided, the **latest stable major version** will be us
 
 TF Platform follows **semantic versioning (semver)** in the format **{major}.{minor}.{patch}**:
 
-* **Major (X.0.0)** – breaking changes, not backward-compatible.
-* **Minor (X.Y.0)** – backward-compatible new features.
-* **Patch (X.Y.Z)** – bug fixes and minor improvements.
+* **Major (X.0.0):** breaking changes, not backward-compatible.
+* **Minor (X.Y.0):** backward-compatible new features.
+* **Patch (X.Y.Z):** bug fixes and minor improvements.
 
 **Examples:** v1.2.0, v2.0.3, v3.1.1.
 

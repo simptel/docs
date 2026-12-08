@@ -12,23 +12,23 @@ TF Platform (The Future Platform) is a white-label Communications & Identity pla
 
 ### Identity & Access
 
-* **Authentication Engine** – authentication services.
-* **Authorization Engine** – access control and policy enforcement.
-* **Accounting Engine** – event logging and accountability.
-* **Human Identity Hub** – human identity management.
-* **Machine Identity Hub** – machine and service identity management.
-* **Identity Self-Service Portal** – subscriber-facing portal.
+* **Authentication Engine:** authentication services.
+* **Authorization Engine:** access control and policy enforcement.
+* **Accounting Engine:** event logging and accountability.
+* **Human Identity Hub:** human identity management.
+* **Machine Identity Hub:** machine and service identity management.
+* **Identity Self-Service Portal:** subscriber-facing portal.
 
 ***
 
 ### Security & Privacy&#x20;
 
-* **Consent & Privacy Hub** – consent and privacy controls.
-* **Audit Hub** – auditing of platform events.
+* **Consent & Privacy Hub:** consent and privacy controls.
+* **Audit Hub:** auditing of platform events.
 
 ***
 
 ### Integration & Communication&#x20;
 
-* **Communication Engine** – messaging and communication services.
-* **Integration Hub** – connectors and system integrations.
+* **Communication Engine:** messaging and communication services.
+* **Integration Hub:** connectors and system integrations.
