@@ -13,7 +13,7 @@ In this setup, **Keycloak** is the bridge between your applications and the eID 
 {% endhint %}
 
 {% hint style="warning" %}
-**Check artifact support first.** The eID Hub sends the login result with the **HTTP-Artifact binding**: Keycloak must fetch the result from us with a SOAP `ArtifactResolve` request over mutual TLS. The Keycloak guide for SAML identity providers describes the HTTP-POST and Redirect bindings, but not artifact resolution. Before you start, confirm that your Keycloak version or a Keycloak extension you use can resolve artifacts as a service provider, present a TLS client certificate, and decrypt the identifiers we send. Contact us if you are not sure; we can tell you which setup we have tested.
+**Check artifact support first.** Keycloak can send login requests with HTTP-POST or HTTP-Redirect, which the eID Hub accepts. The eID Hub sends the login result with the **HTTP-Artifact binding**: Keycloak must fetch the result from us with a SOAP `ArtifactResolve` request over mutual TLS (mTLS). The Keycloak guide for SAML identity providers describes the HTTP-POST and Redirect bindings, but not artifact resolution. Before you start, confirm that your Keycloak version or a Keycloak extension you use can resolve artifacts as a service provider, present a TLS client certificate, and decrypt the identifiers we send. Contact us if you are not sure; we can tell you which setup we have tested.
 {% endhint %}
 
 ## Before you begin

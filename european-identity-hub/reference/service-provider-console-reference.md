@@ -73,8 +73,8 @@ Lists the client configurations of your organization: metadata, certificates and
 | Column | Description |
 | --- | --- |
 | **Display Name** | Name of the client |
-| **Request Binding** | SAML bindings the client uses to send requests, for example HTTP-POST, HTTP-Redirect and HTTP-Artifact |
-| **Response Binding** | SAML binding through which the client receives responses, for example HTTP-Artifact |
+| **Request Binding** | SAML bindings the client uses to send requests: HTTP-POST, HTTP-Redirect or SOAP |
+| **Response Binding** | SAML binding through which the client receives responses: HTTP-Artifact |
 | **Actions** | Actions for the client |
 
 ## Certificates

@@ -19,6 +19,15 @@ The eID Hub implements the interface of the [Electronic Access Services Trust Fr
 
 When a new interface version is released, we keep supporting the previous version for as long as the trust framework requires for migration.
 
+## SAML bindings and transport security
+
+| Direction | Supported bindings |
+| --- | --- |
+| Requests from your application to the eID Hub | HTTP-POST, HTTP-Redirect and SOAP |
+| Responses from the eID Hub to your application | HTTP-Artifact, resolved over SOAP |
+
+All server-to-server traffic, such as artifact resolution, uses **mutual TLS (mTLS)** with PKIoverheid certificates. Messages are signed with RSA-SHA256, and identifiers are encrypted for your encryption certificate.
+
 ## Login methods
 
 | Login method | For | Standard | Status | Guide |
