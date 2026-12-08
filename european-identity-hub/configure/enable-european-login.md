@@ -42,7 +42,7 @@ The level registered for your service determines the level the European login me
 
 | Your service's level | Required eIDAS level |
 | -------------------- | -------------------- |
-| EH2 and EH2+         | Low                  |
+| EH2+                 | Low                  |
 | EH3                  | Substantial          |
 | EH4                  | High                 |
 
