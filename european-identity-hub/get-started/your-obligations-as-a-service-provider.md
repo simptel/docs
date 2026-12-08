@@ -10,16 +10,16 @@ description: >-
 **Who is this for?** The contract owner and the person who signs the self-declaration.
 {% endhint %}
 
-When you connect your service to eHerkenning or European login, you join the Electronic Access Services Trust Framework (_Afsprakenstelsel Elektronische Toegangsdiensten_, eTD) as a service provider (_dienstverlener_). The trust framework sets rules for you and for us. This page summarizes them. Your signed agreement and the trust framework itself are leading.
+When you connect your service to eHerkenning or European login, you join the Electronic Access Services Trust Framework (eTD) as a service provider. The trust framework sets rules for you and for us. This page summarizes them. Your signed agreement and the trust framework itself are leading.
 
 ## What you commit to
 
 | Obligation | What it means in practice |
 | --- | --- |
 | **Sign the self-declaration** | You declare that you meet the obligations of the trust framework. We keep the signed declaration and show it to the supervisor on request. |
-| **Choose the right level of assurance** | You choose the level for each service based on a risk analysis. The [Regelhulp Betrouwbaarheidsniveaus](https://www.logius.nl/domeinen/toegang/regelhulp-betrouwbaarheidsniveaus) helps public organizations choose. |
+| **Choose the right level of assurance** | You choose the level for each service based on a risk analysis. The [assurance level decision aid of Logius](https://www.logius.nl/domeinen/toegang/regelhulp-betrouwbaarheidsniveaus) helps public organizations choose. |
 | **Request only the data you need** | You request an attribute only if your service needs it, with a clear purpose. |
-| **Use the BSN only if you may** | You request the citizen service number (BSN) only if your organization is on the BSN authorization list. Logius keeps this list; you get on it after the Rijksdienst voor Identiteitsgegevens (RvIG) has confirmed that you may use the BSN. |
+| **Use the BSN only if you may** | You request the citizen service number (BSN) only if your organization is on the BSN authorization list. Logius keeps this list; you get on it after the National Office for Identity Data (RvIG) has confirmed that you may use the BSN. |
 | **Describe your services correctly** | Your service names and descriptions are correct and understandable, because administrators use them to grant authorizations. |
 | **Keep your certificates valid** | You renew your certificates before they expire and keep your private keys safe. |
 | **Check every login result** | Your application checks the signature, audience and validity of every login result before it gives access. |

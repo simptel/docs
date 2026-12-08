@@ -20,12 +20,15 @@ The **Simptel eID Hub** connects your online services to the Dutch eHerkenning n
 | Test before you go live | Every change is set up in **pre-production** first, connected to the eHerkenning test network. Production follows after your written approval | [Test your connection and go live](../implementation/test-and-go-live.md) |
 | See how your services perform | The **Service Provider Console** shows your logins, success rate, services, clients and certificates | [Service Provider Console](../console/README.md) |
 | Stay in control of certificates | The console shows which certificates are valid, expiring or expired, and which clients and services use them | [Renew and replace certificates](../configure/renew-and-replace-certificates.md) |
+| Get the right certificates | We partner with PKIpartners, who help you order and renew your PKIoverheid certificates | [Request a PKIoverheid certificate](../configure/request-a-pkioverheid-certificate.md) |
+| Work with your own developers or software supplier | Developers who build for service providers can join our developer program | [Choose your implementation](../implementation/README.md#developer-program) |
+| Meet your audit requirements | We support you and your auditor with the information about our part of the login chain that you need for your third-party memorandum (TPM) | [Security, privacy and compliance](../support/security-privacy-and-compliance.md#support-for-your-audit) |
 | Get help when you need it | A support portal on working days, a 24/7 emergency route for calamities and a public availability page | [Get support and report incidents](../support/get-support-and-report-incidents.md) |
 
 ## How the pieces fit together
 
-* **You** are the service provider (_dienstverlener_). You own your online service and decide who may use it.
-* **Simptel Services B.V.** is your broker (_herkenningsmakelaar_). We are admitted to the eHerkenning trust framework, verify your organization, publish your services and route every login.
+* **You** are the service provider. You own your online service and decide who may use it.
+* **Simptel Services B.V.** is your broker. We are admitted to the eHerkenning trust framework, verify your organization, publish your services and route every login.
 * **Authentication services and authorization registers** verify the person who logs in and check that they may act for the organization.
 * **Logius** manages the trust framework and the network service catalog.
 
@@ -35,8 +38,10 @@ Because the trust framework sets the rules for every participant, the eID Hub wo
 
 We set up every change twice:
 
-1. **Pre-production**: a test environment connected to the eHerkenning test network. You test here first.
-2. **Production**: the live environment. We only make a change here after you approve it in writing.
+1. **Pre-production**: a test environment connected to the eHerkenning test network. You always test here first.
+2. **Production**: the live environment. We only make a change here after it has passed the test in pre-production and you approve it in writing.
+
+There are no exceptions: a new connection, a new service, a new attribute and a certificate change all go through pre-production first, also when the change is small or urgent. We support you in moving each change to production. See [Test your connection and go live](../implementation/test-and-go-live.md).
 
 Use separate keys and certificates for each environment. Never use a production private key in pre-production.
 

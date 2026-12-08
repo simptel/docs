@@ -30,13 +30,15 @@ An issued certificate only works in the network after step 5.
 
 ## Where to order
 
-Logius lists the providers that may issue PKIoverheid certificates, such as Cleverbase, Digidentity, KPN and DigiCert. Ordering usually takes three steps:
+We partner with **PKIpartners** for PKIoverheid certificates and recommend them for their service: they help you choose the right certificates for eHerkenning and guide you through ordering and renewal. The **Certificates** page of the Service Provider Console links to PKIpartners.
+
+You are free to order from any provider that Logius lists as a PKIoverheid certificate provider. Ordering usually takes three steps:
 
 1. Register your organization once as a customer of the provider.
 2. Appoint one or more people who may request and manage certificates.
 3. Order the certificate in the provider's portal.
 
-Documents, prices and delivery times differ per provider. See [PKIoverheidcertificaat aanvragen](https://www.logius.nl/onze-dienstverlening/toegang/pkioverheid/pkioverheidcertificaat-aanvragen) on the Logius website.
+Documents, prices and delivery times differ per provider. See [Requesting a PKIoverheid certificate](https://www.logius.nl/onze-dienstverlening/toegang/pkioverheid/pkioverheidcertificaat-aanvragen) on the Logius website.
 
 ## Which certificates you need
 
@@ -181,7 +183,7 @@ openssl x509 -in dv-signing.crt -noout -fingerprint -sha256
 
 Check that:
 
-* **Organization:** the name is your legal name, and `serialNumber` (or `organizationIdentifier` for G4) shows your OIN or the number your provider assigned. If your provider derived the number from your KvK number, mention this in your ticket.
+* **Organization:** the name is your legal name, and `serialNumber` (or `organizationIdentifier` for G4) shows your OIN or the number your provider assigned. If your provider derived the number from your Chamber of Commerce number, mention this in your ticket.
 * **Purpose:** a signing certificate allows _Digital Signature_, an encryption certificate allows _Key Encipherment_, and a TLS client certificate allows _TLS Web Client Authentication_.
 * **Validity:** the start date is in the past and the end date is far enough in the future. G1 and G3 certificates can't be relied on after November 2028.
 * **Policy:** the certificate policy matches the product you ordered.

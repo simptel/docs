@@ -40,7 +40,7 @@ Do not send copies of identity documents. If you send one by mistake, tell us st
 | --------------------- | ---------------------------------------------------------------------------------------------------- | ------------------------- |
 | **Legal name**        | The name of your organization exactly as registered                                                  | Example B.V.              |
 | **Trade name**        | The name you use towards users, if different                                                         | Example Services          |
-| **KvK number**        | Your Chamber of Commerce number (8 digits)                                                           | 12345678                  |
+| **Chamber of Commerce number**        | Your Chamber of Commerce number (8 digits)                                                           | 12345678                  |
 | **OIN**               | Your Organization Identification Number (20 digits)                                                  | `00000001123456789000`    |
 | **Display name**      | The name users see when they log in. Dutch is required, English is optional. Maximum 64 characters.  | Voorbeeld Gemeente        |
 | **Organization URL**  | Your public website (HTTPS)                                                                          | `https://www.example.nl`  |
@@ -73,10 +73,10 @@ Services that require the citizen service number (BSN) are currently not support
 
 ### Step 3: Confirm your organization and OIN
 
-We compare your legal name, KvK number and OIN with the Trade Register and the [Logius OIN register](https://oinregister.logius.nl/). If something doesn't match, we tell you what differs.
+We compare your legal name, Chamber of Commerce number and OIN with the Trade Register and the [Logius OIN register](https://oinregister.logius.nl/). If something doesn't match, we tell you what differs.
 
 {% hint style="info" %}
-If your certificate provider derived your OIN from your KvK number, it may not appear in the public OIN register. In that case we check it manually. It is not a reason for rejection.
+If your certificate provider derived your OIN from your Chamber of Commerce number, it may not appear in the public OIN register. In that case we check it manually. It is not a reason for rejection.
 {% endhint %}
 
 ### Step 4: Show who may sign for your organization
@@ -91,11 +91,11 @@ We confirm in your ticket that the named person may sign.
 
 ### Step 5: Sign the service agreement
 
-You receive our service agreement. It includes the terms of use for service providers set by the trust framework (_Gebruiksvoorwaarden voor de Dienstverlener_). The person confirmed in step 4 signs it. You receive a countersigned copy.
+You receive our service agreement. It includes the terms of use for service providers set by the trust framework. The person confirmed in step 4 signs it. You receive a countersigned copy.
 
 ### Step 6: Sign and send the self-declaration
 
-The trust framework requires every service provider to sign a **service provider self-declaration** (_zelfverklaring dienstverlener_). See [How to sign the self-declaration](onboard-as-a-service-provider.md#how-to-sign-the-self-declaration) below.
+The trust framework requires every service provider to sign a **service provider self-declaration**. See [How to sign the self-declaration](onboard-as-a-service-provider.md#how-to-sign-the-self-declaration) below.
 
 ### Step 7: Send your public certificate
 
@@ -117,7 +117,7 @@ We set up production and publish your service. You log in once with a real user 
 
 ## How to sign the self-declaration
 
-* **Use our template without changes.** We send you the current template of the trust framework. It asks for your legal name, trade name, KvK number, a contact person, and the date, place, name and signature of the signatory.
+* **Use our template without changes.** We send you the current template of the trust framework. It asks for your legal name, trade name, Chamber of Commerce number, a contact person, and the date, place, name and signature of the signatory.
 * **Read the declarations before you sign.** The template contains six declarations, including responsibility for your metadata and service catalog data and for the security of the systems behind your service. By signing, you declare that you can show that you comply.
 * **Who signs:** your statutory director, or someone with a power of attorney. A power of attorney must be attached.
 * **How to sign:** you can sign the PDF digitally. If you sign on paper, initial every page and send a scan.
@@ -125,7 +125,7 @@ We set up production and publish your service. You log in once with a real user 
 * **When to sign again:** after a change to your legal entity, such as a merger, takeover or split. Tell us about such changes **before** they take effect.
 
 {% hint style="info" %}
-The trust framework requires us to keep your self-declaration and show it to the supervisor, the Dutch Authority for Digital Infrastructure (_Rijksinspectie Digitale Infrastructuur_, RDI), on request. If we have doubts about your compliance, we must report this to the supervisor.
+The trust framework requires us to keep your self-declaration and show it to the supervisor, the Dutch Authority for Digital Infrastructure (RDI), on request. If we have doubts about your compliance, we must report this to the supervisor.
 {% endhint %}
 
 ## Decisions you can receive
@@ -145,7 +145,7 @@ You receive a written message in your ticket at every decision. It states the de
 
 ## Common reasons for rejection
 
-* The OIN, KvK number and legal name don't belong to the same organization.
+* The OIN, Chamber of Commerce number and legal name don't belong to the same organization.
 * The signatory is not a statutory director and no power of attorney is attached, or a required second signature is missing.
 * The text of the self-declaration was changed, or fields are empty.
 * The certificate is not a PKIoverheid certificate, has expired or been revoked, or names another organization.
@@ -170,7 +170,7 @@ After onboarding, you can't edit your organization details yourself. Request eac
 
 Keep in mind:
 
-* **Legal name, KvK number or OIN:** these changes usually mean a change to your legal entity. Tell us **before** the change takes effect. You may need to sign a new self-declaration.
+* **Legal name, Chamber of Commerce number or OIN:** these changes usually mean a change to your legal entity. Tell us **before** the change takes effect. You may need to sign a new self-declaration.
 * **Signatory:** send proof of the new person's authority, as in [step 4](onboard-as-a-service-provider.md#step-4-show-who-may-sign-for-your-organization).
 * **Display name:** this is shown to users in the service catalog, so the change goes through the normal publication stages. See <a href="../../#how-changes-reach-the-eherkenning-network" target="_blank">How changes reach the network</a>.
 

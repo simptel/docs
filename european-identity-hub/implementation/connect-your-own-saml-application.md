@@ -182,7 +182,7 @@ Apply **every** check below. If any check fails, don't create a session.
 | **One-time use**              | Accept each artifact, response ID and assertion ID only once. Keep a record of used IDs for at least the validity period.                           |
 | **Level of assurance**        | Is at least the level your service requires. Never accept a lower level. If you didn't request a level, the level in your catalog entry applies.    |
 | **Service**                   | The ServiceID in the result is the service the user asked for.                                                                                      |
-| **Represented organization**  | The represented organization (for example its KvK number) and any branch restriction are present and allowed by your service.                       |
+| **Represented organization**  | The represented organization (for example its Chamber of Commerce number) and any branch restriction are present and allowed by your service.                       |
 
 Reject and log messages that fail, without storing the personal data they contain.
 

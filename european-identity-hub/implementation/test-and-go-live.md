@@ -10,6 +10,20 @@ description: >-
 **Who is this for?** Developers, testers and the service owner. This applies to every implementation: your own SAML application, Keycloak or TF Platform.
 {% endhint %}
 
+{% hint style="warning" %}
+**Always test in pre-production first.** Every change, including a new connection, service, attribute or certificate, is set up and tested in pre-production before it reaches production. We don't skip this step, also not for small or urgent changes.
+{% endhint %}
+
+## How we support you
+
+You don't go live alone. We support you from the first test to the first production login:
+
+* We set up your configuration in pre-production and confirm the details of the test network.
+* We take part in the tests below and help you solve failed tests.
+* We review your test results and tell you what is still missing before production.
+* We plan the activation moment with you, set up production and stay available during activation.
+* We check the first production logins with you and follow up anything unusual in your ticket.
+
 ## Test in pre-production
 
 We take part in these tests. Record each result with the date and time, environment, application version, request ID and outcome (pass or fail). Add a screenshot or log line **without personal data**. A test that you didn't run doesn't count as passed.
@@ -49,7 +63,7 @@ Never send decrypted identifiers, private keys or complete assertions in your ti
 
 ## Go live
 
-1. **Request production** in a new ticket. Include your production metadata and certificates (never pre-production keys) and confirm that all tests have passed.
+1. **Request production** in a new ticket. Include your production metadata and certificates (never pre-production keys), confirm that all tests have passed and give your written approval for production.
 2. We approve production when your onboarding file is complete, every test has passed (or has an agreed limitation), and your production metadata and certificates are valid. A passed pre-production test doesn't automatically mean approval.
 3. We set up production and tell you the activation time in your ticket.
 
