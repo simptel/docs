@@ -12,7 +12,7 @@ Every implementation connects to the eID Hub in the same way: **SAML 2.0 with th
 | --- | --- | --- | --- |
 | **Your own SAML application** | Your application, or the SAML library it uses, talks to the eID Hub directly | You | [Connect your own SAML application](connect-your-own-saml-application.md) |
 | **Keycloak** | Your applications already log in through Keycloak, and Keycloak becomes the bridge to the eID Hub | You configure Keycloak | [Connect Keycloak](keycloak.md) |
-| **TF Platform** | You use the Human Identity Hub of TF Platform for the login of your applications | Simptel, as part of TF Platform | [Use the eID Hub with TF Platform](tf-platform.md) |
+| **TF Platform** | You want your applications to log in with OpenID Connect: TF Platform maps the SAML connection to OpenID Connect, so your developers need no SAML knowledge | Simptel, as part of TF Platform | [Use the eID Hub with TF Platform](tf-platform.md) |
 
 ## What every implementation needs
 
