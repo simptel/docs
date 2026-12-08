@@ -1,32 +1,51 @@
 # Table of contents
 
-* [European Identity Broker Console](README.md)
-  * [What you can do with the eID Hub](european-identity-broker-console/what-you-can-do-with-the-eid-hub.md)
-  * [Glossary](european-identity-broker-console/glossary.md)
-  * [1. Getting Started](european-identity-broker-console/1.-getting-started/README.md)
-    * [Onboard as a Service Provider](european-identity-broker-console/1.-getting-started/onboard-as-a-service-provider.md)
-    * [Your obligations as a service provider](european-identity-broker-console/1.-getting-started/your-obligations-as-a-service-provider.md)
-  * [2. Logging in](european-identity-broker-console/2.-logging-in/README.md)
-    * [Request additional attributes](european-identity-broker-console/2.-logging-in/request-additional-attributes.md)
-    * [Login methods](european-identity-broker-console/2.-logging-in/login-methods/README.md)
-      * [DigiD](european-identity-broker-console/2.-logging-in/login-methods/digid.md)
-      * [eHerkenning](european-identity-broker-console/2.-logging-in/login-methods/eherkenning.md)
-      * [European Login (eIDAS)](european-identity-broker-console/2.-logging-in/login-methods/european-login-eidas.md)
-  * [3. Services](european-identity-broker-console/3.-services/README.md)
-    * [Publish and manage services](european-identity-broker-console/3.-services/publish-and-manage-services.md)
-    * [Connect your application](european-identity-broker-console/3.-services/connect-your-application.md)
-  * [4. Certificates](european-identity-broker-console/4.-certificates/README.md)
-    * [Renew and replace certificates](european-identity-broker-console/4.-certificates/renew-and-replace-certificates.md)
-    * [Request a PKIOverheid Certificate](european-identity-broker-console/4.-certificates/request-a-pkioverheid-certificate.md)
-  * [5. Leaving](european-identity-broker-console/5.-leaving/README.md)
-    * [Offboard as a Service Provider](european-identity-broker-console/5.-leaving/offboard-as-a-service-provider.md)
-  * [6. Support and service](european-identity-broker-console/6.-support-and-service/README.md)
-    * [Get support and report incidents](european-identity-broker-console/6.-support-and-service/get-support-and-report-incidents.md)
-    * [Service levels](european-identity-broker-console/6.-support-and-service/service-levels.md)
-    * [Security, privacy and compliance](european-identity-broker-console/6.-support-and-service/security-privacy-and-compliance.md)
-  * [7. Service Provider Console](european-identity-broker-console/7.-service-provider-console/README.md)
-    * [Sign in to the Service Provider Console](european-identity-broker-console/7.-service-provider-console/sign-in-to-the-service-provider-console.md)
-    * [Check your verification status](european-identity-broker-console/7.-service-provider-console/check-your-verification-status.md)
-    * [Monitor your logins, services and certificates](european-identity-broker-console/7.-service-provider-console/monitor-your-logins-services-and-certificates.md)
-    * [Request changes from the console](european-identity-broker-console/7.-service-provider-console/request-changes-from-the-console.md)
-    * [Service Provider Console reference](european-identity-broker-console/7.-service-provider-console/service-provider-console-reference.md)
+* [European Identity Hub](README.md)
+
+## Overview
+
+* [What you can do with the eID Hub](overview/what-you-can-do-with-the-eid-hub.md)
+* [About eHerkenning](overview/about-eherkenning.md)
+* [About European login (eIDAS)](overview/about-european-login.md)
+
+## Get started
+
+* [Onboard as a service provider](get-started/onboard-as-a-service-provider.md)
+* [Your obligations as a service provider](get-started/your-obligations-as-a-service-provider.md)
+* [Check your verification status](get-started/check-your-verification-status.md)
+
+## Implementation guides
+
+* [Choose your implementation](implementation/README.md)
+* [Connect your own SAML application](implementation/connect-your-own-saml-application.md)
+* [Connect Keycloak](implementation/keycloak.md)
+* [Use the eID Hub with TF Platform](implementation/tf-platform.md)
+* [Test your connection and go live](implementation/test-and-go-live.md)
+
+## Configure your services
+
+* [Publish and manage services](configure/publish-and-manage-services.md)
+* [Request additional attributes](configure/request-additional-attributes.md)
+* [Enable European login](configure/enable-european-login.md)
+* [Request a PKIoverheid certificate](configure/request-a-pkioverheid-certificate.md)
+* [Renew and replace certificates](configure/renew-and-replace-certificates.md)
+
+## Service Provider Console
+
+* [About the Service Provider Console](console/README.md)
+* [Sign in to the Service Provider Console](console/sign-in-to-the-service-provider-console.md)
+* [Monitor your logins, services and certificates](console/monitor-your-logins-services-and-certificates.md)
+* [Request changes from the console](console/request-changes-from-the-console.md)
+
+## Support and service
+
+* [Get support and report incidents](support/get-support-and-report-incidents.md)
+* [Troubleshoot login problems](support/troubleshoot-login-problems.md)
+* [Service levels](support/service-levels.md)
+* [Security, privacy and compliance](support/security-privacy-and-compliance.md)
+* [Offboard as a service provider](support/offboard-as-a-service-provider.md)
+
+## Reference
+
+* [Service Provider Console reference](reference/service-provider-console-reference.md)
+* [Glossary](reference/glossary.md)
