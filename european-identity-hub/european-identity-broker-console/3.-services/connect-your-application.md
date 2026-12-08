@@ -38,7 +38,7 @@ Make sure that:
 | ---------------------------------- | ------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------- |
 | **AssertionConsumerService (ACS)** | The web address in your application that receives the login result                                                 | The result goes to the wrong address                                                        |
 | **AttributeConsumingService**      | A part of your metadata that points to exactly one service (by its ServiceID) and lists the attributes you request | The user logs in to the wrong service, with the wrong level of assurance and authorizations |
-| **Service catalog entry**          | The public record of your service                                                                                  | — (we manage this for you)                                                                  |
+| **Service catalog entry**          | The public record of your service                                                                                  | Not needed (we manage this for you)                                                                  |
 
 Your login request refers to the first two by their **index** number.
 
@@ -55,7 +55,7 @@ Open a ticket, **one per service and environment**, with:
 | **Signed metadata**                  | See step 2                                                                                  | `dv-metadata-preprod.xml`                            |
 | **ACS address(es)**                  | HTTPS. If you have several, mark one as the default.                                        | `https://service.example.nl/saml/acs`                |
 | **Artifact resolution address**      | HTTPS, SOAP binding                                                                         | `https://service.example.nl/saml/ars`                |
-| **Certificate fingerprints**         | The SHA-256 fingerprints of the certificates in your metadata                               | —                                                    |
+| **Certificate fingerprints**         | The SHA-256 fingerprints of the certificates in your metadata                               | Not applicable                                        |
 | **Technical contact and test dates** | A shared mailbox, a phone number and your planned test window                               | `beheer@example.nl`                                  |
 
 We check your request and send you, for that environment:
@@ -277,7 +277,7 @@ Your application must process both assertions. The identifier is encrypted for y
 1. **Decide whether European login applies to you**, and record the legal basis on which you are an administrative body.
 2. **Prepare your application** to process two assertions, link identifiers to accounts, and continue when an optional attribute is missing.
 3. **Add the European login button** to your pre-production login page.
-4. **Open a ticket** with the subject _Enable European login (eIDAS) — \<ServiceID>_ and include:
+4. **Open a ticket** with the subject _Enable European login (eIDAS): \<ServiceID>_ and include:
 
 | Information                                                       | Example                                                                                                                    |
 | ----------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------- |

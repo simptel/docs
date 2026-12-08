@@ -13,6 +13,7 @@ In the eHerkenning trust framework, Simptel Services B.V. acts as your **broker*
 | What you do                                                                               | Guide                                                                                                                                                                      |
 | ----------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Become a customer: request onboarding, sign the agreement and the self-declaration        | <a href="european-identity-broker-console/1.-getting-started/onboard-as-a-service-provider.md" target="_blank">Onboard as a service provider</a>                           |
+| Know what the trust framework expects from you, and what you can expect from us            | <a href="european-identity-broker-console/1.-getting-started/your-obligations-as-a-service-provider.md" target="_blank">Your obligations as a service provider</a>          |
 | Optional: receive more data about the user, such as a name or VAT number                  | <a href="european-identity-broker-console/2.-logging-in/request-additional-attributes.md" target="_blank">Request additional attributes</a>                                |
 | Give us the details of your service(s) so that we can publish them in the service catalog | <a href="european-identity-broker-console/3.-services/publish-and-manage-services.md" target="_blank">Publish and manage your services</a>                                 |
 | Connect your application, test it, and go live                                            | <a href="european-identity-broker-console/3.-services/connect-your-application.md" target="_blank">Connect your application to eHerkenning and European login</a>          |
@@ -40,8 +41,8 @@ Open a ticket for any of these changes. We make the change and confirm it in you
 
 We set up every change twice:
 
-1. **Pre-production** — a test environment connected to the eHerkenning test network. You test here first.
-2. **Production** — the live environment. We only make a change here after you approve it in writing.
+1. **Pre-production**: a test environment connected to the eHerkenning test network. You test here first.
+2. **Production**: the live environment. We only make a change here after you approve it in writing.
 
 Use separate keys and certificates for each environment. Never use a production private key in pre-production.
 
@@ -68,7 +69,10 @@ Wait at least 2 hours after your change appears in the network catalog before yo
 
 | For                        | Use                                         |
 | -------------------------- | ------------------------------------------- |
-| All requests and questions | Support portal: **eid-support@simptel.com** |
+| All requests and questions | Support portal: **eid-support@simptel.com** (working days, 09:00 to 17:00) |
+| Calamities and security incidents | The 24/7 emergency route in your _Dossier Afspraken en Procedures_ |
+
+For response times, incidents and maintenance, see <a href="european-identity-broker-console/6.-support-and-service/get-support-and-report-incidents.md" target="_blank">Get support and report incidents</a> and <a href="european-identity-broker-console/6.-support-and-service/service-levels.md" target="_blank">Service levels</a>.
 
 {% hint style="danger" %}
 Never send us a private key, a passphrase, a `.p12` or `.pfx` file, or a copy of an identity document. We never ask for them.
