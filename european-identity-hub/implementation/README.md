@@ -23,6 +23,10 @@ Whatever you choose, you need:
 3. At least one published service: see [Publish and manage services](../configure/publish-and-manage-services.md).
 4. A successful test in pre-production before production: see [Test your connection and go live](test-and-go-live.md).
 
+## Developer program
+
+We work together with the developers and software suppliers who build applications for service providers. If you develop or maintain software that connects to the eID Hub for one or more service providers, contact us at **eid-support@simptel.com** to join our developer program. We help you with the design of your connection, testing in pre-production and the go-live of the service providers you work for.
+
 ## Steps on the side of your software supplier
 
 Our guides describe what the eID Hub requires and which values you need. For the screens and commands of your own software, such as Keycloak, follow the documentation of that software. Our guides link to it where it helps.

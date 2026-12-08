@@ -11,7 +11,7 @@ With eHerkenning, your service learns two things in one login: **who** is loggin
 
 ## How it works
 
-eHerkenning is a network of participants that work together under one set of agreements, the Electronic Access Services Trust Framework (_Afsprakenstelsel Elektronische Toegangsdiensten_, eTD). Logius manages this trust framework.
+eHerkenning is a network of participants that work together under one set of agreements, the Electronic Access Services Trust Framework (eTD). Logius manages this trust framework.
 
 | Role                       | What it does                                                            |
 | -------------------------- | ----------------------------------------------------------------------- |
@@ -26,7 +26,7 @@ When a user logs in:
 1. The user selects eHerkenning on your website.
 2. The eID Hub sends the user to their own eHerkenning provider.
 3. The user logs in, and the network checks that they are authorized to act for the organization, for **your** service.
-4. The eID Hub sends you the result: the organization (for example its KvK number), the level of assurance and, if requested, extra data.
+4. The eID Hub sends you the result: the organization (for example its Chamber of Commerce number), the level of assurance and, if requested, extra data.
 
 ## Authorizations
 

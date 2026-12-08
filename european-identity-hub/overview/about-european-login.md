@@ -41,7 +41,7 @@ You can't set a different level for European users on the same service.
 
 ## What you need
 
-* Your organization is an administrative body under Article 1:1 of the General Administrative Law Act (_Algemene wet bestuursrecht_, Awb).
+* Your organization is an administrative body under Article 1:1 of the General Administrative Law Act (Awb).
 * Your service is not a portal service and runs on the web, not in a native app.
 * Your login page has a **separate** European login button with the EU flag next to it.
 * You don't show your own country list. Only the eIDAS connection shows the country selection.

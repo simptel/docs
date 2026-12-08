@@ -19,15 +19,21 @@ All guides use the English terms. Use this glossary when you need to match an En
 | **Scheme operator**        | Beheerorganisatie      | None          | The organization that manages the trust framework, including the network service catalog. This is Logius.                      |
 | **Service provider**       | Dienstverlener         | DV           | An organization that offers online services and lets users log in with eHerkenning.                                            |
 | **Supervisor**             | Toezichthouder         | RDI          | The Dutch Authority for Digital Infrastructure (Rijksinspectie Digitale Infrastructuur), which supervises the trust framework. |
+| **Data protection authority** | Autoriteit Persoonsgegevens | AP | The Dutch Data Protection Authority. Supervises the processing of personal data. |
+| **National Office for Identity Data** | Rijksdienst voor Identiteitsgegevens | RvIG | Tests on behalf of the Minister of the Interior and Kingdom Relations whether an organization may use the BSN. |
 
 ## Concepts
 
 | English term                                   | Dutch term (eTD)                                | Abbreviation | Description                                                                                                                                             |
 | ---------------------------------------------- | ----------------------------------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | **Acting person**                              | Handelende persoon                              | None          | The person who logs in and acts on behalf of an organization.                                                                                           |
+| **Agreements and Procedures File** | Dossier Afspraken en Procedures | DAP | The document with the operational arrangements, contacts and the 24/7 emergency route between you and us. |
+| **Assurance level decision aid** | Regelhulp Betrouwbaarheidsniveaus | None | A tool of Logius that helps you choose the level of assurance for a service. |
 | **Attribute**                                  | Attribuut                                       | None          | An extra piece of data about the user or the represented organization, such as a name or VAT number.                                                    |
 | **Attribute catalog**                          | Attribuutcatalogus                              | None          | The official list of attributes that may be delivered in the trust framework.                                                                           |
 | **Authorization**                              | Machtiging                                      | None          | Permission for a person to act on behalf of an organization.                                                                                            |
+| **BSN authorization list** | Autorisatielijst BSN | ALB | The list of organizations that may receive the BSN. Kept by Logius. |
+| **BSN link register** | BSN-koppelregister | BSNk | The service of Logius that provides pseudonyms and encrypted BSNs. Not yet supported by the eID Hub. |
 | **Chain authorization**                        | Ketenmachtiging                                 | None          | An authorization where an intermediary organization acts on behalf of another organization.                                                             |
 | **Electronic Access Services Trust Framework** | Afsprakenstelsel Elektronische Toegangsdiensten | eTD          | The set of agreements and standards that eHerkenning works under.                                                                                       |
 | **European login**                             | Europees inloggen                               | eIDAS        | Login by a user from another EU or EEA country with a login means from their own country. Not the same as the European Commission's _EU Login_ service. |
@@ -39,6 +45,9 @@ All guides use the English terms. Use this glossary when you need to match an En
 | **Service provider self-declaration**          | Zelfverklaring dienstverlener                   | None          | A document in which a service provider declares that it meets the trust framework requirements.                                                         |
 | **Statutory director**                         | Statutair bestuurder                            | None          | A director who is registered in the Trade Register and may legally bind the organization.                                                               |
 | **Terms of use for service providers**         | Gebruiksvoorwaarden voor de Dienstverlener      | GVDV         | The terms of the trust framework that apply to every service provider. They are part of your agreement with us.                                         |
+| **Third-party memorandum** | Third Party Mededeling (TPM-verklaring) | TPM | An assurance report by an independent auditor about how an organization meets a set of requirements. |
+| **Trade Register** | Handelsregister | None | The register of the Dutch Chamber of Commerce. |
+| **General Administrative Law Act** | Algemene wet bestuursrecht | Awb | The Dutch act that defines administrative bodies. Relevant for the public domain setting and European login. |
 
 ## Identifiers
 

@@ -12,18 +12,28 @@ description: >-
 
 ## Who we are
 
-**Simptel Services B.V.** (Chamber of Commerce 91391199, OIN 00000003913911990000) is the broker (_herkenningsmakelaar_) in the Electronic Access Services Trust Framework (eTD). Simptel Services B.V. is part of Simptel and its subsidiaries.
+**Simptel Services B.V.** (Chamber of Commerce 91391199, OIN 00000003913911990000) is the broker in the Electronic Access Services Trust Framework (eTD). Simptel Services B.V. is part of Simptel and its subsidiaries.
 
 ## Supervision
 
 * **Logius** manages the trust framework and the network on behalf of the Ministry of the Interior and Kingdom Relations.
-* The **Dutch Authority for Digital Infrastructure** (_Rijksinspectie Digitale Infrastructuur_, RDI) supervises the participants, including us.
+* The **Dutch Authority for Digital Infrastructure** (RDI) supervises the participants, including us.
 * The trust framework requires us to report to the supervisor when we have reason to believe that a service provider no longer meets its obligations.
 
 ## Certification and testing
 
 * Simptel and its subsidiaries hold an **ISO/IEC 27001:2022** certificate for their information security management system, issued by an accredited certification body.
 * An independent specialist tests our broker at least **once a year**, and directly after every new interface release of the trust framework. Findings rated High are solved under a corrective action plan that we share with the supervisor.
+
+## Support for your audit
+
+As a service provider, you may need to show your auditor that your eHerkenning login meets the requirements of the trust framework, for example in a third-party memorandum (TPM). We support you and your auditor with this:
+
+* We provide information about our part of the login chain: our certification, our penetration testing, how we protect the service and how we process data.
+* We answer questions from your auditor about the broker and your configuration with us.
+* We provide evidence about your own connection, such as your published services, your registered certificates and the test results of your go-live.
+
+Request audit support through a ticket at **eid-support@simptel.com**. Mention the audit, the period it covers, the deadline and the questions of your auditor. Some documents are confidential and are shared only under a non-disclosure agreement.
 
 ## How we protect the service
 

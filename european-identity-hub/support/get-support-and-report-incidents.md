@@ -15,7 +15,7 @@ description: >-
 | For | Use | When |
 | --- | --- | --- |
 | Questions, change requests and disruptions | Support portal: **eid-support@simptel.com** | Working days, 09:00 to 17:00 (Amsterdam time) |
-| A calamity or crisis: logins fail for a long time, or a security incident | The 24/7 emergency route in your _Dossier Afspraken en Procedures_ | 24 hours a day, 7 days a week |
+| A calamity or crisis: logins fail for a long time, or a security incident | The 24/7 emergency route in your Agreements and Procedures File | 24 hours a day, 7 days a week |
 | Current status, planned maintenance and disruptions | Our public availability page: [simptel.statuspage.io](https://simptel.statuspage.io) | Always |
 
 Every request gets a ticket number. Use it in all follow-up messages.
@@ -87,7 +87,7 @@ For a calamity or a crisis, we also keep a contact person available 24/7, and we
 
 ## Personal data breaches
 
-If an incident at our side is a personal data breach that affects your data, we inform you **within 72 hours** after we discover it, as agreed in the data processing agreement. You remain responsible for notifying the Dutch Data Protection Authority (_Autoriteit Persoonsgegevens_) and your users, where required. We give you the information you need for that.
+If an incident at our side is a personal data breach that affects your data, we inform you **within 72 hours** after we discover it, as agreed in the data processing agreement. You remain responsible for notifying the Dutch Data Protection Authority and your users, where required. We give you the information you need for that.
 
 ## Planned maintenance
 

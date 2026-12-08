@@ -53,7 +53,7 @@ Keep **one identity provider entry per service and environment**, so that each e
 
 ## Step 3: Map the login result
 
-* Use the identifier of the represented organization, for example the KvK number, as the basis for linking the user. Don't use it as the primary key of the user in Keycloak.
+* Use the identifier of the represented organization, for example the Chamber of Commerce number, as the basis for linking the user. Don't use it as the primary key of the user in Keycloak.
 * Map the attributes you requested with identity provider mappers.
 * Pass the organization, the service and the level of assurance to your applications, for example as token claims, so that your applications can decide what the user may do.
 

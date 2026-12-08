@@ -94,7 +94,7 @@ Lists the certificates of your organization. You can search the list. The page l
 
 | Element | Description |
 | --- | --- |
-| **Organization details** | Organization name, UUID, OIN, KvK, URL, self-declaration status and KYB status |
+| **Organization details** | Organization name, UUID, OIN, Chamber of Commerce number, URL, self-declaration status and KYB status |
 | **Read documentation** | Opens these guides |
 | **View quick links** | Quick links |
 | **Request to update details** | Sends us a request to change your organization details |

@@ -14,12 +14,12 @@ The console doesn't change your configuration directly. The **Support** page sen
 
 ## Update your organization details
 
-Use this when your organization name, URL, contacts, OIN, KvK number, legal form, signatory or certificate holder changes.
+Use this when your organization name, URL, contacts, OIN, Chamber of Commerce number, legal form, signatory or certificate holder changes.
 
 1. Open **Support**.
-2. Under **Organization details**, check the current details: organization name, UUID, OIN, KvK and URL.
+2. Under **Organization details**, check the current details: organization name, UUID, OIN, Chamber of Commerce number and URL.
 3. Select **Request to update details** and describe what changes.
-4. Follow the ticket that we open for you. A change of name, legal form, OIN, KvK number, signatory or certificate holder means we repeat our verification before we apply it. See [Check your verification status](../get-started/check-your-verification-status.md).
+4. Follow the ticket that we open for you. A change of name, legal form, OIN, Chamber of Commerce number, signatory or certificate holder means we repeat our verification before we apply it. See [Check your verification status](../get-started/check-your-verification-status.md).
 
 ## Request to remove your organization
 
@@ -35,4 +35,4 @@ We send you an offboarding plan within 5 working days. See [Offboard as a servic
 
 The **Support** page also offers **Read documentation**, which opens these guides, and **View quick links**. For questions, use the support portal at **eid-support@simptel.com**. While your organization is being verified, the **Verification status** page has a **Contact support** button.
 
-For a calamity or a security incident, don't use the console. Use the 24/7 emergency route in your _Dossier Afspraken en Procedures_. See [Get support and report incidents](../support/get-support-and-report-incidents.md).
+For a calamity or a security incident, don't use the console. Use the 24/7 emergency route in your Agreements and Procedures File. See [Get support and report incidents](../support/get-support-and-report-incidents.md).

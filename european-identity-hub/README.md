@@ -1,6 +1,6 @@
 # European Identity Hub
 
-The **Simptel eID Hub** lets users log in to your online services with **eHerkenning** and, where your service qualifies, with **European login (eIDAS)**. In the eHerkenning trust framework, Simptel Services B.V. is your **broker** (_herkenningsmakelaar_) and you are the **service provider** (_dienstverlener_).
+The **Simptel eID Hub** lets users log in to your online services with **eHerkenning** and, where your service qualifies, with **European login (eIDAS)**. In the eHerkenning trust framework, Simptel Services B.V. is your **broker** and you are the **service provider**.
 
 These guides are for the people in your organization who decide on, build and run your eHerkenning login.
 
@@ -44,7 +44,7 @@ You request every change through a ticket, and we make it for you: in pre-produc
 | For | Use |
 | --- | --- |
 | All requests and questions | Support portal: **eid-support@simptel.com** (working days, 09:00 to 17:00) |
-| Calamities and security incidents | The 24/7 emergency route in your _Dossier Afspraken en Procedures_ |
+| Calamities and security incidents | The 24/7 emergency route in your Agreements and Procedures File |
 | Current status and maintenance | [simptel.statuspage.io](https://simptel.statuspage.io) |
 
 {% hint style="danger" %}
