@@ -12,15 +12,30 @@ In this setup, **Keycloak** is the bridge between your applications and the Euro
 **Who is this for?** Keycloak administrators. For the screens and options of Keycloak itself, follow the [Keycloak Server Administration Guide](https://www.keycloak.org/docs/latest/server_admin/index.html), section _SAML v2.0 Identity Providers_.
 {% endhint %}
 
-{% hint style="warning" %}
-**Check artifact support first.** Keycloak can send login requests with HTTP-POST or HTTP-Redirect, which the European Identity Hub accepts. The European Identity Hub sends the login result with the **HTTP-Artifact binding**: Keycloak must fetch the result from us with a SOAP `ArtifactResolve` request over mutual TLS (mTLS). The Keycloak guide for SAML identity providers describes the HTTP-POST and Redirect bindings, but not artifact resolution. Before you start, confirm that your Keycloak version or a Keycloak extension you use can resolve artifacts as a service provider, present a TLS client certificate, and decrypt the identifiers we send. Contact us if you are not sure; we can tell you which setup we have tested.
+{% hint style="info" %}
+**Tested with Keycloak 26.x.** Keycloak can send login requests with HTTP-POST or HTTP-Redirect, which the European Identity Hub accepts. The European Identity Hub sends the login result with the **HTTP-Artifact binding**: Keycloak fetches the result from us with a SOAP `ArtifactResolve` request over mutual TLS (mTLS). We have tested this with Keycloak 26.x. Use Keycloak 26.x, and configure the TLS client certificate as described in [Configure mutual TLS for the artifact resolution call](#configure-mutual-tls-for-the-artifact-resolution-call).
 {% endhint %}
 
 ## Before you begin
 
 * You have completed the steps in [What every implementation needs](README.md#what-every-implementation-needs).
 * You use a separate Keycloak realm, or at least separate identity provider entries, for pre-production and production.
-* Your signing and encryption key pairs with their PKIoverheid certificates are available to Keycloak, and your TLS client certificate to the component that makes the artifact resolution call.
+* You run Keycloak 26.x.
+* Your signing and encryption key pairs with their PKIoverheid certificates are available to Keycloak.
+* Your PKIoverheid TLS client certificate and its private key are in a Java keystore that Keycloak can read. Keycloak presents this certificate when it fetches the login result from us.
+
+## Configure mutual TLS for the artifact resolution call
+
+Keycloak makes the `ArtifactResolve` call with its outgoing HTTP client. Give that client your TLS client certificate with these server options (see [Configuring outgoing HTTP requests](https://www.keycloak.org/server/outgoinghttp) in the Keycloak documentation):
+
+| Option | Value |
+| --- | --- |
+| `spi-connections-http-client--default--client-keystore` | Path to the Java keystore with your TLS client certificate and private key |
+| `spi-connections-http-client--default--client-keystore-password` | Password of the keystore |
+| `spi-connections-http-client--default--client-key-password` | Password of the private key |
+
+These options apply to all outgoing requests of the Keycloak server. For mutual TLS on the endpoints of Keycloak itself, see [Configuring trusted certificates for mTLS](https://www.keycloak.org/server/mutual-tls).
+
 
 ## Step 1: Request your connection
 
