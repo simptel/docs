@@ -46,6 +46,7 @@
 * [Troubleshoot login problems](support/troubleshoot-login-problems.md)
 * [Service levels](support/service-levels.md)
 * [Security, privacy and compliance](support/security-privacy-and-compliance.md)
+* [Penetration testing your integration](support/penetration-testing-your-integration.md)
 * [Offboard as a service provider](support/offboard-as-a-service-provider.md)
 
 ## Reference
