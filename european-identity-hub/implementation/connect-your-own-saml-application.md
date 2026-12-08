@@ -20,7 +20,14 @@ Both login options use the **same connection**. You build it once for eHerkennin
 4. The eID Hub sends the login result back to your application.
 5. Your application checks the result and logs the user in.
 
-The connection uses **SAML 2.0** with the **artifact binding**: instead of sending messages through the user's browser, your application and the eID Hub send each other a short reference (an _artifact_) and fetch the actual message directly over a secure server-to-server connection.
+The connection uses **SAML 2.0** with these bindings:
+
+| Direction | Bindings | How it works |
+| --- | --- | --- |
+| **Requests** from your application to the eID Hub | HTTP-POST, HTTP-Redirect and SOAP | You send your login request through the user's browser with HTTP-POST or HTTP-Redirect. Server-to-server requests, such as artifact resolution, use SOAP. |
+| **Responses** from the eID Hub to your application | HTTP-Artifact | We send a short reference (an _artifact_) to your application. Your application fetches the actual login result from us over SOAP. |
+
+All server-to-server traffic uses **mutual TLS (mTLS)**: both sides prove their identity with a PKIoverheid certificate.
 
 ## Before you begin
 
@@ -29,7 +36,7 @@ Make sure that:
 * Your onboarding is _approved for pre-production_. See <a href="../get-started/onboard-as-a-service-provider.md" target="_blank">Onboard as a service provider</a>.
 * We have accepted your **signing**, **encryption** and **TLS client** certificates for the environment. See <a href="../configure/request-a-pkioverheid-certificate.md" target="_blank">Request a PKIoverheid certificate</a>.
 * Your service is set up and you have received its **ServiceID** and **index**. See <a href="../configure/publish-and-manage-services.md" target="_blank">Publish and manage your services</a>.
-* Your SAML software supports the HTTP-Artifact binding, SOAP artifact resolution over mutual TLS, RSA-SHA256 signatures and XML decryption.
+* Your SAML software can send requests with HTTP-POST or HTTP-Redirect, receive responses with the HTTP-Artifact binding, resolve artifacts over SOAP with mutual TLS, and supports RSA-SHA256 signatures and XML decryption.
 * Your server clocks are synchronized with a reliable time source.
 
 ## Three settings with similar names
@@ -54,7 +61,6 @@ Open a ticket, **one per service and environment**, with:
 | **Entity ID**                        | The identifier of your application, in the format `urn:etoegang:DV:<OIN>:entities:<number>` | `urn:etoegang:DV:00000001123456789000:entities:9001` |
 | **Signed metadata**                  | See step 2                                                                                  | `dv-metadata-preprod.xml`                            |
 | **ACS address(es)**                  | HTTPS. If you have several, mark one as the default.                                        | `https://service.example.nl/saml/acs`                |
-| **Artifact resolution address**      | HTTPS, SOAP binding                                                                         | `https://service.example.nl/saml/ars`                |
 | **Certificate fingerprints**         | The SHA-256 fingerprints of the certificates in your metadata                               | Not applicable                                        |
 | **Technical contact and test dates** | A shared mailbox, a phone number and your planned test window                               | `servicedesk@example.nl`                                  |
 
@@ -72,7 +78,6 @@ Create **one signed metadata file** (EntityDescriptor) per service. It contains 
 
 * an `SPSSODescriptor` with `AuthnRequestsSigned="true"` and `WantAssertionsSigned="true"`
 * at least one **signing** and one **encryption** `KeyDescriptor`, each with a `KeyName` and a valid PKIoverheid certificate
-* at least one `ArtifactResolutionService` with the SOAP binding
 * one or more `AssertionConsumerService` addresses, with one marked `isDefault` if you have several
 * at least one `AttributeConsumingService` that contains exactly one attribute named after your ServiceID, plus any attributes you request
 
@@ -128,43 +133,24 @@ Rules for the request:
 * Don't include `Extensions`, `Subject`, `NameIDPolicy` or `Conditions`.
 * If you use `RelayState`, keep it to a maximum of 80 bytes and protect its integrity yourself.
 
-Store the request in your application until we fetch it.
+### 4.2 Send the request
 
-### 4.2 Create the artifact
+Send the signed request to the `SingleSignOnService` address from our broker metadata, through the user's browser:
 
-Create a SAML artifact that refers to the stored request. The artifact is a Base64-encoded value made up of:
+* **HTTP-POST:** return an HTML form that posts the Base64-encoded request in the `SAMLRequest` parameter, and `RelayState` if you use it.
+* **HTTP-Redirect:** redirect the browser to the `SingleSignOnService` address with the deflated and Base64-encoded request in the `SAMLRequest` parameter, and the signature in the `SigAlg` and `Signature` parameters.
 
-| Part              | Length   | Value                                             |
-| ----------------- | -------- | ------------------------------------------------- |
-| **TypeCode**      | 2 bytes  | `0x0004`                                          |
-| **EndpointIndex** | 2 bytes  | The index of your artifact resolution service     |
-| **SourceID**      | 20 bytes | The SHA-1 hash of your Entity ID                  |
-| **MessageHandle** | 20 bytes | A random value that identifies the stored request |
-
-### 4.3 Send the user to the eID Hub
-
-Redirect the user's browser to our `SingleSignOnService` address, with the artifact in the `SAMLart` parameter:
-
-```
-<SingleSignOnService address>?SAMLart=<artifact>
-```
-
-### 4.4 Answer our request for the message
-
-We send an `ArtifactResolve` request to your artifact resolution address. Your application must:
-
-1. find the stored request that matches the artifact
-2. return it, signed, in an `ArtifactResponse`
-3. delete it. Each artifact can only be used once.
+Use the address that our metadata lists for the binding you choose.
 
 ## Step 5: Receive the login result
 
 After the user has logged in, we send an artifact to your ACS address. Your application sends a signed `ArtifactResolve` request to the artifact resolution address in our metadata and receives the result in an `ArtifactResponse`.
 
-Both directions use **SOAP over mutual TLS**:
+Artifact resolution uses **SOAP over mutual TLS (mTLS)**:
 
-* Require a client certificate on your own artifact resolution address.
-* Present your TLS client certificate when you connect to ours.
+* Present your PKIoverheid TLS client certificate when you connect to our artifact resolution address. Without it, we refuse the connection.
+* Check our server certificate, its chain and the host name. Never switch off TLS checks.
+* Each artifact can be resolved only once and only for a short time. Resolve it straight away.
 
 ## Step 6: Check the result before you log the user in
 

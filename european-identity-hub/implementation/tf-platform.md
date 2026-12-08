@@ -8,7 +8,7 @@ description: >-
 
 If your applications use the **Human Identity Hub** of TF Platform for login, you don't build a SAML connection yourself. eHerkenning and European login are available in the Human Identity Hub as **external authenticators** (government identity providers). Simptel connects them to the eID Hub for you.
 
-**TF Platform maps SAML to OpenID Connect.** The eID Hub speaks SAML with the artifact binding, as the trust framework requires. TF Platform handles that SAML connection and gives your applications a standard **OpenID Connect** login. Your developers use any OpenID Connect library, with no SAML, no artifact resolution and no PKIoverheid client certificates in your application.
+**TF Platform maps SAML to OpenID Connect.** The eID Hub speaks SAML, with responses through the HTTP-Artifact binding over mutual TLS (mTLS), as the trust framework requires. TF Platform handles that SAML connection and gives your applications a standard **OpenID Connect** login. Your developers use any OpenID Connect library, with no SAML, no artifact resolution and no PKIoverheid client certificates in your application.
 
 {% hint style="info" %}
 **Who is this for?** Administrators of a TF Platform organization and tenant. For the screens of TF Platform, see the [TF Platform documentation](https://docs.simptel.com/console) and the [Human Identity Hub documentation](https://docs.simptel.com/human-identity-hub).
@@ -23,7 +23,7 @@ You are still the **service provider** in the eHerkenning trust framework. Your 
 | Topic | Your own SAML application | TF Platform |
 | --- | --- | --- |
 | SAML connection, metadata, artifact resolution | You build and run it | Simptel runs it as part of TF Platform |
-| Protocol for your application | SAML 2.0 with the artifact binding | OpenID Connect |
+| Protocol for your application | SAML 2.0: requests through HTTP-POST, HTTP-Redirect or SOAP, responses through HTTP-Artifact, mTLS | OpenID Connect |
 | Login result | Your application checks the SAML result | The Human Identity Hub checks the SAML result and passes the user to your application in OpenID Connect tokens |
 | Turning eHerkenning or European login on or off | In your application | As an external authenticator at tenant level, if your tenant policy allows it |
 

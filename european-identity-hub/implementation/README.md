@@ -6,7 +6,7 @@ description: >-
 
 # Choose your implementation
 
-Every implementation connects to the eID Hub in the same way: **SAML 2.0 with the artifact binding**, signed messages and mutual TLS, as set by the eHerkenning trust framework. What differs is who builds and runs that connection.
+Every implementation connects to the eID Hub in the same way, as set by the eHerkenning trust framework: **SAML 2.0**, with requests through **HTTP-POST, HTTP-Redirect or SOAP**, responses through the **HTTP-Artifact** binding, signed messages, and **mutual TLS (mTLS)** for all server-to-server traffic. What differs is who builds and runs that connection.
 
 | Implementation | Choose it when | Who builds the SAML connection | Guide |
 | --- | --- | --- | --- |
