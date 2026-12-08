@@ -1,5 +1,7 @@
 # Request a PKIoverheid certificate
 
+For the rules of PKIoverheid and the current list of certificate providers, always check [PKIoverheid at Logius](https://www.logius.nl/onze-dienstverlening/toegang/pkioverheid).
+
 This guide explains how to create a private key and a certificate signing request (CSR), order a PKIoverheid certificate, check it, and send the public certificate to us.
 
 {% hint style="info" %}
@@ -32,7 +34,7 @@ An issued certificate only works in the network after step 5.
 
 We partner with **PKIpartners** for PKIoverheid certificates and recommend them for their service: they help you choose the right certificates for eHerkenning and guide you through ordering and renewal. The **Certificates** page of the Service Provider Console links to PKIpartners.
 
-You are free to order from any provider that Logius lists as a PKIoverheid certificate provider. Ordering usually takes three steps:
+You are free to order from any provider that [Logius lists as a PKIoverheid certificate provider](https://www.logius.nl/onze-dienstverlening/toegang/pkioverheid). Ordering usually takes three steps:
 
 1. Register your organization once as a customer of the provider.
 2. Appoint one or more people who may request and manage certificates.

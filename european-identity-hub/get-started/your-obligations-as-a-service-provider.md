@@ -10,7 +10,7 @@ description: >-
 **Who is this for?** The contract owner and the person who signs the self-declaration.
 {% endhint %}
 
-When you connect your service to eHerkenning or European login, you join the Electronic Access Services Trust Framework (eTD) as a service provider. The trust framework sets rules for you and for us. This page summarizes them. Your signed agreement and the trust framework itself are leading.
+When you connect your service to eHerkenning or European login, you join the [Electronic Access Services Trust Framework (eTD)](https://afsprakenstelsel.etoegang.nl/) as a service provider. The most recent version of the trust framework is always published at [afsprakenstelsel.etoegang.nl](https://afsprakenstelsel.etoegang.nl/). The trust framework sets rules for you and for us. This page summarizes them. Your signed agreement and the trust framework itself are leading.
 
 ## What you commit to
 

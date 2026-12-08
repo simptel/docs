@@ -12,7 +12,7 @@ description: >-
 
 ## Who we are
 
-**Simptel Services B.V.** (Chamber of Commerce 91391199, OIN 00000003913911990000) is the broker in the Electronic Access Services Trust Framework (eTD). Simptel Services B.V. is part of Simptel and its subsidiaries.
+**Simptel Services B.V.** (Chamber of Commerce 91391199, OIN 00000003913911990000) is the broker in the [Electronic Access Services Trust Framework (eTD)](https://afsprakenstelsel.etoegang.nl/). Simptel Services B.V. is part of Simptel and its subsidiaries.
 
 ## Supervision
 

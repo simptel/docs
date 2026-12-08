@@ -11,7 +11,7 @@ With eHerkenning, your service learns two things in one login: **who** is loggin
 
 ## How it works
 
-eHerkenning is a network of participants that work together under one set of agreements, the Electronic Access Services Trust Framework (eTD). Logius manages this trust framework.
+eHerkenning is a network of participants that work together under one set of agreements, the [Electronic Access Services Trust Framework (eTD)](https://afsprakenstelsel.etoegang.nl/). Logius manages this trust framework. Always use the most recent version, published at [afsprakenstelsel.etoegang.nl](https://afsprakenstelsel.etoegang.nl/).
 
 | Role                       | What it does                                                            |
 | -------------------------- | ----------------------------------------------------------------------- |

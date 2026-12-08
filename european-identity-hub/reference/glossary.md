@@ -1,6 +1,6 @@
 # Glossary
 
-This glossary lists the Dutch terms used in the Electronic Access Services Trust Framework (eTD) and the English terms we use for them in these guides.
+This glossary lists the Dutch terms used in the [Electronic Access Services Trust Framework (eTD)](https://afsprakenstelsel.etoegang.nl/) and the English terms we use for them in these guides.
 
 {% hint style="info" %}
 All guides use the English terms. Use this glossary when you need to match an English term to the Dutch term in eTD documents, contracts or forms.
@@ -35,7 +35,7 @@ All guides use the English terms. Use this glossary when you need to match an En
 | **BSN authorization list** | Autorisatielijst BSN | ALB | The list of organizations that may receive the BSN. Kept by Logius. |
 | **BSN link register** | BSN-koppelregister | BSNk | The service of Logius that provides pseudonyms and encrypted BSNs. Not yet supported by the eID Hub. |
 | **Chain authorization**                        | Ketenmachtiging                                 | None          | An authorization where an intermediary organization acts on behalf of another organization.                                                             |
-| **Electronic Access Services Trust Framework** | Afsprakenstelsel Elektronische Toegangsdiensten | eTD          | The set of agreements and standards that eHerkenning works under.                                                                                       |
+| **Electronic Access Services Trust Framework** | Afsprakenstelsel Elektronische Toegangsdiensten | eTD          | The set of agreements and standards that eHerkenning works under. The most recent version is published at [afsprakenstelsel.etoegang.nl](https://afsprakenstelsel.etoegang.nl/).                                                                                       |
 | **European login**                             | Europees inloggen                               | eIDAS        | Login by a user from another EU or EEA country with a login means from their own country. Not the same as the European Commission's _EU Login_ service. |
 | **Level of assurance**                         | Betrouwbaarheidsniveau                          | None          | How reliably a user's identity is verified: EH2, EH2+, EH3 or EH4.                                                                                      |
 | **Login means**                                | eHerkenningsmiddel                              | None          | The means a user logs in with, such as an app or token.                                                                                                 |
@@ -72,7 +72,7 @@ All guides use the English terms. Use this glossary when you need to match an En
 | **Certificate signing request (CSR)** | A file you create with your private key and send to your certificate provider to order a certificate.                                                                                |
 | **Metadata**                          | A signed file from you with your certificates and addresses. We use it to set up your connection.                                                                                    |
 | **Mutual TLS**                        | A secure connection where both servers prove their identity with a certificate.                                                                                                      |
-| **PKIoverheid**                       | The Dutch government's public key infrastructure. Certificates used in eHerkenning must be issued under PKIoverheid.                                                                 |
+| **PKIoverheid**                       | The Dutch government's public key infrastructure. Certificates used in eHerkenning must be issued under PKIoverheid. See [PKIoverheid at Logius](https://www.logius.nl/onze-dienstverlening/toegang/pkioverheid).                                                                 |
 | **Intermediation**                    | A catalog setting that allows another organization to offer your service on your behalf.                                                                                             |
 | **Network service catalog**           | The combined service catalog of all brokers, published by Logius. Also called the aggregated catalog.                                                                                |
 | **Portal service**                    | A service where a user logs in once and sees all of your services they are authorized for.                                                                                           |

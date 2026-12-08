@@ -32,7 +32,7 @@ Never send us a private key, a passphrase, a `.p12` or `.pfx` file, or a copy of
 | Answer or solve your request | Within **5 working days** |
 | Restore the service after an incident | Within **4 hours** |
 
-These times follow the service levels of the Electronic Access Services Trust Framework (eTD). Your signed Service Level Agreement is leading.
+These times follow the service levels of the [Electronic Access Services Trust Framework (eTD)](https://afsprakenstelsel.etoegang.nl/). Your signed Service Level Agreement is leading.
 
 ## Report a disruption
 
