@@ -1,13 +1,13 @@
 ---
 description: >-
-  This page explains the service levels of the eID Hub: availability,
+  This page explains the service levels of the European Identity Hub: availability,
   performance, maintenance and reporting.
 ---
 
 # Service levels
 
 {% hint style="info" %}
-**Who is this for?** Contract owners and service managers who need to know what to expect from the eID Hub.
+**Who is this for?** Contract owners and service managers who need to know what to expect from the European Identity Hub.
 {% endhint %}
 
 The service levels below follow the [Electronic Access Services Trust Framework (eTD)](https://afsprakenstelsel.etoegang.nl/), in its most recent version. They apply to the production environment. Your signed Service Level Agreement is leading.
@@ -20,7 +20,7 @@ The service levels below follow the [Electronic Access Services Trust Framework 
 | **Availability** | At least **99.5% per month**, outside the maintenance windows |
 | **Maintenance windows** | Monday to Saturday 00:00 to 06:00, and Saturday to Sunday 20:00 to 06:00 |
 
-Availability means that a user can choose eHerkenning or European login on your website, select a provider through the eID Hub, log in, and return to your service with a login result.
+Availability means that a user can choose eHerkenning or European login on your website, select a provider through the European Identity Hub, log in, and return to your service with a login result.
 
 {% hint style="warning" %}
 Some parts of a login are outside our control, such as the authentication services, the authorization registers, and the login means of other European countries. Their availability is governed by the trust framework and by the countries themselves.

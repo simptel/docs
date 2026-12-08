@@ -1,6 +1,6 @@
 # Connect your own SAML application
 
-This guide explains how to connect your application to the eID Hub, so that users can log in to your service with **eHerkenning**, and, if your service qualifies, with **European login (eIDAS)**.
+This guide explains how to connect your application to the European Identity Hub, so that users can log in to your service with **eHerkenning**, and, if your service qualifies, with **European login (eIDAS)**.
 
 {% hint style="info" %}
 **Who is this for?** Developers and technical administrators who build and run the login of your application.
@@ -9,23 +9,23 @@ This guide explains how to connect your application to the eID Hub, so that user
 Both login options use the **same connection**. You build it once for eHerkenning. European login is an extra setting on the same service, plus a separate button on your login page.
 
 {% hint style="warning" %}
-**European login is not "EU Login".** In this guide, _European login_ means that a user from another EU or EEA country logs in with a login means from their own country, through the Dutch eIDAS connection. It is **not** the European Commission's own account service called _EU Login_, which the eID Hub doesn't support. If a colleague or tender asks you to "enable EU Login", check which one they mean.
+**European login is not "EU Login".** In this guide, _European login_ means that a user from another EU or EEA country logs in with a login means from their own country, through the Dutch eIDAS connection. It is **not** the European Commission's own account service called _EU Login_, which the European Identity Hub doesn't support. If a colleague or tender asks you to "enable EU Login", check which one they mean.
 {% endhint %}
 
 ## How the login works
 
 1. The user chooses to log in on your website.
-2. Your application sends a signed login request to the eID Hub.
+2. Your application sends a signed login request to the European Identity Hub.
 3. The user chooses their eHerkenning provider, or, for European login, their country, and logs in.
-4. The eID Hub sends the login result back to your application.
+4. The European Identity Hub sends the login result back to your application.
 5. Your application checks the result and logs the user in.
 
 The connection uses **SAML 2.0** with these bindings:
 
 | Direction | Bindings | How it works |
 | --- | --- | --- |
-| **Requests** from your application to the eID Hub | HTTP-POST, HTTP-Redirect and SOAP | You send your login request through the user's browser with HTTP-POST or HTTP-Redirect. Server-to-server requests, such as artifact resolution, use SOAP. |
-| **Responses** from the eID Hub to your application | HTTP-Artifact | We send a short reference (an _artifact_) to your application. Your application fetches the actual login result from us over SOAP. |
+| **Requests** from your application to the European Identity Hub | HTTP-POST, HTTP-Redirect and SOAP | You send your login request through the user's browser with HTTP-POST or HTTP-Redirect. Server-to-server requests, such as artifact resolution, use SOAP. |
+| **Responses** from the European Identity Hub to your application | HTTP-Artifact | We send a short reference (an _artifact_) to your application. Your application fetches the actual login result from us over SOAP. |
 
 All server-to-server traffic uses **mutual TLS (mTLS)**: both sides prove their identity with a PKIoverheid certificate.
 

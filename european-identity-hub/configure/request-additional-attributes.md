@@ -22,7 +22,7 @@ An attribute you receive with eHerkenning is **not** automatically available wit
 
 1. **A request doesn't guarantee delivery.** An attribute is only delivered if the supplier holds the data. Some users can't supply an attribute you request. With European login, optional data differs per country and per login means.
 2. **The user must give consent.** With eHerkenning, attributes are only delivered with the user's consent, for each attribute separately.
-3. **We pass on what we receive.** The eID Hub forwards attributes exactly as received. We can't add or change data, and we can't make a supplier or country send optional data. Attributes are encrypted for your service, so we can't read them.
+3. **We pass on what we receive.** The European Identity Hub forwards attributes exactly as received. We can't add or change data, and we can't make a supplier or country send optional data. Attributes are encrypted for your service, so we can't read them.
 
 ## Choose your attributes
 

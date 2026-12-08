@@ -10,7 +10,7 @@ This guide explains how to create a private key and a certificate signing reques
 
 ## Who does what
 
-* **You order the certificate** from a PKIoverheid certificate provider. The eID Hub doesn't order certificates or create CSRs for you.
+* **You order the certificate** from a PKIoverheid certificate provider. The European Identity Hub doesn't order certificates or create CSRs for you.
 * **The certificate belongs to your organization.** It carries your legal name and your OIN, not Simptel's.
 * **You keep the private key.** We never create, receive, store or keep a copy of your private key.
 

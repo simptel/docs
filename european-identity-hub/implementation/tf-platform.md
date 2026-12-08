@@ -4,11 +4,11 @@ description: >-
   Human Identity Hub of TF Platform.
 ---
 
-# Use the eID Hub with TF Platform
+# Use the European Identity Hub with TF Platform
 
-If your applications use the **Human Identity Hub** of TF Platform for login, you don't build a SAML connection yourself. eHerkenning and European login are available in the Human Identity Hub as **external authenticators** (government identity providers). Simptel connects them to the eID Hub for you.
+If your applications use the **Human Identity Hub** of TF Platform for login, you don't build a SAML connection yourself. eHerkenning and European login are available in the Human Identity Hub as **external authenticators** (government identity providers). Simptel connects them to the European Identity Hub for you.
 
-**TF Platform maps SAML to OpenID Connect.** The eID Hub speaks SAML, with responses through the HTTP-Artifact binding over mutual TLS (mTLS), as the trust framework requires. TF Platform handles that SAML connection and gives your applications a standard **OpenID Connect** login. Your developers use any OpenID Connect library, with no SAML, no artifact resolution and no PKIoverheid client certificates in your application.
+**TF Platform maps SAML to OpenID Connect.** The European Identity Hub speaks SAML, with responses through the HTTP-Artifact binding over mutual TLS (mTLS), as the trust framework requires. TF Platform handles that SAML connection and gives your applications a standard **OpenID Connect** login. Your developers use any OpenID Connect library, with no SAML, no artifact resolution and no PKIoverheid client certificates in your application.
 
 {% hint style="info" %}
 **Who is this for?** Administrators of a TF Platform organization and tenant. For the screens of TF Platform, see the [TF Platform documentation](https://docs.simptel.com/console) and the [Human Identity Hub documentation](https://docs.simptel.com/human-identity-hub).
@@ -38,5 +38,5 @@ You are still the **service provider** in the eHerkenning trust framework. Your 
 
 ## Related
 
-* [What you can do with the eID Hub](../overview/what-you-can-do-with-the-eid-hub.md)
+* [What you can do with the European Identity Hub](../overview/what-you-can-do-with-the-eid-hub.md)
 * [Enable European login](../configure/enable-european-login.md)

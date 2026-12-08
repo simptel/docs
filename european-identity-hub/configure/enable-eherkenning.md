@@ -21,7 +21,7 @@ This guide takes you through the steps to let users log in to your service with 
 ## What the user experiences
 
 1. The user selects the **eHerkenning** button on your login page.
-2. The eID Hub shows the selection page, where the user chooses their eHerkenning provider. The user can save this choice for next time.
+2. The European Identity Hub shows the selection page, where the user chooses their eHerkenning provider. The user can save this choice for next time.
 3. The user logs in with their eHerkenning login means.
 4. The authorization register checks that the user has an authorization for your service on behalf of their organization.
 5. The user returns to your service, and your application receives the result: the represented organization, the level of assurance and any attributes you requested.

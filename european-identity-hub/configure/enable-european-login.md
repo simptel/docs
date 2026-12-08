@@ -17,7 +17,7 @@ European login lets users from other EU and EEA countries log in to your service
 | **Do you need a second connection?** | No. European login uses the same connection as eHerkenning.                                                                                                                                                                                                                                                                                                                                                                             |
 
 {% hint style="info" %}
-**Currently available for organizations.** Through the eID Hub, European login is currently available for users who log in **on behalf of an organization** (legal persons). If you also need to serve individuals (natural persons), tell us in your request so that we can discuss the options with you.
+**Currently available for organizations.** Through the European Identity Hub, European login is currently available for users who log in **on behalf of an organization** (legal persons). If you also need to serve individuals (natural persons), tell us in your request so that we can discuss the options with you.
 {% endhint %}
 
 ## What changes for your service

@@ -4,7 +4,7 @@
 
 ## Overview
 
-* [What you can do with the eID Hub](overview/what-you-can-do-with-the-eid-hub.md)
+* [What you can do with the European Identity Hub](overview/what-you-can-do-with-the-eid-hub.md)
 * [About eHerkenning](overview/about-eherkenning.md)
 * [About European login](overview/about-european-login.md)
 
@@ -20,7 +20,7 @@
 * [Choose your implementation](implementation/README.md)
 * [Connect your own SAML application](implementation/connect-your-own-saml-application.md)
 * [Connect Keycloak](implementation/keycloak.md)
-* [Use the eID Hub with TF Platform](implementation/tf-platform.md)
+* [Use the European Identity Hub with TF Platform](implementation/tf-platform.md)
 * [Test your connection and go live](implementation/test-and-go-live.md)
 
 ## Configure your services

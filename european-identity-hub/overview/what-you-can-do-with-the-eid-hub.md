@@ -1,16 +1,16 @@
 ---
 description: >-
-  An overview of what your organization can do with the Simptel eID Hub, and
-  how the eID Hub, Simptel and the eHerkenning network work together.
+  An overview of what your organization can do with the European Identity Hub, and
+  how the European Identity Hub, Simptel and the eHerkenning network work together.
 ---
 
-# What you can do with the eID Hub
+# What you can do with the European Identity Hub
 
-The **Simptel eID Hub** connects your online services to the Dutch eHerkenning network and to European login (eIDAS). You connect once to the eID Hub. We take care of the connection to all admitted authentication services, authorization registers and the Dutch eIDAS connection.
+The **European Identity Hub** connects your online services to the Dutch eHerkenning network and to European login (eIDAS). You connect once to the European Identity Hub. We take care of the connection to all admitted authentication services, authorization registers and the Dutch eIDAS connection.
 
 ## What your organization can do
 
-| You want to | With the eID Hub | Guide |
+| You want to | With the European Identity Hub | Guide |
 | --- | --- | --- |
 | Let people log in on behalf of an organization | Users log in with **eHerkenning** at the level of assurance that your service requires: EH2+, EH3 or EH4 | [eHerkenning](about-eherkenning.md) |
 | Serve users from other European countries | The same connection also offers **European login (eIDAS)**. You don't need a second integration | [European login (eIDAS)](about-european-login.md) |
@@ -34,7 +34,7 @@ The **Simptel eID Hub** connects your online services to the Dutch eHerkenning n
 * **Authentication services and authorization registers** verify the person who logs in and check that they may act for the organization.
 * **Logius** manages the trust framework and the network service catalog.
 
-Because the trust framework sets the rules for every participant, the eID Hub works the same way for every service provider: the same checks, the same service levels and the same security requirements. You find what is expected of you in [Your obligations as a service provider](../get-started/your-obligations-as-a-service-provider.md).
+Because the trust framework sets the rules for every participant, the European Identity Hub works the same way for every service provider: the same checks, the same service levels and the same security requirements. You find what is expected of you in [Your obligations as a service provider](../get-started/your-obligations-as-a-service-provider.md).
 
 ## Pre-production and production
 
@@ -66,15 +66,15 @@ You can check the result yourself in the public network catalog:
 Wait at least 2 hours after your change appears in the network catalog before you tell users that it works. There is no emergency route that skips these stages.
 {% endhint %}
 
-## What the eID Hub doesn't do
+## What the European Identity Hub doesn't do
 
 * **You don't change the configuration yourself.** You request every change through a ticket, and we make it for you. The Service Provider Console shows your configuration and lets you send requests.
 * **We don't grant access to your application.** A successful login proves who is acting and for which organization. Your application decides what the user may do.
-* **The eID Hub doesn't offer DigiD, DigiD Machtigen or the EU Digital Identity Wallet yet.** These login methods are planned. See [Supported specifications and login methods](../reference/supported-specifications-and-login-methods.md).
+* **The European Identity Hub doesn't offer DigiD, DigiD Machtigen or the EU Digital Identity Wallet yet.** These login methods are planned. See [Supported specifications and login methods](../reference/supported-specifications-and-login-methods.md).
 * **European login is not the European Commission's "EU Login".** For the difference, see [About European login](about-european-login.md).
 
 ## Next steps
 
-* New to the eID Hub? Start with [Onboard as a service provider](../get-started/onboard-as-a-service-provider.md).
+* New to the European Identity Hub? Start with [Onboard as a service provider](../get-started/onboard-as-a-service-provider.md).
 * Already connected through another broker? [Migrate or run alongside it](../get-started/migrate-from-another-broker.md) for redundancy.
 * Already onboarded? [Sign in to the Service Provider Console](../console/sign-in-to-the-service-provider-console.md).

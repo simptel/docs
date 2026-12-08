@@ -24,9 +24,9 @@ eHerkenning is a network of participants that work together under one set of agr
 When a user logs in:
 
 1. The user selects eHerkenning on your website.
-2. The eID Hub sends the user to their own eHerkenning provider.
+2. The European Identity Hub sends the user to their own eHerkenning provider.
 3. The user logs in, and the network checks that they are authorized to act for the organization, for **your** service.
-4. The eID Hub sends you the result: the organization (for example its Chamber of Commerce number), the level of assurance and, if requested, extra data. Organizations without a Chamber of Commerce number, such as foreign organizations and intermediaries, can also use eHerkenning; your application then receives another identifier of the organization. Check the identifiers in the [attribute catalog](https://afsprakenstelsel.etoegang.nl/Startpagina/as/attribuutcatalogus).
+4. The European Identity Hub sends you the result: the organization (for example its Chamber of Commerce number), the level of assurance and, if requested, extra data. Organizations without a Chamber of Commerce number, such as foreign organizations and intermediaries, can also use eHerkenning; your application then receives another identifier of the organization. Check the identifiers in the [attribute catalog](https://afsprakenstelsel.etoegang.nl/Startpagina/as/attribuutcatalogus).
 
 ## Authorizations
 

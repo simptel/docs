@@ -12,7 +12,7 @@ description: >-
 | Decryption fails                      | Wrong private key, or the certificate in the catalog isn't the one you installed | Compare fingerprints. See [step 6](../implementation/connect-your-own-saml-application.md#step-6-check-the-result-before-you-log-the-user-in). |
 | Wrong level or wrong service          | Wrong `AttributeConsumingServiceIndex`                                           | Correct the index                                                                                                   |
 | European login fails immediately      | The eIDAS setting isn't active yet, or the service is a portal                   | Wait for our activation confirmation, or use a non-portal service                                                   |
-| An error page is shown at the eID Hub | The request doesn't meet the specification                                       | Send us the request ID and time                                                                                     |
+| An error page is shown at the European Identity Hub | The request doesn't meet the specification                                       | Send us the request ID and time                                                                                     |
 
 Report a suspected security problem, or user data that looks incorrect, **straight away** through your ticket and the urgent contact route. The terms of use require this.
 

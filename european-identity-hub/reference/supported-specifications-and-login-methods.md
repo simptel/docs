@@ -1,16 +1,16 @@
 ---
 description: >-
   Which versions of the trust framework interface and which login methods the
-  eID Hub supports now, and which are planned.
+  European Identity Hub supports now, and which are planned.
 ---
 
 # Supported specifications and login methods
 
-This page lists the interface versions and login methods that the eID Hub supports. **Available** means that you can use it in pre-production and production today. **Planned** means that it is on our roadmap and not yet available. We announce planned items in your ticket and in these guides when they become available.
+This page lists the interface versions and login methods that the European Identity Hub supports. **Available** means that you can use it in pre-production and production today. **Planned** means that it is on our roadmap and not yet available. We announce planned items in your ticket and in these guides when they become available.
 
 ## Interface versions
 
-The eID Hub implements the interface of the [Electronic Access Services Trust Framework (eTD)](https://afsprakenstelsel.etoegang.nl/). The most recent version of the trust framework is always published at [afsprakenstelsel.etoegang.nl](https://afsprakenstelsel.etoegang.nl/).
+The European Identity Hub implements the interface of the [Electronic Access Services Trust Framework (eTD)](https://afsprakenstelsel.etoegang.nl/). The most recent version of the trust framework is always published at [afsprakenstelsel.etoegang.nl](https://afsprakenstelsel.etoegang.nl/).
 
 | Interface version | Status | Notes |
 | --- | --- | --- |
@@ -23,8 +23,8 @@ When a new interface version is released, we keep supporting the previous versio
 
 | Direction | Supported bindings |
 | --- | --- |
-| Requests from your application to the eID Hub | HTTP-POST, HTTP-Redirect and SOAP |
-| Responses from the eID Hub to your application | HTTP-Artifact, resolved over SOAP |
+| Requests from your application to the European Identity Hub | HTTP-POST, HTTP-Redirect and SOAP |
+| Responses from the European Identity Hub to your application | HTTP-Artifact, resolved over SOAP |
 
 All server-to-server traffic, such as artifact resolution, uses **mutual TLS (mTLS)** with PKIoverheid certificates. Messages are signed with RSA-SHA256, and identifiers are encrypted for your encryption certificate.
 
@@ -52,5 +52,5 @@ Tell us in a ticket at **eid-support@simptel.com** which planned method you need
 
 ## Next steps
 
-* [What you can do with the eID Hub](../overview/what-you-can-do-with-the-eid-hub.md)
+* [What you can do with the European Identity Hub](../overview/what-you-can-do-with-the-eid-hub.md)
 * [Choose your implementation](../implementation/README.md)

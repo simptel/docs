@@ -1,19 +1,19 @@
 ---
 description: >-
-  How to connect Keycloak to the eID Hub as a SAML identity provider, so that
+  How to connect Keycloak to the European Identity Hub as a SAML identity provider, so that
   the applications behind Keycloak can offer eHerkenning and European login.
 ---
 
 # Connect Keycloak
 
-In this setup, **Keycloak** is the bridge between your applications and the eID Hub. Your applications log in through Keycloak, for example with OpenID Connect. Keycloak connects to the eID Hub as a SAML service provider, through its identity brokering feature.
+In this setup, **Keycloak** is the bridge between your applications and the European Identity Hub. Your applications log in through Keycloak, for example with OpenID Connect. Keycloak connects to the European Identity Hub as a SAML service provider, through its identity brokering feature.
 
 {% hint style="info" %}
 **Who is this for?** Keycloak administrators. For the screens and options of Keycloak itself, follow the [Keycloak Server Administration Guide](https://www.keycloak.org/docs/latest/server_admin/index.html), section _SAML v2.0 Identity Providers_.
 {% endhint %}
 
 {% hint style="warning" %}
-**Check artifact support first.** Keycloak can send login requests with HTTP-POST or HTTP-Redirect, which the eID Hub accepts. The eID Hub sends the login result with the **HTTP-Artifact binding**: Keycloak must fetch the result from us with a SOAP `ArtifactResolve` request over mutual TLS (mTLS). The Keycloak guide for SAML identity providers describes the HTTP-POST and Redirect bindings, but not artifact resolution. Before you start, confirm that your Keycloak version or a Keycloak extension you use can resolve artifacts as a service provider, present a TLS client certificate, and decrypt the identifiers we send. Contact us if you are not sure; we can tell you which setup we have tested.
+**Check artifact support first.** Keycloak can send login requests with HTTP-POST or HTTP-Redirect, which the European Identity Hub accepts. The European Identity Hub sends the login result with the **HTTP-Artifact binding**: Keycloak must fetch the result from us with a SOAP `ArtifactResolve` request over mutual TLS (mTLS). The Keycloak guide for SAML identity providers describes the HTTP-POST and Redirect bindings, but not artifact resolution. Before you start, confirm that your Keycloak version or a Keycloak extension you use can resolve artifacts as a service provider, present a TLS client certificate, and decrypt the identifiers we send. Contact us if you are not sure; we can tell you which setup we have tested.
 {% endhint %}
 
 ## Before you begin
@@ -34,11 +34,11 @@ Request the connection as described in [Connect your own SAML application, step 
 
 We send you our broker metadata, our TLS trust information and your index numbers.
 
-## Step 2: Add the eID Hub as a SAML identity provider
+## Step 2: Add the European Identity Hub as a SAML identity provider
 
 In Keycloak, add a **SAML v2.0** identity provider and import our broker metadata. Then check these settings:
 
-| eID Hub requirement | Keycloak setting | Value |
+| European Identity Hub requirement | Keycloak setting | Value |
 | --- | --- | --- |
 | Your entity ID | **Service Provider Entity ID** | `urn:etoegang:DV:<OIN>:entities:<number>` |
 | Our login address | **Single Sign-On Service URL** | From our broker metadata |

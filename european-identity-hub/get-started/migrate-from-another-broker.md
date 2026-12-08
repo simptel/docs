@@ -1,7 +1,7 @@
 ---
 description: >-
   Already connected to eHerkenning through another broker? Migrate to the eID
-  Hub without new authorizations for your users, or run the eID Hub next to
+  Hub without new authorizations for your users, or run the European Identity Hub next to
   your current broker for redundancy.
 ---
 
@@ -11,8 +11,8 @@ Do you already offer eHerkenning through another broker? We can help you in two 
 
 | Option | What it means | When to choose it |
 | --- | --- | --- |
-| **Migrate** | Your services move to the eID Hub. Your current broker stops serving them after an agreed moment. | You want one broker, and that broker is Simptel. |
-| **Run alongside** | The eID Hub is added as an extra broker for your services, next to your current broker. | You want a second route for redundancy, so that your users can still log in when one broker has a disruption. |
+| **Migrate** | Your services move to the European Identity Hub. Your current broker stops serving them after an agreed moment. | You want one broker, and that broker is Simptel. |
+| **Run alongside** | The European Identity Hub is added as an extra broker for your services, next to your current broker. | You want a second route for redundancy, so that your users can still log in when one broker has a disruption. |
 
 In both options your services **keep their ServiceUUID**. Your users' existing authorizations keep working, so they don't need to register new ones.
 
@@ -29,14 +29,14 @@ In both options your services **keep their ServiceUUID**. Your users' existing a
 ## How it works
 
 1. **Onboard with us.** You follow the normal onboarding, including our checks of your organization. See [Onboard as a service provider](onboard-as-a-service-provider.md). Mention in your onboarding request that you migrate or want to run alongside, and add your list of services.
-2. **We add the eID Hub as an additional broker** for your existing services, in pre-production first. Your services keep their ServiceUUID.
-3. **Connect your application to the eID Hub** next to your current connection. Each broker is a separate connection in your application, with its own metadata. See [Choose your implementation](../implementation/README.md).
+2. **We add the European Identity Hub as an additional broker** for your existing services, in pre-production first. Your services keep their ServiceUUID.
+3. **Connect your application to the European Identity Hub** next to your current connection. Each broker is a separate connection in your application, with its own metadata. See [Choose your implementation](../implementation/README.md).
 4. **Test in pre-production and run the dry run** together with us. See [Test your connection and go live](../implementation/test-and-go-live.md).
 5. **Go live in production** as an additional broker. Your current broker keeps working as before.
 
 Then, depending on your choice:
 
-* **Migrate:** at the agreed moment, the eID Hub takes over as the main broker for your services, and your current broker removes its entries. We plan this moment with you and your current broker, and check the result in the network catalog together with you. Then remove the old connection from your application.
+* **Migrate:** at the agreed moment, the European Identity Hub takes over as the main broker for your services, and your current broker removes its entries. We plan this moment with you and your current broker, and check the result in the network catalog together with you. Then remove the old connection from your application.
 * **Run alongside:** both connections stay active. Agree with us and your current broker how your users choose a route, for example a second login button or a switch that your service desk uses during a disruption, and test the switch in pre-production.
 
 ## What we do for you
