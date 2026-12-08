@@ -18,7 +18,7 @@ These guides are for the people in your organization who decide on, build and ru
 
 ## Your journey
 
-1. **Understand** what the eID Hub offers: [What you can do with the eID Hub](overview/what-you-can-do-with-the-eid-hub.md), [About eHerkenning](overview/about-eherkenning.md) and [About European login (eIDAS)](overview/about-european-login.md).
+1. **Understand** what the eID Hub offers: [What you can do with the eID Hub](overview/what-you-can-do-with-the-eid-hub.md), [About eHerkenning](overview/about-eherkenning.md) and [About European login](overview/about-european-login.md).
 2. **Get started**: [onboard](get-started/onboard-as-a-service-provider.md), read [your obligations](get-started/your-obligations-as-a-service-provider.md) and [check your verification status](get-started/check-your-verification-status.md).
 3. **Configure** [eHerkenning](configure/enable-eherkenning.md), your [services](configure/publish-and-manage-services.md), [attributes](configure/request-additional-attributes.md) and [certificates](configure/request-a-pkioverheid-certificate.md).
 4. **Implement** with [your own SAML application](implementation/connect-your-own-saml-application.md), [Keycloak](implementation/keycloak.md) or [TF Platform](implementation/tf-platform.md).
