@@ -15,7 +15,7 @@ The European Identity Hub implements the interface of the [Electronic Access Ser
 | Interface version | Status | Notes |
 | --- | --- | --- |
 | **1.13** | Available | Our broker metadata, the service catalog and all guides use version 1.13. |
-| **1.15** | Planned, target first half of 2027 | Support follows once version 1.15 is part of a trust framework release. We will announce the migration plan and the dates in your ticket. You test the new version in pre-production before it reaches production. |
+| **1.15** | Planned, target first half of 2027 | Adds DigiD and DigiD Machtigen to the European Identity Hub. Support follows once version 1.15 is part of a trust framework release. We will announce the migration plan and the dates in your ticket. You test the new version in pre-production before it reaches production. |
 
 When a new interface version is released, we keep supporting the previous version for as long as the trust framework requires for migration.
 
@@ -34,8 +34,8 @@ All server-to-server traffic, such as artifact resolution, uses **mutual TLS (mT
 | --- | --- | --- | --- | --- |
 | **eHerkenning** | Users who act on behalf of an organization | SAML 2.0, eTD interface | Available | [Enable eHerkenning](../configure/enable-eherkenning.md) |
 | **European login** | Users from other EU and EEA countries who act on behalf of an organization | eIDAS 1.0, through the Dutch eIDAS connection | Available | [Enable European login](../configure/enable-european-login.md) |
-| **DigiD** | Dutch citizens who act for themselves | DigiD | Planned | None yet |
-| **DigiD Machtigen** | People who act on behalf of a Dutch citizen | DigiD Machtigen | Planned | None yet |
+| **DigiD** | Dutch citizens who act for themselves | DigiD | Planned with interface 1.15, target first half of 2027 | None yet |
+| **DigiD Machtigen** | People who act on behalf of a Dutch citizen | DigiD Machtigen | Planned with interface 1.15, target first half of 2027 | None yet |
 | **EU Digital Identity Wallet** | Citizens and residents of the EU with a European wallet | eIDAS 2.0 | Planned | None yet |
 
 {% hint style="info" %}

@@ -8,7 +8,7 @@ External authenticators are identity providers outside TF Platform that verify t
 | --- | --- | --- |
 | **Social identity providers** | Apple, Facebook, Google, Microsoft | Consumer applications. See [Social identity providers](social-identity-providers.md). |
 | **Enterprise identity providers** | Microsoft Entra ID, Google Workspace, Okta | Employees and business users who sign in with their work account. |
-| **Government identity providers** | eHerkenning and European login, through the European Identity Hub | People who act on behalf of an organization, also from other EU and EEA countries. DigiD is planned. |
+| **Government identity providers** | eHerkenning and European login, through the European Identity Hub | People who act on behalf of an organization, also from other EU and EEA countries. DigiD and DigiD Machtigen are planned for the first half of 2027. |
 
 ## How it works
 

@@ -21,7 +21,7 @@ The Service supports both internal and external authenticators. Every authentica
 **External Authenticators**
 
 * Social IdPs: Apple, Facebook, Google, Microsoft
-* Government IdPs: eHerkenning, DigiD, European Login
+* Government IdPs: eHerkenning and European Login, with DigiD and DigiD Machtigen planned for the first half of 2027
 * Enterprise IdPs: Microsoft Entra ID, Google Workspace, Okta
 
 {% hint style="info" %}

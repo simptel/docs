@@ -70,7 +70,7 @@ Wait at least 2 hours after your change appears in the network catalog before yo
 
 * **You don't change the configuration yourself.** You request every change through a ticket, and we make it for you. The Service Provider Console shows your configuration and lets you send requests.
 * **We don't grant access to your application.** A successful login proves who is acting and for which organization. Your application decides what the user may do.
-* **The European Identity Hub doesn't offer DigiD, DigiD Machtigen or the EU Digital Identity Wallet yet.** These login methods are planned. See [Supported specifications and login methods](../reference/supported-specifications-and-login-methods.md).
+* **The European Identity Hub doesn't offer DigiD, DigiD Machtigen or the EU Digital Identity Wallet yet.** These login methods are planned: DigiD and DigiD Machtigen come with interface version 1.15, with a target of the first half of 2027. See [Supported specifications and login methods](../reference/supported-specifications-and-login-methods.md).
 * **European login is not the European Commission's "EU Login".** For the difference, see [About European login](about-european-login.md).
 
 ## Next steps
