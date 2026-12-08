@@ -231,7 +231,7 @@ Then install the key and certificate in your own systems, following the manual o
 {% hint style="danger" %}
 **Never send:** the private key (`.key`), the passphrase, a PKCS#12 or PFX file, a key backup, or a screenshot of any of these.
 
-If a private key has been sent to anyone or exposed in any other way, treat it as compromised. Follow [Emergency replacement](/broken/pages/cda4e4f5297b1a905ce345457c19ad68c73566ec#emergency-replacement-after-a-key-is-exposed).
+If a private key has been sent to anyone or exposed in any other way, treat it as compromised. Follow [Emergency replacement](renew-and-replace-certificates.md#emergency-replacement-after-a-key-is-exposed).
 {% endhint %}
 
 ## If something goes wrong
