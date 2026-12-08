@@ -1,0 +1,28 @@
+---
+description: >-
+  Choose how you connect your application to the eID Hub: your own SAML
+  application, Keycloak or TF Platform.
+---
+
+# Choose your implementation
+
+Every implementation connects to the eID Hub in the same way: **SAML 2.0 with the artifact binding**, signed messages and mutual TLS, as set by the eHerkenning trust framework. What differs is who builds and runs that connection.
+
+| Implementation | Choose it when | Who builds the SAML connection | Guide |
+| --- | --- | --- | --- |
+| **Your own SAML application** | Your application, or the SAML library it uses, talks to the eID Hub directly | You | [Connect your own SAML application](connect-your-own-saml-application.md) |
+| **Keycloak** | Your applications already log in through Keycloak, and Keycloak becomes the bridge to the eID Hub | You configure Keycloak | [Connect Keycloak](keycloak.md) |
+| **TF Platform** | You use the Human Identity Hub of TF Platform for the login of your applications | Simptel, as part of TF Platform | [Use the eID Hub with TF Platform](tf-platform.md) |
+
+## What every implementation needs
+
+Whatever you choose, you need:
+
+1. An approved onboarding: see [Onboard as a service provider](../get-started/onboard-as-a-service-provider.md) and [Check your verification status](../get-started/check-your-verification-status.md).
+2. PKIoverheid certificates for signing, encryption and TLS: see [Request a PKIoverheid certificate](../configure/request-a-pkioverheid-certificate.md).
+3. At least one published service: see [Publish and manage services](../configure/publish-and-manage-services.md).
+4. A successful test in pre-production before production: see [Test your connection and go live](test-and-go-live.md).
+
+## Steps on the side of your software supplier
+
+Our guides describe what the eID Hub requires and which values you need. For the screens and commands of your own software, such as Keycloak, follow the documentation of that software. Our guides link to it where it helps.
