@@ -1,0 +1,42 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+site:
+  title: Docs
+  structure:
+    - type: space
+      key: space-1
+      title: Platform Console
+      path: console
+      default: true
+      content:
+        directory: ./content
+        language: en
+    - type: space
+      key: space-5
+      title: Audit Hub
+      path: audit-hub
+      content:
+        directory: ./audit-hub
+    - type: space
+      key: space-2
+      title: Human Identity Hub
+      path: human-identity-hub
+      content:
+        directory: ./human-identity-hub
+    - type: space
+      key: space-4
+      title: Machine Identity Hub
+      path: machine-identity-hub
+      content:
+        directory: ./machine-identity-hub
+    - type: space
+      key: space-3
+      title: Legal Resources
+      path: legal
+      content:
+        directory: ./legal
+    - type: space
+      key: space-6
+      title: European Identity Hub
+      path: european-identity-hub
+      content:
+        directory: ./european-identity-hub
