@@ -10,7 +10,7 @@ description: >-
 **Who is this for?** Contract owners and service managers who need to know what to expect from the eID Hub.
 {% endhint %}
 
-The service levels below follow the Electronic Access Services Trust Framework (eTD). They apply to the production environment. Your signed Service Level Agreement is leading.
+The service levels below follow the [Electronic Access Services Trust Framework (eTD)](https://afsprakenstelsel.etoegang.nl/), in its most recent version. They apply to the production environment. Your signed Service Level Agreement is leading.
 
 ## Availability
 
