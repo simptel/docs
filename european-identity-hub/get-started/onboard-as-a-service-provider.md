@@ -12,21 +12,26 @@ description: >-
 
 ## Before you begin
 
+{% hint style="info" %}
+**Your due diligence on us.** Our certifications, security policies and compliance documents are in our trust center at [trust.simptel.com](https://trust.simptel.com).
+{% endhint %}
+
 Make sure that:
 
-* Your organization is registered with the Dutch Chamber of Commerce (_KvK_), or is a public body listed in the _Register van Overheidsorganisaties_.
+* Your organization is registered with the Dutch Chamber of Commerce, or is a public body listed in the Register of Government Organizations.
 * Your organization has an **Organization Identification Number (OIN)**. If you don't have one, request it from [Logius](https://www.logius.nl/onze-dienstverlening/toegang/organisatie-identificatienummer/aanvragen-wijzigen) first.
 * You know who may sign for your organization: a statutory director, or someone with a written power of attorney.
 * You have a technical administrator who can create keys and run connection tests.
 
 ## What we check
 
-Before we activate your service, we check four things. All four must pass.
+Before we activate your service, we check five things. All five must pass.
 
-1. Your **OIN** is valid and belongs to your organization.
-2. The person who signs is **authorized to act** for your organization.
-3. Your signed **self-declaration** is complete and valid.
-4. Your **PKIoverheid certificate** is valid and belongs to your organization.
+1. Your **OIN** is valid and belongs to your organization. We validate your organization against the OIN register, the Trade Register of the Chamber of Commerce and, where possible, other public registers (KYB).
+2. The person who applies and signs **logs in with eHerkenning** on behalf of your organization (KYC).
+3. The person who signs is **authorized to act** for your organization.
+4. Your signed **self-declaration** is complete and valid.
+5. Your **PKIoverheid certificate** is valid and belongs to your organization.
 
 These checks are about your organization, not about your users. We never ask for copies of passports or identity cards.
 
@@ -42,11 +47,12 @@ Do not send copies of identity documents. If you send one by mistake, tell us st
 | **Trade name**        | The name you use towards users, if different                                                         | Example Services          |
 | **Chamber of Commerce number**        | Your Chamber of Commerce number (8 digits)                                                           | 12345678                  |
 | **OIN**               | Your Organization Identification Number (20 digits)                                                  | `00000001123456789000`    |
-| **Display name**      | The name users see when they log in. Dutch is required, English is optional. Maximum 64 characters.  | Voorbeeld Gemeente        |
+| **Display name**      | The name users see when they log in. Dutch is required, English is optional. Maximum 64 characters.  | Example Municipality        |
 | **Organization URL**  | Your public website (HTTPS)                                                                          | `https://www.example.nl`  |
-| **Signatory**         | Name and role of the person who signs                                                                | A. Voorbeeld, director    |
+| **Signatory**         | Name and role of the person who signs                                                                | A. Example, director    |
 | **Contact person**    | Name, job title, email address and phone number                                                      | Service desk lead         |
-| **Technical contact** | A shared team mailbox and phone number for incidents and certificate notices, not a personal address | `beheer@example.nl`       |
+| **Technical contact** | A shared team mailbox and phone number for incidents and certificate notices, not a personal address | `servicedesk@example.nl`       |
+| **OpenID provider**   | The OpenID Connect provider your people use to sign in to the Service Provider Console, for pre-production and production. See [Connect your OpenID provider](../console/connect-your-openid-provider.md) | Microsoft Entra ID |
 | **Intended service**  | What the service does, who logs in, and the level of assurance you need                              | "Apply for a permit", EH3 |
 
 All values are examples. Check that no value is a placeholder before you send your request.
@@ -73,7 +79,7 @@ Services that require the citizen service number (BSN) are currently not support
 
 ### Step 3: Confirm your organization and OIN
 
-We compare your legal name, Chamber of Commerce number and OIN with the Trade Register and the [Logius OIN register](https://oinregister.logius.nl/). If something doesn't match, we tell you what differs.
+We compare your legal name, Chamber of Commerce number and OIN with the Trade Register, the [Logius OIN register](https://oinregister.logius.nl/) and, where possible, other public registers. If something doesn't match, we tell you what differs.
 
 {% hint style="info" %}
 If your certificate provider derived your OIN from your Chamber of Commerce number, it may not appear in the public OIN register. In that case we check it manually. It is not a reason for rejection.
@@ -87,6 +93,8 @@ Tell us who will sign and in which role.
 * **Public body:** send the decision that gives the signatory a mandate or power of attorney for this type of agreement, or have your statutory representative sign.
 * **Someone with a power of attorney:** attach a copy of the power of attorney, signed by your statutory representative(s).
 
+The person who applies and the person who signs each log in once with **eHerkenning** on behalf of your organization, when we ask for it in your ticket. This confirms who they are and that they may act for your organization. We never ask for copies of identity documents.
+
 We confirm in your ticket that the named person may sign.
 
 ### Step 5: Sign the service agreement
@@ -97,15 +105,18 @@ You receive our service agreement. It includes the terms of use for service prov
 
 The trust framework requires every service provider to sign a **service provider self-declaration**. See [How to sign the self-declaration](onboard-as-a-service-provider.md#how-to-sign-the-self-declaration) below.
 
-### Step 7: Send your public certificate
+### Step 7: Send your public certificate and connect your OpenID provider
 
 Order your PKIoverheid certificates and send us the **public** certificate only. See <a href="../configure/request-a-pkioverheid-certificate.md" target="_blank">Request a PKIoverheid certificate</a>. We check the certificate and tell you whether it is accepted.
+
+At the same time, connect your organization's OpenID provider, so that your people can sign in to the Service Provider Console. See <a href="../console/connect-your-openid-provider.md" target="_blank">Connect your OpenID provider</a>.
 
 ### Step 8: Set up and test in pre-production
 
 1. Send us the details of your service. See <a href="../configure/publish-and-manage-services.md" target="_blank">Publish and manage your services</a>.
 2. We set up your service in pre-production.
-3. Connect your application and run the tests. See <a href="../implementation/connect-your-own-saml-application.md" target="_blank">Connect your application</a>.
+3. Connect your application and run the tests, together with us. See <a href="../implementation/README.md" target="_blank">Choose your implementation</a> and <a href="../implementation/test-and-go-live.md" target="_blank">Test your connection and go live</a>.
+4. Rehearse the go-live in pre-production with a dry run. See <a href="../implementation/test-and-go-live.md#dry-run-of-the-go-live" target="_blank">Dry run of the go-live</a>.
 
 ### Step 9: Request production
 
@@ -181,3 +192,10 @@ Before activation, you can withdraw your request at any time in your ticket. We 
 ## Records to keep
 
 Keep your own copy of everything you sign: the agreement, the self-declaration and any power of attorney. We keep your onboarding file, including the checks, the signed documents and the test results, because the trust framework requires it.
+
+## Next steps
+
+* [Connect your OpenID provider](../console/connect-your-openid-provider.md)
+* [Enable eHerkenning](../configure/enable-eherkenning.md)
+* [Choose your implementation](../implementation/README.md)
+* [Migrate from another broker or run alongside it](migrate-from-another-broker.md)

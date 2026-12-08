@@ -56,7 +56,7 @@ Open a ticket, **one per service and environment**, with:
 | **ACS address(es)**                  | HTTPS. If you have several, mark one as the default.                                        | `https://service.example.nl/saml/acs`                |
 | **Artifact resolution address**      | HTTPS, SOAP binding                                                                         | `https://service.example.nl/saml/ars`                |
 | **Certificate fingerprints**         | The SHA-256 fingerprints of the certificates in your metadata                               | Not applicable                                        |
-| **Technical contact and test dates** | A shared mailbox, a phone number and your planned test window                               | `beheer@example.nl`                                  |
+| **Technical contact and test dates** | A shared mailbox, a phone number and your planned test window                               | `servicedesk@example.nl`                                  |
 
 We check your request and send you, for that environment:
 

@@ -12,14 +12,15 @@ description: >-
 
 ## Before you start
 
-* You have an account for the Service Provider Console. Ask your contract owner or our support if you don't have one.
+* Your organization's OpenID provider is connected to the console for the environment you want to work in. See [Connect your OpenID provider](connect-your-openid-provider.md).
+* Your identity provider administrator has given you access to the console application. Ask them if you don't have access.
 * You know the address of the console. The test environment has its own console address, so check that you open the console for the environment you want to work in.
 
 ## Sign in
 
 1. Open the start page of the Service Provider Console.
 2. Select **Login**.
-3. Sign in on the Microsoft sign-in page with your account. Complete the extra verification step if you are asked for one.
+3. Sign in on the sign-in page of your organization's identity provider with your work account. Complete the extra verification step if you are asked for one.
 4. After you sign in, the console shows **My Organizations**.
 
 ## Choose your organization
@@ -40,7 +41,8 @@ If you work for more than one organization:
 ## If you can't sign in
 
 * Check that you opened the console for the right environment.
-* If your account is new or you changed roles, contact support at **eid-support@simptel.com** and mention the organization name and OIN.
+* If your identity provider refuses the sign-in, ask your identity provider administrator to check your access to the console application.
+* If you can sign in but don't see your organization, contact support at **eid-support@simptel.com** and mention the organization name and OIN.
 
 ## Next steps
 

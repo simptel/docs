@@ -6,7 +6,12 @@ description: >-
 
 # Check your verification status
 
-Before we connect your organization, we verify it. We check your **self-declaration** and carry out a **KYB** (know your business) check on your organization: its registration in the Handelsregister or the OIN register, the authority of the person who signs, your OIN and PKIoverheid certificate and, when relevant, your BSN authorization. The console shows the result of both checks.
+Before we connect your organization, we verify it. We check your **self-declaration** and carry out a **KYB** (know your business) check on your organization and a **KYC** (know your customer) check on the person who acts for it:
+
+* **KYC:** the person who applies and signs logs in with **eHerkenning** on behalf of your organization. This confirms who they are and that they may act for your organization.
+* **KYB:** we validate your organization against the OIN register, the Trade Register of the Chamber of Commerce and, where possible, other public registers, such as the Register of Government Organizations. We also check the authority of the person who signs and your PKIoverheid certificate.
+
+The console shows the result as two statuses: **Self-Declaration** and **KYB**.
 
 {% hint style="info" %}
 **Who is this for?** Contract owners and technical administrators during onboarding, and after you report a change to your organization.

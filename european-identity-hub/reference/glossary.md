@@ -47,6 +47,8 @@ All guides use the English terms. Use this glossary when you need to match an En
 | **Terms of use for service providers**         | Gebruiksvoorwaarden voor de Dienstverlener      | GVDV         | The terms of the trust framework that apply to every service provider. They are part of your agreement with us.                                         |
 | **Third-party memorandum** | Third Party Mededeling (TPM-verklaring) | TPM | An assurance report by an independent auditor about how an organization meets a set of requirements. |
 | **Trade Register** | Handelsregister | None | The register of the Dutch Chamber of Commerce. |
+| **Register of Government Organizations** | Register van Overheidsorganisaties | None | The public register of Dutch government organizations. |
+| **General Data Protection Regulation** | Algemene verordening gegevensbescherming | GDPR (AVG) | The EU regulation on the protection of personal data. |
 | **General Administrative Law Act** | Algemene wet bestuursrecht | Awb | The Dutch act that defines administrative bodies. Relevant for the public domain setting and European login. |
 
 ## Identifiers

@@ -43,3 +43,8 @@ When you connect your service to eHerkenning or European login, you join the Ele
 ## If you no longer meet the obligations
 
 If we have reason to believe that you no longer meet your obligations, the trust framework requires us to report this to the supervisor straight away. If there is an acute danger to the network, we can suspend your service. See [If we suspend your service](../support/offboard-as-a-service-provider.md#if-we-suspend-your-service).
+
+## Next steps
+
+* [Onboard as a service provider](onboard-as-a-service-provider.md)
+* [Check your verification status](check-your-verification-status.md)

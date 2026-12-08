@@ -56,3 +56,7 @@ Which countries and login means are available, the screens users see in their ow
 * <a href="../configure/request-additional-attributes.md" target="_blank">Request additional attributes</a>
 
 For general information, see [eherkenning.nl: Clients in Europe](https://www.eherkenning.nl/en/service-providers/clients-in-europe-eidas).
+
+## Next steps
+
+* [Enable European login](../configure/enable-european-login.md)

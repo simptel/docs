@@ -61,11 +61,39 @@ We take part in these tests. Record each result with the date and time, environm
 
 Never send decrypted identifiers, private keys or complete assertions in your ticket.
 
+## Dry run of the go-live
+
+Before you go to production, you rehearse the go-live in pre-production. A dry run uses the same runbook, the same people and the same timing as the real go-live, so that the production go-live holds no surprises.
+
+### Write your go-live runbook
+
+List every step of your go-live in order. For each step, note:
+
+* what happens and who does it, at your side and at ours;
+* how long it takes;
+* how you check that it worked;
+* how you undo it if it fails.
+
+Keep the runbook for production identical to the one for pre-production. Only the environment values differ: metadata, certificates, endpoints and the console address.
+
+### Run the dry run
+
+1. **Plan the dry run** with us in your ticket: date, time window and the contact persons of both teams.
+2. **Deploy your configuration** in pre-production the same way you will deploy it in production, from the same release.
+3. **Run the smoke tests** within the window: tests 1, 4 and 7 above and, if enabled, test 15.
+4. **Roll back:** switch off your login button and ask us to restore the previous settings. Check that your users would see the previous situation.
+5. **Switch on again** and repeat the smoke tests.
+6. **Record the result** in your ticket: the time each step took, issues found and changes to your runbook.
+
+The dry run passes when every step finished within the planned window, the smoke tests passed, the rollback worked and no issues are open. If it doesn't pass, fix the issues, update your runbook and repeat the dry run.
+
 ## Go live
 
-1. **Request production** in a new ticket. Include your production metadata and certificates (never pre-production keys), confirm that all tests have passed and give your written approval for production.
-2. We approve production when your onboarding file is complete, every test has passed (or has an agreed limitation), and your production metadata and certificates are valid. A passed pre-production test doesn't automatically mean approval.
-3. We set up production and tell you the activation time in your ticket.
+1. **Request production** in a new ticket. Include your production metadata and certificates (never pre-production keys), your go-live runbook and the result of the dry run, confirm that all tests have passed and give your written approval for production.
+2. **Go or no-go.** We approve production when your onboarding file is complete, every test has passed (or has an agreed limitation), the dry run has passed, and your production metadata and certificates are valid. A passed pre-production test doesn't automatically mean approval.
+3. **Plan the activation window** with us: a working day on which both teams are available, outside your busy hours. Your service must be in the production network catalog at least **2 hours** before the window starts.
+4. **Activate.** We set up production and confirm in your ticket. You follow your runbook and run the smoke tests in production. We stay available during the window.
+5. **Roll back if needed.** If a smoke test fails and you can't fix it within the window, switch off your login button and tell us in your ticket. We restore the previous settings. Plan a new window after the cause is fixed and tested in pre-production.
 
 ### Check after go-live
 
@@ -85,3 +113,10 @@ To stop offering European login permanently, first remove the button, then ask u
 ## Records to keep
 
 Keep your test results, your metadata versions and your certificate fingerprints. The trust framework requires us to keep positive test results for your connection and show them to the supervisor on request, so your test results become part of your onboarding file.
+
+## Next steps
+
+* [Monitor your logins, services and certificates](../console/monitor-your-logins-services-and-certificates.md)
+* [Renew and replace certificates](../configure/renew-and-replace-certificates.md)
+* [Enable European login](../configure/enable-european-login.md)
+* [Request additional attributes](../configure/request-additional-attributes.md)

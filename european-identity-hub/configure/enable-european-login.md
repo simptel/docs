@@ -6,14 +6,14 @@ description: >-
 
 # Enable European login
 
-European login lets users from other EU and EEA countries log in to your service with a login means from their own country. It runs through the same connection, through the Dutch eIDAS connection, which the trust framework calls the _eIDAS Berichtenservice_.
+European login lets users from other EU and EEA countries log in to your service with a login means from their own country. It runs through the same connection, through the Dutch eIDAS connection, which the trust framework calls the eIDAS message service.
 
 ## Check whether European login applies to you
 
 | Question                             | Rule                                                                                                                                                                                                                                                                                                                                                                                                                                    |
 | ------------------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | **Must you offer it?**               | Organizations with a public task are generally required to accept European login means. According to [eherkenning.nl](https://www.eherkenning.nl/en/service-providers/clients-in-europe-eidas), this applies when Dutch users can log in to your service with DigiD Substantial or eHerkenning EH3 or EH4, and the same page states that services at a lower level must also offer it. Ask your legal adviser to confirm your position. |
-| **Can your service be enabled?**     | The service must have the settings **eIDAS inbound** and **public domain**. Public domain is only available to administrative bodies under Article 1:1 of the General Administrative Law Act (_Awb_).                                                                                                                                                                                                                                   |
+| **Can your service be enabled?**     | The service must have the settings **eIDAS inbound** and **public domain**. Public domain is only available to administrative bodies under Article 1:1 of the General Administrative Law Act (Awb).                                                                                                                                                                                                                                   |
 | **Do you need a second connection?** | No. European login uses the same connection as eHerkenning.                                                                                                                                                                                                                                                                                                                                                                             |
 
 {% hint style="info" %}
@@ -66,7 +66,7 @@ Your application must process both assertions. The identifier is encrypted for y
 
 | Information                                                       | Example                                                                                                                    |
 | ----------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------- |
-| Organization and OIN                                              | Voorbeeld Gemeente, `00000001123456789000`                                                                                 |
+| Organization and OIN                                              | Example Municipality, `00000001123456789000`                                                                                 |
 | ServiceID                                                         | `urn:etoegang:DV:00000001123456789000:services:1`                                                                          |
 | Legal basis for public domain                                     | "Municipality; administrative body under Article 1:1 Awb"                                                                  |
 | User types                                                        | Organizations (legal persons)                                                                                              |

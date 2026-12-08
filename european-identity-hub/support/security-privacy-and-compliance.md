@@ -25,9 +25,13 @@ description: >-
 * Simptel and its subsidiaries hold an **ISO/IEC 27001:2022** certificate for their information security management system, issued by an accredited certification body.
 * An independent specialist tests our broker at least **once a year**, and directly after every new interface release of the trust framework. Findings rated High are solved under a corrective action plan that we share with the supervisor.
 
+## Due diligence on Simptel
+
+For your own due diligence on Simptel as a supplier, start at our **trust center**: [trust.simptel.com](https://trust.simptel.com). It shows our certifications, security policies and compliance documents, and lets you request access to documents that are shared under a non-disclosure agreement. If you have questions that the trust center doesn't answer, ask them in a ticket at **eid-support@simptel.com**.
+
 ## Support for your audit
 
-As a service provider, you may need to show your auditor that your eHerkenning login meets the requirements of the trust framework, for example in a third-party memorandum (TPM). We support you and your auditor with this:
+As a service provider, you may need to show your auditor that your eHerkenning login meets the requirements of the trust framework, for example in a third-party memorandum (TPM). We support you and your auditor with this. Start with the documents in our [trust center](https://trust.simptel.com), and request what you need beyond that:
 
 * We provide information about our part of the login chain: our certification, our penetration testing, how we protect the service and how we process data.
 * We answer questions from your auditor about the broker and your configuration with us.
