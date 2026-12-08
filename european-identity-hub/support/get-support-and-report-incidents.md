@@ -18,6 +18,8 @@ description: >-
 | A calamity or crisis: logins fail for a long time, or a security incident | The 24/7 emergency route in your Agreements and Procedures File | 24 hours a day, 7 days a week |
 | Current status, planned maintenance and disruptions | Our public availability page: [simptel.statuspage.io](https://simptel.statuspage.io) | Always |
 
+**Your users contact you, not us.** Users of your service ask your service desk for help. For problems with their eHerkenning login means or their authorizations, refer them to their own eHerkenning provider. Your service desk contacts us when the problem is in the connection with the eID Hub.
+
 Every request gets a ticket number. Use it in all follow-up messages.
 
 {% hint style="danger" %}
