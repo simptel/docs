@@ -50,5 +50,6 @@
 
 ## Reference
 
+* [Supported specifications and login methods](reference/supported-specifications-and-login-methods.md)
 * [Service Provider Console reference](reference/service-provider-console-reference.md)
 * [Glossary](reference/glossary.md)

@@ -1,0 +1,47 @@
+---
+description: >-
+  Which versions of the trust framework interface and which login methods the
+  eID Hub supports now, and which are planned.
+---
+
+# Supported specifications and login methods
+
+This page lists the interface versions and login methods that the eID Hub supports. **Available** means that you can use it in pre-production and production today. **Planned** means that it is on our roadmap and not yet available. We announce planned items in your ticket and in these guides when they become available.
+
+## Interface versions
+
+The eID Hub implements the interface of the [Electronic Access Services Trust Framework (eTD)](https://afsprakenstelsel.etoegang.nl/). The most recent version of the trust framework is always published at [afsprakenstelsel.etoegang.nl](https://afsprakenstelsel.etoegang.nl/).
+
+| Interface version | Status | Notes |
+| --- | --- | --- |
+| **1.13** | Available | Our broker metadata, the service catalog and all guides use version 1.13. |
+| **1.15** | Planned | We will announce the migration plan and the dates in your ticket. You test the new version in pre-production before it reaches production. |
+
+When a new interface version is released, we keep supporting the previous version for as long as the trust framework requires for migration.
+
+## Login methods
+
+| Login method | For | Standard | Status | Guide |
+| --- | --- | --- | --- | --- |
+| **eHerkenning** | Users who act on behalf of an organization | SAML 2.0, eTD interface | Available | [Enable eHerkenning](../configure/enable-eherkenning.md) |
+| **European login** | Users from other EU and EEA countries who act on behalf of an organization | eIDAS 1.0, through the Dutch eIDAS connection | Available | [Enable European login](../configure/enable-european-login.md) |
+| **DigiD** | Dutch citizens who act for themselves | DigiD | Planned | None yet |
+| **DigiD Machtigen** | People who act on behalf of a Dutch citizen | DigiD Machtigen | Planned | None yet |
+| **EU Digital Identity Wallet** | Citizens and residents of the EU with a European wallet | eIDAS 2.0 | Planned | None yet |
+
+{% hint style="info" %}
+**European login is not the European Commission's "EU Login".** In these guides, _European login_ means login with a recognized login means from another EU or EEA country under eIDAS 1.0. See [About European login](../overview/about-european-login.md).
+{% endhint %}
+
+{% hint style="warning" %}
+Services that require the citizen service number (BSN) are not yet supported. Support for the BSN is on our roadmap.
+{% endhint %}
+
+## Interested in a planned method?
+
+Tell us in a ticket at **eid-support@simptel.com** which planned method you need and for which service. We use your request to plan the roadmap and contact you when the method is available for testing in pre-production.
+
+## Next steps
+
+* [What you can do with the eID Hub](../overview/what-you-can-do-with-the-eid-hub.md)
+* [Choose your implementation](../implementation/README.md)

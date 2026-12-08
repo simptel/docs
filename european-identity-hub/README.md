@@ -14,6 +14,7 @@ These guides are for the people in your organization who decide on, build and ru
 | Developer or administrator, building the connection | [Choose your implementation](implementation/README.md) |
 | Service owner, describing your services | [Publish and manage services](configure/publish-and-manage-services.md) |
 | Already live, checking how things run | [About the Service Provider Console](console/README.md) |
+| Checking which versions and login methods we support | [Supported specifications and login methods](reference/supported-specifications-and-login-methods.md) |
 | Facing a problem | [Troubleshoot login problems](support/troubleshoot-login-problems.md) |
 
 ## Your journey

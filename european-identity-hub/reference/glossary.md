@@ -46,6 +46,8 @@ All guides use the English terms. Use this glossary when you need to match an En
 | **Statutory director**                         | Statutair bestuurder                            | None          | A director who is registered in the Trade Register and may legally bind the organization.                                                               |
 | **Terms of use for service providers**         | Gebruiksvoorwaarden voor de Dienstverlener      | GVDV         | The terms of the trust framework that apply to every service provider. They are part of your agreement with us.                                         |
 | **Third-party memorandum** | Third Party Mededeling (TPM-verklaring) | TPM | An assurance report by an independent auditor about how an organization meets a set of requirements. |
+| **DigiD Machtigen** | DigiD Machtigen | None | The DigiD service that lets someone act on behalf of a Dutch citizen. Planned in the eID Hub. |
+| **EU Digital Identity Wallet** | Europese digitale identiteitsportemonnee | EUDI Wallet | The European wallet for identity data under eIDAS 2.0. Planned in the eID Hub. |
 | **Trade Register** | Handelsregister | None | The register of the Dutch Chamber of Commerce. |
 | **Register of Government Organizations** | Register van Overheidsorganisaties | None | The public register of Dutch government organizations. |
 | **General Data Protection Regulation** | Algemene verordening gegevensbescherming | GDPR (AVG) | The EU regulation on the protection of personal data. |
