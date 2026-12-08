@@ -25,6 +25,8 @@ description: >-
 * Simptel and its subsidiaries hold an **ISO/IEC 27001:2022** certificate for their information security management system, issued by an accredited certification body.
 * An independent specialist tests our broker at least **once a year**, and directly after every new interface release of the trust framework. Findings rated High are solved under a corrective action plan that we share with the supervisor.
 
+
+Want to test the security of your own integration? Contact us first. See [Penetration testing your integration](penetration-testing-your-integration.md).
 ## Due diligence on Simptel
 
 For your own due diligence on Simptel as a supplier, start at our **trust center**: [trust.simptel.com](https://trust.simptel.com). It shows our certifications, security policies and compliance documents, and lets you request access to documents that are shared under a non-disclosure agreement. If you have questions that the trust center doesn't answer, ask them in a ticket at **eid-support@simptel.com**.
