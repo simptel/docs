@@ -34,7 +34,7 @@ Never send us a private key, a passphrase, a `.p12` or `.pfx` file, or a copy of
 | Answer or solve your request | Within **5 working days** |
 | Restore the service after an incident | Within **4 hours** |
 
-These times follow the service levels of the [Electronic Access Services Trust Framework (eTD)](https://afsprakenstelsel.etoegang.nl/). Your signed Service Level Agreement is leading.
+These times follow the service levels of the [Electronic Access Services Trust Framework (eTD)](https://afsprakenstelsel.etoegang.nl/). They are set out in the [Service Level Agreement for the European Identity Hub](https://docs.simptel.com/legal/service-level-agreement-european-identity-hub). A signed contract with different service levels is leading.
 
 ## Report a disruption
 
@@ -98,7 +98,7 @@ We plan maintenance inside the maintenance windows of the trust framework, when 
 * Monday to Saturday, 00:00 to 06:00
 * Saturday to Sunday, 20:00 to 06:00
 
-If maintenance affects your service, we announce it in advance on our availability page and in the eTD incident management system.
+If maintenance affects your service, we announce it at least **two weeks in advance** on our availability page, by email and in the eTD incident management system. Emergency maintenance is announced at least 24 hours in advance, or as soon as possible when an immediate risk requires it.
 
 ## Related
 

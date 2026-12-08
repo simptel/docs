@@ -36,7 +36,7 @@ When you connect your service to eHerkenning or European login, you join the [El
 | Publish your service changes within 2 working days of receiving complete information | [Publish and manage your services](../configure/publish-and-manage-services.md) |
 | Connect only admitted authentication services and authorization registers | |
 | Pass attributes on exactly as we receive them, encrypted for your service | [Request additional attributes](../configure/request-additional-attributes.md) |
-| Meet the service levels in your Service Level Agreement | [Service levels](../support/service-levels.md) |
+| Meet the service levels in your Service Level Agreement | [Service levels](../support/service-levels.md) and the [Service Level Agreement for the European Identity Hub](https://docs.simptel.com/legal/service-level-agreement-european-identity-hub) |
 | Act as your central point of contact, also during calamities and security incidents | [Get support and report incidents](../support/get-support-and-report-incidents.md) |
 | Give you at least 60 calendar days notice if we stop as a broker without a successor | [Offboard as a service provider](../support/offboard-as-a-service-provider.md) |
 
