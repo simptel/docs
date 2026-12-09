@@ -27,6 +27,16 @@ When you connect your service to eHerkenning or European login, you join the [El
 | **Follow the brand rules** | You use the eHerkenning and eIDAS names and logos only as described in the communication guidelines of the trust framework. |
 | **Cooperate with the supervisor** | You cooperate when Logius or the supervisor asks for information. |
 
+## Keep your self-declaration current
+
+Your self-declaration must always reflect your current situation. We ask you for a new signed self-declaration:
+
+* every year in January;
+* when your organization changes, for example its legal entity, name, OIN or the person who signs for it;
+* when you add or change services or levels of assurance, or change how you meet your obligations.
+
+Use the most recent template of the trust framework, which we link to in our request, and return it by the date in the request. If it has not arrived by then, we send you a reminder and then a formal notice with a final date. If you miss that final date, the trust framework requires us to report this to the supervisor.
+
 ## What we commit to
 
 | As your broker, we | See |
