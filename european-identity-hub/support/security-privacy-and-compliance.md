@@ -58,8 +58,8 @@ As a broker, we pass login messages between your service and the other participa
 
 | Data | Why | How long |
 | --- | --- | --- |
-| Your organization and service details | To publish your services and run your connection | For the duration of the agreement, and after that as long as the trust framework requires |
-| Login messages and logs | To route logins, solve problems, and answer questions about past logins as the trust framework requires | For the retention period set by the trust framework and the law |
+| Your organization and service details | To publish your services and run your connection | For the duration of the agreement, and after that 7 years, as the trust framework requires |
+| Login messages and logs | To route logins, solve problems, and answer questions about past logins as the trust framework requires | 7 years, as the trust framework requires. After that, they are destroyed. |
 | Attributes about users | Passed on to you **encrypted for your service**, exactly as received. We can't read them. | Not stored by us |
 
 We process personal data on your behalf under a **data processing agreement**. The sub-processors that we use are listed on our legal pages.
